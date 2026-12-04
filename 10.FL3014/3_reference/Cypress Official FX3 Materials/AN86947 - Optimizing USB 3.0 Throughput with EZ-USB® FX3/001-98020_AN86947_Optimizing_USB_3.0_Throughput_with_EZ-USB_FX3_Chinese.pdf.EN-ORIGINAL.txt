@@ -1,0 +1,13 @@
+This file is an official Chinese translation by Cypress Semiconductor (now Infineon Technologies).
+Per project rule U10 its content is NOT translated; the original Chinese PDF is kept unchanged.
+
+Title (English): AN86947 - Optimizing USB 3.0 Throughput with EZ-USB FX3
+Chinese document: Cypress doc 001-98020 Rev *B (17 pages, 2018-04) (translated from English 001-86947 Rev *D, per its revision history)
+
+English version in this folder: 3_reference/Cypress Official FX3 Materials/AN86947 - Optimizing USB 3.0 Throughput with EZ-USB® FX3/001-86947_AN86947_Optimizing_USB_3.0_Throughpu.pdf
+  (001-86947 Rev *D, 17 pages - same revision this translation was made from)
+
+Official English original: VERIFIED
+  https://www.infineon.com/assets/row/public/documents/30/42/infineon-an86947-optimizing-usb-3-applicationnotes-en.pdf
+  (current: 001-86947 Rev *D, 18 pages - same revision as the copy in this folder)
+  Checked 2026-11-21: URL fetched over HTTPS (HTTP 200, application/pdf); document number and revision read from the downloaded PDF.

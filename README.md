@@ -1,0 +1,43 @@
+# FPGA-REFINED
+
+English localization of the RIGUKE FPGA development board materials (originally in Chinese),
+reduced to what you need to understand, build and use the boards: documents, schematics, drawings,
+spreadsheets, HDL/C sources, constraints, scripts and project files. Regenerable build outputs were removed.
+Original vendor source: Baidu Netdisk share, see `BAIDU.txt`.
+
+> **Disclaimer.** This repository was produced with the help of AI: the translation, the selection of files,
+> all notes and this README. It may contain inaccuracies, mistranslations or omissions. Nothing here has been
+> tested on hardware and no project was rebuilt: the functionality of the files, notes and regeneration
+> instructions was not verified. When in doubt, compare with the original (`*.orig.*` files or the vendor share).
+> If you have questions or find an error, please open an issue.
+
+## IMPORTANT: vendor warning
+Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Vivado newer than 2023.2
+(in practice: 2023.1 or earlier; the flash is not supported and may end up write-protected).
+
+## Contents (sections done so far)
+| Folder | What it is |
+|---|---|
+| `9.RK-XCKU5P-F Dev Board Materials` | RK-XCKU5P-F (Kintex UltraScale+ XCKU5P) development board: user manual, hardware docs, demo sources, tutorials, factory image |
+| `10.FL3014` | RK-FL3014 FMC module (Cypress CYUSB3014 / FX3 USB 3.0): hardware docs, product spec, development guide, sources |
+| `11.FH1159` | RK-FH1159 FMC module: hardware docs, development guide, sources |
+
+Other boards of the vendor share (XCZU15EG, ZYNQ7020, XCZU19EG, ZYNQ7100, other modules, open-source boards)
+are not localized yet.
+
+## Conventions
+- Folder and file names are translated; the tree mirrors the vendor share.
+- Translated documents: `<name>.pdf` (rebuilt in English) and `<name>.md` with images in `<name>.assets/`.
+  The original Chinese file is kept next to it as `<name>.orig.pdf` / `<name>.orig.xls`.
+- Each section has `REFINED_NOTES.md`: rules applied, what was removed and why, size before/after.
+- Removed files leave a note behind: `*.DOWNLOAD.md`, `REGENERATE.md` (inside zips, next to the removed tree),
+  `*.REMOVED.md` (compiled vendor host programs), `*.DEDUPE.md` (duplicate kept elsewhere).
+  Each note gives size, sha256, the reason and how to get the file back. Regeneration steps are
+  APPROXIMATE unless marked VERIFIED.
+- Files kept as-is (binaries without source, drawings, etc.) carry a sidecar `*.NOTE.md` explaining what and why.
+- Zips stay zips: kept members are byte-identical to the vendor's, only note files were added.
+- `FILELIST.txt`: every file with its size and sha256 (tab-separated: path, bytes, sha256).
+
+## Copyright
+All documents, schematics, drawings, sources and binaries here remain the property of their respective owners
+(RIGUKE, AMD/Xilinx, Analog Devices, Infineon/Cypress, Digilent and others). This repository only provides an English translation for convenience.

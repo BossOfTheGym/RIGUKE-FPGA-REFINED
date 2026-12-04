@@ -1,0 +1,13 @@
+This file is an official Chinese translation by Cypress Semiconductor (now Infineon Technologies).
+Per project rule U10 its content is NOT translated; the original Chinese PDF is kept unchanged.
+
+Title (English): AN70707 - EZ-USB FX3/FX3S Hardware Design Guidelines and Schematic Checklist
+Chinese document: Cypress doc 001-88725 Rev *A (33 pages, 2015-10) (translated from English 001-70707 Rev *K, per its revision history)
+
+English version in this folder: 3_reference/Cypress Official FX3 Materials/FX3/EZ-USB FX3 Hardware Design Guidelines.pdf
+  (001-70707 Rev *A, 8 pages, 2011 - a much OLDER and shorter revision than the source of this translation (Rev *K); use the official URL below instead)
+
+Official English original: VERIFIED
+  https://www.infineon.com/assets/row/public/documents/30/42/infineon-an70707---ez-usb-fx3-fx3s-sx3-hardware-design-guidelines-and-schematic-checklist-applicationnotes-en.pdf
+  (current: 001-70707 Rev *Q, 47 pages, 2021-10, retitled 'EZ-USB FX3/FX3S/SX3 hardware design guidelines and schematic checklist')
+  Checked 2026-11-21: URL fetched over HTTPS (HTTP 200, application/pdf); document number and revision read from the downloaded PDF.

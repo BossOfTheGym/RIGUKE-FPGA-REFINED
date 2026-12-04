@@ -1,0 +1,13 @@
+This file is an official Chinese translation by Cypress Semiconductor (now Infineon Technologies).
+Per project rule U10 its content is NOT translated; the original Chinese PDF is kept unchanged.
+
+Title (English): AN75779 - How to Implement an Image Sensor Interface Using EZ-USB FX3 in a USB Video Class (UVC) Framework
+Chinese document: Cypress doc 001-92220 Rev *C (73 pages, 2019-12) (translated from English 001-75779 Rev *K, per its revision history)
+
+English version in this folder: 3_reference/Cypress Official FX3 Materials/AN75779 - How to Implement an Image Sensor Interface Using EZ-USB® FX3™ in a USB Video Class (UVC) Framework/001-75779_AN75779_EN.pdf
+  (001-75779 Rev *K, 74 pages - same revision this translation was made from)
+
+Official English original: VERIFIED
+  https://www.infineon.com/assets/row/public/documents/30/42/infineon-an75779-how-to-implement-an-image-sensor-interface-with-ez-usb-fx3-in-a-usb-video-class-uvc-framework-applicationnotes-en.pdf
+  (current: 001-75779 Rev *L, 86 pages, 2021-10 - newer than the copy in this folder)
+  Checked 2026-11-21: URL fetched over HTTPS (HTTP 200, application/pdf); document number and revision read from the downloaded PDF.

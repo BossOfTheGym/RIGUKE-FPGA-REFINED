@@ -1,0 +1,20 @@
+Note on 'Cypress Website Materials Link.txt' (original file kept unchanged).
+
+Original link in that file:
+  https://www.cypress.com/documentation/software-and-drivers/ez-usb-fx3-software-development-kit
+
+Status: VERIFIED (checked 2026-11-21, fetched over HTTPS)
+  cypress.com no longer hosts this page; the URL redirects (HTTP 301 -> 301 -> 200) to Infineon:
+  https://www.infineon.com/design-resources/development-tools/sdk/usb-controllers-sdk/ez-usb-fx3-software-development-kit
+  Page title: "EZ-USB(TM) FX3 Software Development Kit | Infineon Technologies".
+  The page lists the FX3 SDK installer (Windows), FX3 SDK tar archives for Linux and macOS,
+  FX3 SDK release notes, FX3 Programmer's Manual and FX3 API guide.
+
+Not verified: the SDK download itself was not started (Infineon may require a free account
+login to download); the SDK version currently offered was not checked.
+Older SDK releases: Infineon "USB EZ-USB FX3 Archive" page - VERIFIED 2026-11-21 (HTTP 200,
+  page title "USB EZ-USB(TM) FX3 Archive | Infineon Technologies", linked from the SDK page above):
+  https://www.infineon.com/design-resources/development-tools/tools-archive/usb-ez-usb-fx3-archive
+Note (updated 2026-12-04): the FX3 SDK 1.3.5 Windows installer (ezusbfx3sdk_1.3.5_Windows_x32-x64.exe) is not
+included in this collection; see 10.FL3014/2_software/ezusbfx3sdk_1.3.5_Windows_x32-x64.exe.DOWNLOAD.md
+(download VERIFIED 2026-12-04: a free myInfineon account is required; size and sha256 matched).

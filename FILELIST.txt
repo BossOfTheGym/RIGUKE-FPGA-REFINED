@@ -1,0 +1,630 @@
+# FPGA-REFINED file list (path, bytes, sha256); section blocks; generated 2026-11-24, zip and REFINED_NOTES.md lines updated 2026-12-04
+# 9.RK-XCKU5P-F block updated 2026-12-03
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p10_img1.png	185082	ada3c6ddd1241a104318c07c20654be5bd5167f15ea4e078730f8c41e440195a
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p11_img1.jpg	74177	10a61b66e349bf7ed7f8d1de2f33e67bf816079f0636f3b783244197d803d429
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p11_img2.png	76758	d97ef801ab3d31abc45a5a6099b055627be84667c23c49b7d0ff4e23589141f4
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p12_img1.png	29551	b7047d959b077e52b05c18dbc80d7dce0a0c606b20bcddc127bf94be5aee45d4
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p12_img2.png	86938	3acf520af841e5dd24bda8b1720b3b242bfe69d0fdfa303c387336077516970c
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p13_img1.jpg	12430	69c90c208cf60de0f07ee33c35f5f41bcb3bd033880917f60ccc518a5612e611
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p13_img2.png	89466	f21fdd6d424e855b3b8e41be15283308e27ecaff3ce906a0f3469c5631b819d5
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p13_img3.jpg	9342	ba21eb2805d7ce3151cc3c386194be1128c211791558e9dd15596072e070082a
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p13_img4.png	8879	4bc65e0b397e8adf1c0ce7422919fcf27c93a3bba362bcefe966aacbecda5e6a
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p14_img1.jpg	27370	86a1c187377f16abbbe6ecea8de02620b294ca1ef5ce018dc1def97fa4695df6
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p15_img1.png	173026	84c4f385770d4fd86316bedcd27fa0a8ed826b632aa55017478e27afd209b1ac
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p15_img2.png	189708	9bc9f4154b4f514174b3bab02a1d48495a3f7fd79a6bf07c20ab26e6c16b5687
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p16_img1.png	127954	98ea718addd4bc91c14d7a23695be26cc8c44a6ab5cb4a4fea023d2dbe71bcde
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p17_img1.png	60129	d82f6c69b1c4b7853f3b4c21997529e3115cdc923821ee9fa362066f497500c5
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p18_img1.jpg	25572	062eaf3ba38bf7d5557c11452fbf1f4d906e0ee9f4861397728b51dbf64f9d25
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p18_img2.jpg	51940	f96695a1b7816a03ddcc84bed3f3bf75e3c642b921b5e233584e2ebaba5f4f83
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p18_img3.jpg	94287	337ec2b842ef0910cca872a21501126b1d9b8142b587b30aae1b907f097b864b
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p19_img1.jpg	154866	0c6087d3afbc9ce3050efb2c5193fba6dcfa0dd03f58c0935f0658ce5090480d
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p19_img2.png	20574	e13c9ba0905734a8f8f3070117bad4a3545ab47eab59161e10756985fbf58666
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p20_img1.jpg	69586	c163abdb9c43e41230afc519db8b6bd22a387ed50ed03ede904d24436732e5f6
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p20_img2.png	107637	0f75b7ce3afb4cfcca80d1c20eeb6ac65202e1571c179bc17d5549a3c4b3f33f
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p21_img1.png	120293	76fc11a11c63cc671e3e76d6687b15da05f156ca3da1ec0784df78141ea5cea1
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p21_img2.png	88638	f443937411ed937e91a9182b0b1725d6ba2abe5a5fcaa49a12d57637649982ff
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p22_img1.jpg	82588	ae14e93345cdcdfc40bf0c496b40c427637251893c95fd1fa3cefe8155c58dc3
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p22_img2.jpg	146420	cc5348412b22ded83895f4ef504afe610d61ea4c875583905edbbf7fb667dd2b
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p23_img1.png	17075	c0f9f8425fe0b57bb777e874bb977dfe919dc4e8201c7efcb847abcbc52e4605
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p23_img2.png	38637	c7ed23fb870d66f61b86b3d49aa6ddb277bbaad624c09304024e723722bffbdf
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p24_img1.png	18168	76cf6c3a5a7974c39361c8eeece9fddaa4480d3bc35345025e8f1bdc87bf91ab
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p24_img2.png	90231	704feb0489632fac8445621a258c57cc3225c5aaf68fefda94247ac424cd0fae
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p25_img1.jpg	68215	5f8ad400f1c435131fd9918563d1103f55cd7964d4f266a85ff10d7b70074339
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p25_img2.png	79251	d32f7ec173c3b529e6784a44156eae4ae70efcdc7cd5492690eb91b3a42df31a
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p26_img1.png	152917	ace7505128fa3ee4cac4ca87c34201e91c14aac5fe285e608065ca1eba14cad8
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p26_img2.jpg	44515	2b07eb0173ac56efe077b0bc85a557f30b2cabf1ad8a7b3c34a33c74aa8ed7c1
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p26_img3.jpg	46666	6ffc9034d99eb35ae4eb7df9719848da3b34085770c35a77b5746c8cbc2d5b00
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p27_img1.png	28455	16e435884892e790adc1cc095557fb2a10a6eaacacb15b22bc54ec7861d79c36
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p27_img2.png	37857	c1ae19c96ea2f7efb40e153faf084fa5be92491a0b50f6507e5ff746e0fd5de8
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p27_img3.png	84715	40a94a67c9d6378b9db45330152624c18b94ecf34e8b8ac16ae433f2cb0e1947
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p4_img1.png	43534	a7af7ccc8e32b0d8446d253a349e90ee793be869f1b560b9dcda794fdcbc5f36
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p5_img1.png	139747	97d32a1b9656d6f0053ddc9416be996a92d17afc7650dc6b9e7b00f01e824124
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p5_img2.jpg	25205	019c4a6f26e58f9f355801278074c201f5278c1360362bb023447d461c0dea5f
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p6_img1.jpg	27498	83409ca4f17ff0b1898995267da069b24cf3269e2f895b97bf7a03e9ae761908
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p7_img1.jpg	82610	eafc8c214fef935979d05cefe47b21c93900104d86b1c71c7c45e149fb9b1eea
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p7_img2.jpg	58896	58fbe320e7945fe6efc8e0ac060093830051e526791ad0a1f653b0622fefa2da
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p8_img1.png	88897	58876bc7e375a6abfef9a834f5f0ac90272b632e4ef00e932d5a9abe774879b1
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p9_img1.jpg	55302	d93ffb5ecbe44057283905113015f22bee13d254f3a1f81c01a8508e1c2955ed
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.md	16503	a88bc56bef990b3d5d77bbe2ef0ded1a3132aefa64cd7df189f385add7aecba0
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.orig.pdf	3397580	16f32fea34a751784a438affb1c109ce5bce2ec0df5b32e34b2e0abfb7c04b65
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.pdf	3254599	ddb034cbb2481d8b4542863352791033cdb2c863364608227c63fa8280a1793c
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Dimension Drawing.DWG	650645	36692530acbd9d38ef237c055df5627bf12dce6d87550eb83ba6e6f45f9b11f8
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Dimension Drawing.DWG.NOTE.md	1083	ede2a194d0d23fa18ece1642963079282c53888ad0278569926d4b0d5ba3d3ff
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Dimension Drawing.en.dxf	2565064	a29f18c73a875eb0db8a92762f43db30a66bb8fc52fa73a0a6c7898fb9df03a0
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Length Matching Notes.orig.xls	31232	21a73338e45bb8062e5b1b8fd6e881dec2c2700b2ef0092703ce818243e3ad6e
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Length Matching Notes.xlsx	10695	2e1f2e485bb646ca51826572c27e7c6d3b5e96c167341f67ce5aa61f32c798de
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Pin Definitions.orig.xls	57856	2963c4f2405f7a29210cf1a61126ff3266ac5e0f7a4d75337f13b841faafb9dc
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Pin Definitions.xlsx	23817	f172f6b40ac35fca080e7bf84b4ef64658acca60b50aaaea848688eb49bb9bcd
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Reference Designators & Dimensions.orig.pdf	1913873	62ab877ff0951121548f7941c39a0e598c8c32546947c188bd33d510d7100e7a
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Reference Designators & Dimensions.pdf	1798997	374397a41c792b8aa58491a628ac019f213b2fcd2384af9ad3c32a77636c6b5d
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Schematic.orig.pdf	2208272	91885fd9c0d4267fabecacf54adf4568802fc95161d8ee65418ba3919316816c
+9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Schematic.pdf	2064129	8bbd6c17addd9d41115c544cd3f81044fa87f4aba2874b52374819e03e1208f5
+9.RK-XCKU5P-F Dev Board Materials/3_source_code/KU5P_DEMO.zip	5982502	62b16cd43684486b1909c86130e2eb86e7f79827868241458f16f147bffcb31a
+9.RK-XCKU5P-F Dev Board Materials/3_source_code/KU5P_DEMO.zip.NOTES.md	3055	f9beb6e9ff792a85264a143817251e4d5acc692495a15bb76c15429f4d4fa356
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p100_img2.png	122646	2e77e8a354c73d0760e5cafdb1d365025890c0fbd772cdb85f460425003a9d42
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p102_img1.png	118616	2e9c8cc82c1fde8ee40c5e6c371062c93355edfb7deaafd8097ae74138bac137
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p102_img2.png	68422	53afbd16268a6e195a96ced39f515d92e459cb8c081987e3f8cbf5b70236aae9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p103_img1.png	84381	201ad85ef070ce9776aad9dcab02023e2a7173af3ec9cf8a1a385e8d6edfbe2e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p104_img1.png	103436	10febaf6825f1287dfd2b8c2cba2ca00bd629d927621c1b4995694439ed2fbb7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p104_img2.png	27663	6c407598e73e43cd40a24eb6366092f885823aece522e4b61d988eeebc98b733
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p105_img1.png	21801	5c424bd2ee2fd5aa57b0ebcb5ba2e6c2442be5f471564e64d04ee466e813de92
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p107_img1.png	37310	1681233681808014fea1e0e00c64561fc38310c44b6f5a81294e1c5047ecaf76
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p108_img1.png	12390	e5fd84912b871d411e7e6b1d2ba7111c770e0d1d31da8fb6ed077d75acb35eac
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p108_img2.jpg	63308	83a7488195006a7dcbb7de59b860dc56f62110aeaed827d8e6979a6a4d9b2884
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p109_img1.png	30804	d70a3b6149728f2de8501a3d754b814d2e4014d91f1250f44f532f67e28d0bbf
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p109_img2.png	34260	8fad8851fe1383df10253a5d3c298b14f9ed5eb05547e872b690d672c830ec14
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p10_img1.png	64927	872dc9a2de3b5b96c81789019c3317a9b47463c8a24d49e3b5666f72db694153
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p10_img2.png	74573	44641ceadc0c9de56456013bf5af2a9be6948a1371d52f0c06b77af4eb6db93e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p111_img1.png	24494	8d65314d7194a1224932f1af47f98723a3ee8b752750ecc112941e9ce67a7de1
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p114_img1.png	11113	b94ba8e26c1241b58aa769c1768c1df13609a4a9ab5e96f762a0f3f09109d2c5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p114_img2.jpg	38238	be548248cc6fa22f6491760ffcf6ddedc7c2df9bbcdd1bc70dc76d6e549be0c3
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p115_img1.jpg	33854	c014c312aa0f67e90b0a5c9a4962fc9b5a7394819e51214a66d8b3af75b09708
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p115_img2.png	22567	c2715df7052a2221dc082fed16021a88d0e1bd163cbe14f77040d4804f2caec6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p11_img1.jpg	39992	5936fedd4d820bf3c9b4c07f9f58f74ae7346d62e0dd54a9b42fa4dec6767443
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p11_img2.png	18100	c02207c4b0076d834438ae9a1d354a6e3736529cb77ab8190012303b44ac6ebd
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p11_img3.png	26424	54ccca5c67bae91188ce3582983c7f2de005921ea34c3f6d899c525fcca61b83
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p122_img1.jpg	61374	f5cbff463ba6e041c03f49669e3ac356946e9bcc9a13ec3a1f9fc805fb6bd581
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p122_img2.png	47843	80eefb9f518c4bc608f551c15c938b2de84f9c9869797d93ce46db2837279d3a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p125_img1.png	68474	dad01e56dbbe64958a6f610bff17f783e75973a769951d398cd685ef82167b46
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p126_img1.png	61179	e9b2b95d741050c957c2238990024c8d97030562178ff29bd7281a6d7319e902
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p126_img2.png	70459	85b1a3b4ba0e35d6407adfc75203b9382ac18c58789fc5ba556d0afaee439bc0
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p126_img3.png	60511	3a51636bec47248db632453d1d787744efa2801e7d7c72e3ace64a4e0fa379af
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p129_img1.png	64681	e4a05d4feb6a6424a6a5de8485540c6f93f66dd899887718453175c9b2a9bc08
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p12_img1.png	23346	d738818444100134d1fd9bbeafcc696028cc9c1f51e409cde4873ba240ea4777
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p12_img2.png	49033	adcaf5816e0647c980cc7e20c9db33604fac12a53c60f5abda62a362d8b0ad91
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p12_img3.png	28942	57c1c477a443c310f4ab5ce6dbfd391633f9018968e1211eba1c096ebf69a270
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p130_img2.png	17211	5f3219239376b2ccca483cb63c2dd2520e929d8032dccba959d28229c437731e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p131_img2.png	35496	2fa51557ab29e4ff286433f5e73606393c65e03436fef9696a889013cda8c089
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p132_img2.png	2311	e8bdd7e906ac3834cd74a7f93f02d19b6ab0d6605d5d76b9700b31a3b6541224
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p132_img3.png	109913	9cb61f8ab7e2f103c7c390234a18770653f1baebee66426bb1db5abcc1ef89ae
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p133_img2.png	14959	fd14bf23890bcbd9112842dd18546e928320491658b8155cf21abdc6297332a4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p134_img1.jpg	94970	d67deec618122966faf68e937154aacf0573edcc9e79f27b2a9b3527a452c472
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p134_img2.jpg	60764	b2b03b6d877229882dc8586bd0ac8838b7731c986ce624e8c2f331267451309a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p134_img3.png	57929	6a0fbe1ef5d4acc0e5293987d78368177e6d7b5055ff6a166586beb13c8eda7c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p135_img1.png	14086	1fc5db8fea1c10db51643e5e308eea4e2883f7d6c13adbe3efe852f867f1194a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p135_img2.png	24434	815afb947ecc4e356e746cfa8e78bf14b9bc659d492a189688ea2560ec402213
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p135_img3.png	18309	241d54d5c51165798606bcf5338877a545ad02cf8746aa25e6984e3f36c13986
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p136_img1.png	20138	8674815445a1e463395c6976c264bfa909e92a228d2138e4dbf177129e93f421
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p136_img2.png	21584	2625fd10584bdc16ed616b7f34cb61891e243d3e182cf27d45709ba247a273a9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p137_img1.png	26806	0e012e2cd1fb648360c07fe5c65609c762fd04a8a8c47c15be4f2a60c106962e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p137_img2.png	29036	cde31a7597662ee6c5f3981f4ad1b0b8cb7fbe2be0ad4a10e11930946c2edbf7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p138_img1.png	35920	e77e771ea240bbb2f5470bb19dbc1ce93bb0bc481c494196214d0a2deb777954
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p138_img2.png	19852	791ab2a3f5aaf65ab5b79ccf6b1f9e0baa7e61a6624b0ee95009637b6765bd1a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p138_img3.png	46015	cab38521704088bcc271a1650e92ff5a8903d0e68792a12a64416f98fb450f51
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p138_img4.png	38215	d77fda7f5210a30c99559263be9ccd407db9ace07a7bfd01a91d9870e428a202
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p139_img1.png	89656	29aa1d2b607eb68ca3976d3b7a56c035eba75d8e400147bb22287553aabf5dc8
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p139_img2.png	35071	bd4b2ff2d2ccfc42ba9cf17572531e36b19304f8e260eb0d638cbaffde5bd629
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p139_img3.png	46123	1c6429cdeb402738ecff15f627a8841fce9448682f4b671c30a8d9b52deb5c8f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p13_img1.png	18281	9af8da1b93a0c9672d03f382b95449b46020ce48b15c7c64fd24def631aa819d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p140_img1.png	61749	05e848ecd309943a242e1ab42316435cd310d26aa7b308397f3e472284a121ae
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p140_img2.jpg	78211	f6c19498d61547dbe6fe631c2ac57e5398742b075c1b0aa6d3fe191d2df42105
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p141_img1.png	30009	001cdc1cf76911148a5a875c3e2b35a8bee3578a10c5e2b21f6c35a68de5130c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p141_img2.png	36057	b488d9f88c1d406318e65b3c51b443e4723a4e1e2caa7b7df4b5e1007e30925e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p142_img1.png	25949	fa08b097d6c66b3998f34022aab665e3a0c47d5972e589fe53838d177ff21680
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p143_img1.png	33088	6b13258de4e2a380987d68ae7d3f4a1970e7b575d27bbcbaa3f7f673b0cb5f6f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p144_img1.jpg	11604	6a89e2be5770f432300db665e7dc396e6a3b83c48595684456ddc976dd377a06
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p144_img2.png	58426	ad4fe2b0f22fa5a0b72f76f47cf5feac4b9391278647e8a7c66a6529518f60b7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p144_img3.jpg	12305	47eff2222f17d9d75e35839bf008204eb44721c7b9a7acfb1b039eb646158905
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p145_img1.png	50697	d2a28e50477f5387f74caf6d849dd08e7da4697263a0ce202730e8af6ea25527
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p145_img2.jpg	94595	7eafc78916694abcd003f659866509b9b32c3baf68d854d24dd1330bf75be8f4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p146_img1.png	188920	05e2446fdd526c80ef9207e47440f43c18a61f8ee31b91c6e50c77f8fd189c07
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p146_img2.png	57999	667b612872bd9926936de0c29621083ce35c6d6a8e37e58fb555c3653df440ba
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p147_img1.png	20897	13ab5e1b09b3cebfa60f9229e23a64c81573720490ea2fcb22f8ba7b64fab7dd
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p147_img2.png	29899	16c3a6c5e6258b4951cd8d1357c7dff0aaa135367227eef5cbd45ba0a99e2b2f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p148_img1.png	23677	d6938940c3d2164378a06b60d8ae82e0b27a344e4aa1fcbd43beef06a112f409
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p148_img2.png	23146	f3be933bea81c0939d2e3ac0036ebe22279a177f0f1c75cf3a5e9f99cf2bea7a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p148_img3.png	25565	1fb53dec4b0b29f5a672cca9b267cf19fbf02b887bd4709b9a71cb3f57355a31
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p149_img2.png	52954	1ef042c7fd46dc6bead955f92a7d2a4a00d553080e7c7f434596e25620a2b37d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p150_img1.jpg	133690	3ed8e2b1f942d73f388d22b23ea223285bc6e55521c1b2cd4c49710953a382b8
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p150_img2.png	55934	14b16b96b29e32c8ee84a19ab5f742be4a5b8a059669e86cfe9d08b11d302b56
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p150_img3.jpg	28898	88fbafbd3b98ede62f71f2e742c5f175c494e6a2594cbb46bdd75fd334a05798
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p151_img1.png	65173	7c404c40951203e584df3f51c6239f3aa71c1453caaec267cff51c2579309107
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p151_img2.png	54303	d7ccc6892f6448118a990aee822ec4c85bd0580fb2d5d43b5fd95e43871c8250
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p151_img3.png	81089	041dcf20ba6e6bed9cbebd806e1fa867347737dbff4fea15cbc0de81743c62c4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p153_img1.png	123141	cb990817e06697ab884c2c75fb28152773ece76a43539cac7ac42abab8caf98b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p153_img2.png	30465	63c700838ee2e085718785a3ad99dc20b457cf12c4c5d3d911719aa55f066ec4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p154_img1.png	43939	bc8ad9258b9f5d26c32573dc90fa304e735768804ec362116a3920905f3cebec
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p156_img1.png	21393	080802bf535112dd68614155f34c774e7abb0e2e546c40208c85b7de1983785b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p157_img1.png	68460	667ff3e818ffc303ae3eeffce436cff13825d01c21303aa1207743e27e902a8a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p158_img1.png	81914	9fe2c41099423a6cb3cfc364a5a782386db6b1290ac347340bd8176b67085295
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p159_img1.png	57611	61c3315ef48f04e4bda0464887468764f257e058d1f155f1d503311f84028103
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p162_img1.png	21728	30139f33d0249ec85636a8f9690a1b5eef1dc95e8259248434f9b3a8f8fad9b3
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p162_img2.png	10815	fad21cedca8a2445f87aac4ee887a96a50aa03fa7c59bdaa829cbafb313baa64
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p162_img3.png	26716	eb13938ea71b30040aa91339988ede7621a6f520faf03f101d49f2fb691fd71f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p163_img1.png	26650	a013e573332905392de0defad5b1d2405aba80329e06c9edaf670a7ef3d2eafb
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p163_img2.png	32920	dfcfc6ff809073e195d45ea9e0b1234c317f285ead8fbf5c5ec6f65ee2edcd5b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p164_img1.png	23570	1834700d16863874affe4e44bf1342bfe7d3875702e1fee82327928ae5aa1e1b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p164_img2.png	20184	f02ce57795e6694b2540f0038e2436392e69ce9717dfcaed0871553dc58c0fd5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p165_img1.png	5296	b9011bab9bf08e7d74319318748e0c5949dcc859379d4e216197af149d269d2f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p165_img2.png	22061	1122c2a3ed659fe9630f06b4e57fd1d978cbf025f3ed89f010beccb1449b028f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p165_img3.png	25270	6da8c608327e699542987cfb623b6a97a631339f1790dc6707c9da3259beceb9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p165_img4.png	25297	61715bc530e25d282b89c276061469a0faf6f2916c74ad893b01ed2fcbb2eb33
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p166_img1.png	4695	2a6e4624d54b3c54e960126458deb0623fd92d093487e2c67e017df550abe55a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p166_img2.png	26005	920ee70d036775575dc5d22489bccbc99c2876ce1d79919e400eb7b1372aea1a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p167_img1.jpg	35947	7ffc1ca5a116cc27cec90515ec6f4783a95b0de4804e57c114d402d3afcba9b5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p168_img1.png	37700	b0df632f09cc12648f5e38db1e20792ad66c7c2f82f382a616f89f96823e4770
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p168_img2.png	24705	aaf614b8910e8c9ac5d731fdf1b7658d2b032e329209a3a6befe085a2121e79e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p169_img1.png	111081	71df70c142529f3d4d7eac4e0b65200211131a2b36c3b2bf3128c7db4d6890aa
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p169_img2.png	104760	f121a606de56bbbfc874b9e8698f1230b3280e9d977acd16386bb210ab8d8547
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p170_img1.png	35302	c5f2f36f956570c1201540669494d2b3d3bb725fd4eca92551c3e7ab9c58cfc7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p171_img1.png	89319	07a110ac84ee6c8c8d0b6b7c2c5ad33d32c3e31ef990f3f45a957f4df60d0a0f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p171_img2.png	31564	bddc24c8f5b37a909c29270fa0c773e5026d93af5e8892cada3db101c17867e8
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p172_img1.png	52996	d6fb2af5716b43471af13ee1fee32b64404b508f44dd5e0904c2344aca814496
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p172_img2.png	50238	07a8561c898435285e9a9b2950859c82b2a6d88885126ef6240f2ebc81d1a4a4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p173_img1.png	27495	a8841ec44268b8ec04150aae402c6372c1e777666cd9387a7e82e8368b2a3855
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p173_img2.png	5548	2032f9b0e9dbcaa8259f79021d252247421e213a7b7646e67d0b83131e974cdc
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p173_img3.png	27419	8078e6cb474e4c95580c56411f0bdf6f194e4406accafceea578465d8545ae5e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p174_img1.png	109738	30dee79f281188a421c724671dfc9d3451cb745b450d049b121d1f3765c19e9c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p174_img2.png	106066	705f6c2e66872294c131ce06f3cd08eefcc33d923d79dc9f78154060cf34eb05
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p174_img3.png	69967	6a0a856e1705f60abaee11e0edafa2595ee584d8306f1c09ac189983eb3ae7d1
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p175_img1.png	44347	4f3ac9d344d826efce3f9c992b04500e53699166d152d6ed64b3413039b866f4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p175_img2.png	25731	46c0e28fa09ecef1c08bb00a4dfaa2107a30bfd5bbdacb924eee751bbc8b12b2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p178_img1.png	44875	fa3c6618a0a8dd2760d1951e92f130bb2608664195acffeae5f63970c178b929
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p179_img1.png	33019	c59b62198b9d9b8bc41a8d0b3d1ac9addd8a68c358b024eafb75f03d45b2a16f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p179_img2.png	36909	6a65c850a7a455bd96c473db8a64e7305afffcb0cbede5e634446c478e96f49b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p180_img1.png	25754	975cb1288507a54cd61a545a9dce004862567ddd6d6adc6ca2cdd8ab789c705c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p180_img2.png	16691	4aa0a85cff98c8d6868b906516180684edf30524ab73f9a20b7cc7f450f341f5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p181_img1.jpg	149357	00ed40d64a8fee1a62d1ab3392cab1f05df330c67c872ee0f619b5b0659220c6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p181_img2.jpg	44072	27a93d88846bfbbcf5746f54b77ed7648ae07d5b0834c6942b587ad53642ddba
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p182_img1.png	41431	70eb198cb11b5be78394044974d5db50c9fc5d21e4e79c533201c2f1b38c1e7c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p182_img2.png	32469	e2d741943890df44e231bd92140b04c352275a69cf1545b0b6a7a4c0eb01f6fe
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p182_img3.jpg	32358	37b7b3b012327cb54559a97aa5ec49387a907f649d263649d7afcd9b4c2f32b2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p183_img1.png	154872	a90e0a1c001745f9319ddb0f268c7666db69aa4f7d5be9c70883d2fb2d731045
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p184_img1.png	35302	c5f2f36f956570c1201540669494d2b3d3bb725fd4eca92551c3e7ab9c58cfc7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p185_img1.png	194647	1e3047917de8435d8a055d720ff6dcd06915d8a60716cdd5a42dfb401c37148d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p185_img2.png	117807	9fe55c3d5abfc1b14c14059ab28649dd799e1800ef48d0619e0ab83cb723bb16
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p185_img3.jpg	245441	ab9b3749ffb4ae19f6195ab5cbb288ec2c6569bdbe0d46304539029b32f0b16d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p186_img1.png	301504	3957467ea297bf34a734fd71942ec3dab75ac5cdbbfffa12c474398048b1dc18
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p186_img2.png	307888	9a17aab688094fd5209562424aaaaf74fe80819e5b066d1f2a74892f8b9db226
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p187_img1.jpg	34213	535607c926957c440db47f2e08e88be69e10fd9d120ce84cff2a79e2b3ebed35
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p187_img2.jpg	35123	a8319c5435c0bccd6f5135d88f860706a5ff9a88eec14c3d11a171927edb27f9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p188_img1.png	106066	705f6c2e66872294c131ce06f3cd08eefcc33d923d79dc9f78154060cf34eb05
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p18_img1.png	31050	3f8de3aacbff39ca8dc64aac75933594c859a3048f06fc4b94821e5d7809b318
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p18_img2.png	21842	1081e28f81c0d2cb9a15f67b0531bf086707288869cc98f0c8c3c902a89214bf
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p18_img3.png	67878	5c57062cb349df7227b9274e8e7179444f2e29d2a9d42f6fa17076916a655d67
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p190_img1.jpg	19044	bb4cbf7733cb4d2b77258702fb4d60512685b42271c7241cb56baae3f957b54e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p191_img1.jpg	33515	49bd1e852fbf56df4c3a5695c94fb575df8fb813ee15195c7be9938f99f7d7ef
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p192_img1.jpg	69823	0b197809b76660aa6e7047ba9ab5f8e68f6b3339c488b59b0d5a6076754ffa02
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p193_img1.png	110878	a706010f3a6cbd5f99ce53be11a1dcbb786e8e915a86932e8639b590dcf02164
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p193_img2.jpg	25278	6c9c38973b000d389cd10f32e573b7fea12bb65febacce6e807891389c460db8
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p193_img3.png	44663	da5593220615c61ed6f7de1532b87b58661620a61e4e875cc02a8c7f97759f7b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p193_img4.png	3222	4e7c37c8e797f30813c3950f3b08ab45530c7621920383ca60449824ebc31f9c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p194_img1.png	3492	da7cf873c9b29fe683206c71a13597bdbe44878f3f54836105b5eb1f7615d1f7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p194_img2.jpg	69550	27b1d46caf8d04e7e011f7cae38ad8b82c590d0149eb0714b7ce38721ab7e2b7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p195_img1.jpg	27231	72dd60c1ba52e1543a5ec466b352f1fe4d6be09358c98729d23b81a683244fdd
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p196_img1.png	170114	2d9eae113ebfdc673677fc0e5d6839be4b31354b1662a5c86c4ca97b3c40025f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p196_img2.jpg	13289	33d521a0677b0a54f965178f96b5c9271337b4498ab50e2392271a4429dd25a9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p197_img1.png	216186	dc0ca76e9c12e884e4850c99b41dcff55ec0e8d930514953e8bb210b475f49c5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p198_img1.png	33237	b18ceb5956f3c7a53f347cd689873b07834d7cf3370913ac867dc000023625c7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p198_img2.png	50434	8ba5b1251725458337ee7586de2e3d33eef1e5f4fbb91b4ee398156b68c38906
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p198_img3.png	37197	d36823c8c16e23de061cf6006f6e4c31bf03eedf759770074fe47a36afbc71f2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p199_img1.png	33864	a06dbf15b380c53e573345d3ae4be95bcc7bde9bf25983256bc63de447762ecb
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p199_img2.png	36239	995e512cbc5d238efe81fc125a911c11a9f4b76335c421b91589be8f7613454a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p200_img1.png	29023	a6117e3d22402e8a0560f7d4f41370c8c57b3182deea0849386bdcc474725b53
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p200_img2.png	50679	dde7ce659d0ea9a8c6b685f5391242f05a88153acec08dac0bc1f358c8bc07c7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p201_img1.png	44753	94510fc1e036955b49ad24dd08b7655f9546f064d0045f4c633251ad6f820b09
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p201_img2.png	22410	55f03ba4991301b91e771c7da74dac95a96911fb652f030e40c07089d029b76a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p202_img1.png	46270	c5b31b2c520c2241891750e643172f38e7371a021838bf50e80a03f98c38aea5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p202_img2.png	39920	d38697516cffe867f5c0481414f6af4e4d78ee9d1967c2f5bec905a79800f22f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p203_img1.png	57582	1ffd388480f93f25928595be008af7ad37fdea5a955d0d9c0607a5f8bf3b09b0
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p203_img2.png	47851	da88a5d55b5b6ff4e8d33327964468985d594031c441b5132f1d00baf5f09485
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p204_img1.png	43518	aae1b0a42b59f796073d3d06353002daa7cfc5a4925c1c5c4a531f9c5b74b6ca
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p204_img2.png	58793	dd83568eaefd44181f4ca1f8d748f820cb557a735eaa8bda0846f2e4b7833595
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p205_img1.png	22955	a16e881f275b5915e9bdd1200ecbb6c1fdc1c56f38997cbe102edaf08c993a81
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p205_img2.png	20245	f0300dcef7b658f568921c72a5db0d7983d72a053d12034992d83981e8c2ce52
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p206_img1.png	64892	87cf99be2d58a6e594b711b6f02faca444f3feac21b7b299b8506d6aa2b5719a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p206_img2.png	131431	d7d522e02e5fd93d745735ed5211152f1b3c62449034221817fbf6a8ee4b8b3d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p207_img1.png	47941	0cddc905dc728abf3c657ae29e51e442efeb2f14e4bb86d905cb62e4b1f8758a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p207_img2.png	34388	68a546b44a24b3203e5bf10d730ad12a903f0c43e88bb7bfc85e7df1d58e2f2a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p207_img3.png	28400	a741283a4b0b2913b089458f76d8539d905da205423b97f9b6cb3cad4f046643
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p208_img1.png	61230	84bda95f4507ea8fc6261cde4c87b6138854e0c644742603a844631291ff2351
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p208_img2.png	45439	f709b907938f034bc8096f8a3e91201d4cbdaae6bb99d812daf58b0ae63b6ac2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p209_img1.png	45574	1feef5e955fd68326a65e27cad434bdf9ca291ff3428ae8dc39f7dfda3a831a6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p209_img2.png	50938	e496c6561b77073a1b8c4b916e3c84d2e93e1eb6ac3b5aeb3fd4622b16ea31c5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p209_img3.png	59719	e9e5dd2f19b90be7d74d56335287533ac55e5b1ba25231d9f22606109d239192
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p20_img1.png	52133	d7508b7765b80ab9c32de358bcfc159ed8c23e7adfc2f8df16821368b93e0b28
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p20_img2.png	16223	dbdae34cdc415632ddeffe4ab954590c9c694477582eb46b5290c4004e498425
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p20_img3.png	38028	b3de71f198695505c76e4468e57158e7021eb8ff14d8240fe22037c55c7f57fa
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p210_img1.png	27816	69940b9ee65dd2584816339bf42c150723b527f96f7669a0dafca6382373af70
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p210_img2.png	36517	6dc1a547d61d27cbfc93ac730b694c8251e7fc56429ba53573b0605721f4ca8c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p211_img1.png	27135	6545b5f20b1d5fc1dac67005144b56379017494e4d96a079583f44d848a77d8c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p211_img2.png	46756	66647134b4bacc49fce1de7a4c20918d8156339c34cd75359a0292c4684d2c49
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p211_img3.png	92056	aff8d62c66750e1c0d39e5992d3db1e833b8566ef563848ee13ccfc32448a0af
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p212_img1.png	132613	e99885f7e68a21c99dcdef65bb5777798472fe05182e677177962a87102d7e79
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p212_img2.png	93480	6085270e71c7c576bf57626c75064d2c155a2037b869e2fd46f36c4e5c8e2eb6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p213_img1.jpg	40710	f57fa409bd4f134fec503111af1937611ba4085bb5d124232d5dd7bf2ad99b28
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p213_img2.jpg	87893	f02556b6242a8fd9a43f824e242401362f3cc16f170418750e1b7fcbd57b0109
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p214_img1.png	76588	0b144ee269310c5156573fc61b4517e21660bd64e3e0842c00ac748dfbd9085b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p214_img2.png	172078	98ab6c816e1c433dd585946b9029f60ade32a0046900dc63aaceac1d128af108
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p215_img1.png	76478	bc3df580e38c559141129c9a1719a6656db40580bdd4cc039d99c27c1117bd97
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p215_img2.png	96283	84bfad26dfd1a546702c010a078a20484a729fdbc0b903e6d060e1031a7909a4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p216_img1.png	68168	2f2f481b9b27296b327e88c03c26115b46c875746dcf441f77777036a943dabb
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p216_img2.png	109948	c6428e50d1503f0c3d7ca5c6c2993d4af0bb18e0c27d9c5af739da7a88871a46
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p217_img1.png	115543	1f7b87d467acacac9ea9a935feee355687dbb66c6d2adbe0a67c4ab794b755ab
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p217_img2.png	91787	0b2346721057c7b4259c3116bf699ec0c448ec69af09797e33d11fed76b159be
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p218_img1.png	66343	91110ca19466eaa1256e1b0e7a602dbbeb2e4995e650ca32ca5fe6aa3c9775e6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p218_img2.png	42958	46bdfd16ca91a76ecc44d1448f72778cda909f25ea6726e90c4619bfeb79db59
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p219_img1.png	43240	23dde1de99d6e2d449a7152fda83e4ffcfe937160982309b8bd6b4cf49b7ab1d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p219_img2.png	45206	53dc3b15134192de8236a7b4029b414de214b593b5672dc2605d05f57b8aab85
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p21_img1.jpg	48931	414d9eb68755925902775c2defa0ff002343170874fcbb496dcedf2499f9787b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p21_img2.png	14952	ef63060faa34460c7917006d84bbe4764da0773e3030546b3bf2d01dbef52a50
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p21_img3.jpg	46156	7c5e8f2f787cc20a0c1334471561536c5ce45c0a1d9b03a2da8ecbefb2e546b5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p220_img1.png	47341	34b6a2fe8e884710f87ac8da96b092088d1ef8947da583d4f3552e930b262e4a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p220_img2.png	26354	ac7a6088e5b8f31023c1d100b0ade064a6c5b9b9743b6adea5d7d8805bb5929e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p221_img1.png	127965	54c4b4e3c3bb624015c70e90fafc451bd57da3fa3ccb3085120675dce77eb718
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p221_img2.jpg	71634	2647cb6f65e8a5dd14ed1efc9db9609c7835a1dda5028efd6349441b60976504
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p222_img1.png	61677	f3ee416763ed8909d2229f012739d847132b9f65e8aeb453225e4a521065d545
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p222_img2.png	127269	4a1058cbafa17c3db607fe831ca051d6a68f47b0274f4d94c1847b1daa2b01da
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p223_img1.png	111448	03bce7d499c8206a2dfcfa3ec65a8eae7276ed96dba4480e2b37962984eda62c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p223_img2.png	43940	1eec9b1642292b6ab54eda4890cbc223ccb49ee0a1a170fc95cd95495f909358
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p224_img1.png	49175	25aec647016f695353589365e82eb2450b26731b80a95932cd624c8c99ed04d5
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p224_img2.png	86622	68e5641cd4bef50c271db5da5694d6e72b520bf17bbd2d35356b391305fa8181
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p225_img1.png	118584	2375f0c5d1ae2a8680538c112ad27ee1cdd85ae0fffcf6a4d593f1fd054bd75f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p228_img1.png	173620	e1f943454a0ad63044a9263266e3a05c19af15a46cd4f9cec66f1c7dbd7c2e54
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p228_img2.png	54752	8ffceb0bc40290e0a7ab17a13245aab52d9a47f3af5bfa8615f88ce511bf6f86
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p229_img1.png	40277	0d976e5943157429ee93b0d486aad034a389b949ec4dd266522cfc9a007b5fd1
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p229_img2.png	64738	be9d3c0a3ff94517a62eecdc0cbe9c6d928704575e12df3db337745b79deec84
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p22_img1.jpg	124629	91fe70bafe19a2fcc27c42d06f552116ce8dc94061d621820c0ae848b8af8e10
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p22_img2.png	81122	db997ed1aacc7122b37c257e7446616817db10b5e64a2a8efd5dff8cb6980952
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p230_img1.png	49340	936cb925a1ee34924296d74280b7bf7178c04bd2fb3918be2f046fcb893296fb
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p230_img2.jpg	85538	403a2ba0df8f428e633da86be838151262734e84d663d53cdf0e57e2aa8a99a2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p231_img1.png	45353	9ce7015efd4a6a1331d73b006fd5dc53405e94f7b84c8e73404153cbbb6a9486
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p232_img1.png	32633	8d066f988f3ffc76227685dc1b3e97cee01fe216b801d82a9bebf7d416ed18cc
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p232_img2.png	18022	408b57330cca4f029a1dcf6776eecdf6ef5af3a85bdf69681656432660ea07b9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p233_img1.png	23646	72143f87b6eece29d7f1b705be0e6fae48f653dc71270a9bd096be4b6e4dfb6a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p234_img1.jpg	111776	7b80b8d227f4df9678672ee65e4b8139c71a5db30cbc6aa436f648abee84b0f3
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p235_img1.png	104985	4238abcbc08c1f837a59269b027f2678639c33bdbdfb7857f2ea4814a497947b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p235_img2.png	72040	9384599ad897a5a3d0d95d4f0ae635d20fa03cf9e150d4a4916658d8326d5b8e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p236_img1.png	151860	fdf42bfcf0c5d5365994a8d8a5479a88093f7e76878d56c9bf27ed3d373306d4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p236_img2.jpg	89470	d84b21f77662c38c41449a85762861fc77bfd829bebcb513dfb7aed1448a69a4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p237_img1.jpg	106492	3c115bdafa455c19ad28f32c8dd5effc712f8973abf9cd06ae5770de5b3bff6f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p23_img1.png	52181	0fbb792f7284422df9d1a0c9db580715de753bd33072fc5f82912fb2bbb7f601
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p23_img2.png	39095	9a1b116800b3c2d4470eb3ed8725734f852ce1707ab3b0fd50d00a56c9ece194
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p24_img1.png	126693	c1a9fb13ee803db09ed6b65f6edc4c4cdb7c1ec6cb84be2024197c2741fd81de
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p24_img2.jpg	15088	78674b822f280a2c9634245b80da21d9d235d9a53e3d07af734a8c6af0a81367
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p24_img3.png	35128	6f70c1e7223c8d1caaf11d9649ce30a8dbc86a9a9065f3afaf100e72988b599d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p25_img1.png	13539	f2d892e23289afec056078a332b192e7b2dee24320e3aa46b7a151e541c4a408
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p25_img2.png	28210	9969fc70b6cd90fc32160d7684578ad1cbb0afbb01a8f9e388c153de6207b468
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p26_img1.png	6681	8bd29aa7c7569ec9c4d3eb937b91ee6c460efe1719fff1ff3bc8a180b120a970
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p26_img2.png	27073	62a80731564806a3dd8af8f6532798237ef791fa2f070fecde7def4256d618b7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p26_img3.png	24068	9bf3507f30d655719c0b78deb6a012ff079e059657e10d90f42e5a9c73bd5082
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p27_img1.png	18988	c09a787ba50573ffc451f2cf8d02cf1f8e6c2cc83ea4a04f0b409b4c49038dc7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p27_img2.png	15149	89e2f27f6cbf5da65048eb2bae0dc5cbce8229a425d672033071eaddd974020b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p27_img3.png	8137	a455023bdae17ffd3df54b3f15c5eadee38cbf9ed996a11b3e5c16eecc2c3c92
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p28_img1.png	19784	483b930e0ecdca736bdd26f2fe0066f4af8d96932eb20306ee103388ac5620fd
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p28_img2.png	14493	6c19410c073c859ddf544acef21fe6eb0c7afa2687856f69052039377af1fd3e
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p28_img3.png	6711	e433268162e673a863592475aae4aa1076e11e90f623c70fa45347820b8dd30f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p29_img1.png	11743	66d930030e7553a16392a593daf727f211d918be7e01e90d7d7411277b222ecc
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p29_img2.png	54633	264997d7d78993d956efa0a22861350c244322db37394bd003c5b061b2ca8f47
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p30_img1.png	10530	ac2f7ff2fbc99313d0ac37a92f3092899bf8e541dcb6cfdd3a6a005e41fdbecf
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p30_img2.png	27406	b5faf1a9861d8a32ddc5c52e97d67e933f9f53f1123261b810eaba529338947f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p31_img1.png	35665	e65a58f2ee1ca01cfe81056e7e8e6bd2087362aea4225c26c835443f1f36a1c8
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p31_img2.png	15692	dcd91c5cacb413abb18cd4412475bae30ebc22c68348e2cb9f2b807e370633b2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p32_img1.png	11582	8615e6ce3e708d3e92411d6b649be9dbe5a2264287ee01eb15a556cfd9b8aa8a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p32_img2.png	37339	acab726564ae7645835d46d3e6f3ec185f17c0417b40c62066dd9124d9392ce0
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p32_img3.png	8096	7e2eb125aa38bd60702985efdd7a0fdfecc8a06a56031598ac528f1a01c350ac
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p33_img1.png	55050	0549a63a5399c7f2612359614f34a1b1e9a14e7311ebf40f848a921319b56f25
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p33_img2.png	39746	aa8b3866011585b1de3d153dc985cc3d45ba9bceeb6377d7c7d866a093ed7a2d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p33_img3.png	27378	958477fe27b0cfe238aa22538c5c77ee2746f92b234645531b37c40aef95b994
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p34_img1.png	28029	b55118a0b172465fe9a221ae52af45a5380a504553d9089eda125d221a425326
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p34_img2.png	38784	296076409fce889d92c29cbaec885aa59f25df6ecb9ee3bc7a83575ee5e020ca
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p34_img3.png	25607	0cca6abdd0e827cb66ff299c23d31e02005134fd889bdf1196824ed6e6235ed6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p35_img1.png	51385	148cae99aab3eb6d147cbed29ac0faaef22b3ca398fb6d6b4b43293476557a7f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p35_img2.png	39297	4a34dc3d11dd2700cdae14071cdbd3060ce8f4a72b86112fc528fcb54b3ef994
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p36_img1.png	55414	57c8748def610ce25648bcafb04aadef1e23fde7942d143f33bf71c545b40206
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p37_img1.png	79650	29e472933761a040d3386440a49e721b47235686ac14deea97de78410034b57b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p42_img1.png	31057	5b7fec33b06ccfb380574731e47bb4e476d4d90d19e43dbe62f25263bbe30a94
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p43_img1.png	38867	c5ad4952b5b504ec878639493ae0b314f09b40d605c309ed11a4c2792264bd30
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p43_img2.png	41428	a45771550a4b32541e7ad4dc69e99ffe0dcaef895ff7719651d69dbc83cda503
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p43_img3.png	38478	1912589ebd14f8f12ec5751cb0a4d17a19437613bc3012f853c835b632a91104
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p44_img1.png	51017	331d2f36e050015a40dfd5545b86de6fc5a1312fb457dba5fed8b6fa6a338464
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p44_img2.png	29785	0aaeaf049ffc1cb7dc6643eab4399c2b2f4c03479dbfafcd6ae830b326880bb2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p45_img1.png	63329	1667f97a1ba79fcff1dfbe6dcaa8737f86bc2b3fa26a5a3f9f81987b551ca49c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p45_img2.png	39208	690d95fdcc2c82e52d851b677788605c70b961d0b250cfb8e4b5b3c03a0af06b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p45_img3.png	72791	f3c82e89e590dec323a798d1a502ffe591108f62f3796c3ff122035c8b16cc7c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p46_img1.png	26410	3b9ce9de2bbf3547126fb8ef6a0a49b81c9e1f03be26085ce5030f1d7531c3d8
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p48_img1.png	5876	134537b04ff6b4bee59ad9a7139e54523f141be3a19af914ded4005471640c47
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p48_img2.png	34493	2804c5769c7ebb02db039721d64d8299033dff96b600b51315b26c505f36c82a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p48_img3.png	23289	3973d51369306da70be5ab61ea27f99e1d2645dd7de3356c7daf5a911f9c1fec
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p49_img1.png	107088	c168067a8c74bc3a32f9d091b8d14007ae1934ad9fd5bc99bb175241fc543c61
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p49_img2.png	111272	c15c83f61c39e6b60e5b1933d2b45b860e9436b5b732b55d7898a29fc34572b2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p50_img1.png	125228	4afe9f1e5bace04ba54c74798d95682cdc6804d083fe90fef8a1e7fa07aa3b6f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p50_img2.png	95641	009fc37136fa36b1ae9d7e2b1f13ef238ff62f736eaf4e51ccff7dbb49977d2f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p51_img1.png	36763	e4dcd9c961c26f3382d6d3a7ae93bee9492ba50d18956c4f74b45b1208956de7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p53_img1.png	44685	954905043434af765cc3b2877e959a3c31cb3848a91217f6f273b570d4e08db3
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p53_img2.png	31169	8a7051dfa475feafdafda422c2efc0f98e0fb3fa6cd9e17d2c3b13639d457d1b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p54_img1.png	31122	59a552a5de8cf2fb9ad1bfec13e752da465909d0161af113f0ed6ee2f8bfac54
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p54_img2.png	2311	e8bdd7e906ac3834cd74a7f93f02d19b6ab0d6605d5d76b9700b31a3b6541224
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p54_img3.png	36894	6d1e9700a58e3bf232eb79dcc473a631cf6d3eeba9335942bc7b71f44aa72bbe
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p54_img4.png	43318	0fac01e81e5e8f31b247bfcff018efa40b09b0796c2e0646decd6e022aaa4104
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p55_img1.png	18982	d3499026908bd2e193e5f4cc1d87df5c95971b0d1083dfee5ef3c7ee75268ff6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p57_img1.png	6978	917e8248fd7aafbcaefdb5b15693e93e7f44a32e6ddb4bb80b3d8807561ae5f4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p57_img2.png	10694	3b52d1b529c9b4cc61839bc2f07ae707406e3367e034b70c5b3fb0f19e217f49
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p58_img1.png	35223	4a126986032c3d3d9a2c92b8fc430d55fb7f1ed4de7a0dac1696746796215d4d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p59_img1.png	14992	4480941309b3bf15d83a673e3cfc4816a7a4ae9328541854be14b0d1fb7ace3c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p59_img2.png	9872	c6d004f261f63e212213ae41b8cc951971fdffa6b8e6d569810de43154b62530
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p59_img3.png	38245	35f9fb8af22e18cf56e6e4abe4c5594262aee710bc61c974ce0532d02ee3f851
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p63_img1.png	16044	5fb32f6a59141cd3035f0a3c1eb79511389cc0ad0543626c5e79f6ea6477f8aa
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p66_img1.png	54031	0371503e1facc137f3fd723be11ddbff9c99b6da7b7c85aad4a0f43cd3e8f73f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p66_img2.png	42046	631afadc66be6ef8522cc901ebeda3284a1a10411ce51f98ead089fd9fcb02f9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p67_img1.png	39271	de19ec299cbb6cfb079d0f5848a11e4380b47397fe1b76e8cfb51ed08593aaed
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p67_img2.png	21546	e8c874b916225edac833ef58d2a2ad7a2ad7ef6dfce64631836a21cef81a5d87
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p67_img3.png	28652	8fba93d0471207322878e3c2dfd198de71b49d874b1a29007d0e25c6d8dec9d3
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p68_img1.png	131363	f8833dd5b91a0a758005d711550593aef0bbd5e0a520fdb123bc6954bc72c61d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p68_img2.png	2311	e8bdd7e906ac3834cd74a7f93f02d19b6ab0d6605d5d76b9700b31a3b6541224
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p68_img3.png	36510	4e5dd7a7805124255b4ef72b09920c485529b85066da1d5bce86c3fa94b28c81
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p68_img4.png	73098	25948847ea8592891876157868550809f014a93acc098ec5962a7d08ed012b97
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p69_img1.png	15481	2e859237d0ae043776e1bea138ba653a518ca90c5c6c69137f2045e229df17d6
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p69_img2.png	174681	0b3ab0de5df1551131ad762a1356f2eb55bf6e5cae4145e8f099a458f9402012
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p6_img1.png	44136	370b0d6e4deeb3f23bf69ee852e45c3d10b0cad3e96024eb31e88df008da4dd4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p70_img1.png	79174	5998ece04b8c3d65876493ca3f499c17f92a44437f1e4f30a6b3d074e5dec7f2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p70_img2.png	48780	567ed3f9568f58d2b37287f5352da9ee1c9623a1efe01a797ed19d7d417931ca
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p71_img1.png	22345	05f7151ee9db00490a86aa9bcf1d3a153bea32fa8e4d584b65084762a85899f9
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p71_img2.png	79011	f287f3a2afbb52259c70a8f242b1c9eeab1d267b3d4cca80ba640bc2b6c4e388
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p72_img1.jpg	10966	5b984086a0e51aeea6f3b3f182c1af9cbfe7693c59f8d59d3b37538de11ec66a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p72_img2.jpg	15116	85ead02c65976d31b724ffa80cd2869f393195b8c0d5b064d30701a3620efe38
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p73_img1.png	42617	baa95cc8f097df9c2a2b25f122a79a9db416343835feb7628d80dabcc062a4ac
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p73_img2.png	49475	bd22c4da7260c88fb317ea8ffe533630ee7d9613200a04c5f8c5d90d713aba0b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p73_img3.png	63199	a568e43f1809a41958a68fa42284227a185682597103d67e18121d5ef57e483a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p74_img1.png	15904	51696fd5967671b3fc403296f7beef5fc5f8619d9c8f109d49b594f30082f6b7
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p75_img1.png	28563	58852f0eb5b0c236af90c4ab853623ebb257865267902bc7e274ab66fcbc8e4a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p76_img1.png	18187	5e16cd2c58babbd13b911ec46d90da1210b332491eb382bc867548d10ad1951c
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p76_img2.png	39289	2eff7294cbc10c7ec67e914c89f77103f8974ec625dfb999055e7feb647f2f75
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p77_img1.png	62406	26d0a3b5f65a547c93e4c91a7e682a02d40dfc6262413e5aa49464ee0c5f0acf
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p77_img2.png	92883	de2cb6f2bd09c25f52065a76500ba2abb7df39eaaf87bc274b20648a13f91c6f
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p78_img1.png	104980	239f5deea059b0fd1ef386b5b74ba65edd456a922f21a1f2dcfc099b93a8f889
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p79_img1.png	98430	5eb4518fcd7d75dce3a9ffaf6250de5a4b38200ee0ed7184f6ac589737254529
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p7_img1.png	44527	ebee413c442fb1a0452fdba3aeb3bc1088f043d480bd59ef5ab9a6d872f42433
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p7_img2.png	24847	5a57bb2e389b8dee8431577ed03dd539cc9e2dd165cfb1e86c9a12cafd0e3835
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p80_img1.png	33555	42475744bae5187d2ee0b52d963d22abcb2967287bad577b38be98276b4aecea
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p80_img2.png	178867	0538d558c936e384bc5e750081e1758c637442684a34be58a4ccde5f1eedfb6d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p81_img1.png	32018	6d13e820086f1e6f7e6d405355bf9b40fbbaf0ed76a67e8e7e13c4ee5ef74578
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p82_fig1.svg	119248	03fc09709a048638ced9a9099e4f144c16dcabeb2dada8f23bbef93ac413b643
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p82_img1.png	30424	acbc8a7b66efc92c91bbb62316216a5de1a3c5746587ada70a2bb1b6d4a28296
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p82_img2.png	32928	1897540fcd40abf983674409a634610f309d646426b7bac7cf857854ea3165ca
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p83_img1.png	61152	bc510176c08ce733e90d10daf601052b864100bc8c539a3aaacbe31f543689c1
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p83_img2.png	50661	3aec1d3c29ee0bbeb4e830193e6dcdbde80a66092b84edb769f9d5aea94e2709
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p84_img1.png	29748	d2460692891f12efdb49680b23c99db61c5ecf41983cf2466c826d49c6644b73
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p84_img2.png	58717	b4f1a5ab87158435e5e823fcc42f0d8457a4f59343c00963b1e335a9088c9efe
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p85_img1.png	15599	f321f335514da1b92a249776a2d3400e79994ed31358ed05d38423d37847e23b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p85_img2.png	18949	33bbbf64fa2534b974f130c43476af6191b8b4465a4a0c2cc0d6ba68bd1de274
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p85_img3.png	50013	fdfeb6151ddd2561a97e7ad7308f1a3abb49567c50530ccb5a0f70addc63d6c2
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p85_img4.png	20730	9b95f9ed85553d0456190381a4f2a1661eb6ebcffa3668d5d49e1628e139f04b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p86_img1.jpg	62288	fded9817a7c4833a40e853d66d1119cee3e4626bb91c0546c3fe00879557758a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p86_img2.png	76686	206847db10f7e9de0f47101e35065ba1dd3dfc457872f6811cbc2faac5fc8b68
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p87_img1.png	172093	d36664c556857bf16cb623c43d35f1a2117235117c5eb21edd4981706bc721c4
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p88_img1.png	136190	7aee579115c104450a7557c1a50d0e57c0619aef4b58a41ebb58ac9c910d6ec1
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p88_img2.png	247508	5e4b3b3b5f9eeb23e9cdcfc38c6f3054fbca80db49926592eddc935889acccd3
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p89_img1.png	51062	b3bee4abbb7affc6c399f3a3e6627740b4ae83e2d6ed6e75f295c3f179ea5b2b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p8_img1.png	47670	1bd4718527f09349cd7e6b135df55e1f96e323834d87537d02e3d9d7d42d915b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p8_img2.png	13932	e9c6390b69001b0f83bb100eb2567d14340ee4520db6a26e873600ac4d7a835b
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p90_img1.png	87065	372faf19b20dde7a7b8a00f4ff54c72f7fe804a972ef1e42d9b37229e2f6a01d
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p91_img1.png	82199	426ddeebe04f9935bc70c603c38cc0229b59674d22a96233730cd0e46d40e8fd
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p91_img2.png	46040	73d051c49e4abe32ab066a119ea345946d1c8ee21f497958d119f7807dae9fce
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p91_img3.png	43037	c6902ba11c171d880b21c38bd1d2e73ce4c37203f9812f3e34fb5fdc1d542987
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p92_img1.jpg	116270	073c8be995f28827946281c97763c1d6c37cbc3401d32c950a2c0a144282ff16
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p93_img1.png	36973	259d331d39b039e0dc04a4aa0818a821244873ff1a198f01645fc5fbde4c3719
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p93_img2.jpg	10557	f7547070afd66a09210a9a50acf764c052a278001f082d6431c9ce61ee06eb69
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p94_img1.jpg	12359	e65e82660ad1f566aa3c025ecae46b289098b7992b216c7c8a5442ea25487cbe
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p95_img1.png	45864	f36301b310f7fa00d5659c3d5b581f6a951d2144bd5ce52465d1980b5863f7ff
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p95_img2.png	150962	b0becab43456623117124be1149d205fb23dfc594ae02d1f732f7b7093067744
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p96_img1.png	25322	4e2853dba55b5dd4e491867793f4fd66e60ef4262a10a183efa1d8eebb2ffc0a
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p97_img1.jpg	67763	2327275be9b66d03d296dc3da4cdc85761594dd61c339159209faf61af6eb7bc
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p98_img1.png	50404	4a98f4c7d30317ffca1d6974e8ed76fa38ba777eeb09afbacc24630da6241c95
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p98_img2.jpg	89264	a8c9a860cfcc0b0eb58dba900f70f591bc48e9c01a907e69785d21c363fd39fc
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p9_img1.png	24711	6d66f47db4e111b04ff5fca8d3e6075ae498259e3ae570ff158b13741fa72087
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p9_img2.png	17331	d3088ba435cbf7f23e55f37a2bf6aab6bd1783eaee2c90dc466ddb436d665794
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.md	339928	ceff8ad8b1f0e3ebf007559e2ede4cc7fa7300487fed3366b96f91cfeb92c132
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.orig.pdf	19974172	07c2da83efe777da65cae2a23f77bd9f9e4459e217060eb6a4d2889d773872e0
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.pdf	19055819	1e7b190e1f2485d02ca556622a0c6d4c835a5bbe08ef36ef4852a8df787e1423
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/IP Used by the Image/03_ip.zip	10397400	01a41571d86f391b82bf74fe104da7b125bb6b828939bcfa66aca1b44fec2731
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/IP Used by the Image/03_ip.zip.NOTES.md	3671	788d8f4ff114bc64be567b422596a67c938ed79e312f4c9b72143a4cacaa307a
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/ibert_ultrascale_gty_0_ex.zip	24263	7e931f023d7ac873acf897ed68a0e0e53b8e1be2ebe4ac9b94465efb20b40c9a
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/image_ku5p Test Tool.zip.REMOVED.md	1693	e91852cd9e15b012f7898c0c9f833fb15538dee5d6216ac9c7a6a54332c3c09e
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/image_ku5p.zip	1425006	d3e7d2351f9d19b364eb5a824c71d53f7d508575dd246ae27199b90406966066
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/program ku5p/download.bit	11224657	9298ee62e07edbfefe7f2babf6105148b000170c173b8d5528be5875574346ff
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/program ku5p/download.bit.NOTE.md	1772	0af3fed923cc7de82b70767a9423c5a3d3f83059c2dcaae6e8df8aac7b3b8e3f
+9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/program ku5p/program_qspi.bat	115	4e86eae8d36655f6b744b415df89ffef10ab73275d59cec8d9dcc609561d877c
+9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/12_UDP_TEST.zip	62269	a2179abcf394c938241981454e38aad723c39fa53f2e665977dc47d3509ab1fa
+9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/ddr4_0_ex.zip	2704680	62246e168a11db077250d09b23677db625adc8794712b0f2b89322f939e1586c
+9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/pcie_speed.exe.REMOVED.md	1459	c49f12945719b36f97cac742c60cb79baa5bb02a5fa8b136ea62679a2fcdcc87
+9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/pcie_test.zip	41117	77a56d31809150e3c3b8d2da6435c432c1f2f6cdc843c69bac873ba1c6f7183b
+9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/top_sd_rw ku5p.zip	172761	c8660804e369a9e9523347cdea88663a6b8da1dccc15c3c58906d9631d4ac21c
+9.RK-XCKU5P-F Dev Board Materials/REFINED_NOTES.md	43917	f3fa69d7d1354cb5f7551bd421dfd62b1e37251c6a32dcd717f588329925df84
+# 10.FL3014 block generated 2026-12-03, updated 2026-12-04
+10.FL3014/1_hardware/RK-FL3014 V1.0 Dimensions & Reference Designators.pdf	137120	9550770170b0a05119e353df1a97420558f5a4a8fb67c4be639c8d95aca3fa14
+10.FL3014/1_hardware/RK-FL3014 V1.0 FMC Pin Definitions.orig.xls	29184	3ea4652bebde0384512031f3279fbf244a744fd9c4f04da44923ec95841e1bdf
+10.FL3014/1_hardware/RK-FL3014 V1.0 FMC Pin Definitions.xlsx	8806	026e7bc3a987b2f02ac0ef65b9d990d2b32526d0572fc165827d4b75dbb0bfae
+10.FL3014/1_hardware/RK-FL3014 V1.0 Schematic.orig.pdf	193940	a65a9ca8406ec1ffdeee886e8eb99acecd2c3835ba02325613dd663e8e2a1fd3
+10.FL3014/1_hardware/RK-FL3014 V1.0 Schematic.pdf	254491	240759c787d02bd03eecc2965e56c95ef09a692bb8c7399a6a11645673a6cf5e
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p10_img1.png	15826	30db92c49ca4252ac403f0d207bb016b23cecfaf701230357301a58d3981f1d3
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p10_img2.png	13707	979d1ed70ceb484143af94227cbc57482e4ad15f32d9a8e2c1340f50b5202daa
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p12_img1.png	46590	6053740192186e87971caeac0082339d835d1cd41240586187a0dd186115e0f3
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p13_img1.png	14276	e3500df5802e47afc3b60f3c09018a95a3fba3ff65c2844375a1456fb411a1ba
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p14_img1.jpg	69407	5f460dc699dcabd6d91eb223bab8848dabf82eb4b0f365d7910c6ad92b09e5ae
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p14_img2.png	21103	0c0ba0b044f7f07c362078a6dd07fa26ae03aa90260fc62db9fe7d43aa07307d
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p15_img1.png	72001	7730f26d76b1e12c2277329844c8139df77ba1ecc2df3545e6ceb4a63cf16420
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p16_img1.png	59750	7eb4f982c158c95d7f353e07ed0d0e0fa0df5db7ffce5295e8841a67ce0e5b40
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p17_img1.png	28875	d2984e0b5157734be6e3a53ba5f4ef6cf6ec3beb2c2789106082ef02c37580ad
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p25_img1.png	21977	15c21469ef49dc5a8b08b08d1e7451e3ee2af121f97fb95fc45979bf7e7c613f
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p25_img2.png	19800	5b09728543422ca9aa1053bbb3d92fe79adc1e816d3afcc1522c819be5eee2e9
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p30_img1.png	87756	38d037f18d0205290d28daeb944f4603255757780815b3cf3ac41c819971e715
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p30_img2.png	20027	ae2c174625b50a354196d48cada32170d0c3ce19a3e17bc147befebd2ef7f8cc
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p31_img1.png	2336	c1a2b63e6964b9e43e4c0fbbb8945bd0f29432c671841d67797bcb938741a955
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p31_img2.png	7206	0e6d7e5f2caa0d6fb7ecd1f954aeb87e4d136e46e8e759d873b56e57bbe1b69b
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p36_img1.png	11281	f5cfe6f7c970883e9cef720fa99daaa993e8e0cf1271add8982507e2d3b546a4
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p37_img1.png	28636	481502b250a5459a831746fc0cf95aac483ec7954417fa1d12b2902c803a19a5
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p39_img1.png	16875	726a9884783ae7667698ece6da887d69111ee191aa18baf270b9861b98ca0ec8
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p39_img2.png	2398	8375c1e229967eed1ab54f98d7576d8ddbbe954b21546d3fe09176154edb94a8
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p39_img3.png	99364	0e02a4489949672c85763320133bd96ba6e264fd8be4748d8f4557c55d680d63
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p40_img1.png	14427	aa08ba14eae3fa376074b7932ec3c35b959b0a16fada8bce17133ab9c29e051a
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p40_img2.png	2546	6a86f02b6f61f0ffca0e6edf5a4c950d325dedb6b390df341bafaffb18f9efa1
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p40_img3.png	94452	9389e275d842677aaf62f8c33cf6fa58dea6ef9bf0d32422d815c468883ddc5d
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p41_img1.png	8777	7b279830840d689438ff16fd5a4451186d9819a44c7c3c151d10a4327a2979e8
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p41_img2.png	33953	584355b152af5f52d9e04cdd0eb8d66e63f7c113c3be0462ff9bcdae114352c0
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p42_img1.png	12189	d1dfe4a967f7d06a97417ceaf690c762a0eac89fcea422e3325d0337eb624f60
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p42_img2.png	38448	bad697b3ea93f6d589bd4a5b6a286db5189c46f98534d67633c3d7a224e44eca
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p43_img1.png	12024	7b444360ce972c8c351264b5b5bbe242f639f1dfa60506fdb979f5d38b7be0f0
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p43_img2.png	40974	9316a3cdd9461ef38aaedd79263d24110088612eb857f55c70bbf4d15ef6a807
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p44_img1.png	81029	41ab31549aa8830c07c626d5a1df0bc72cc8f54d58b72029e1c5dd03b9166421
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p44_img2.png	82856	8c98ed73a9c723be8bf633dc9b4ecae357db570bccaec33bc80c51c6e9e3172b
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p44_img3.png	5118	401145b194cfc65f0bc1707f8c095efc5079c3b85d22abfa8123ffd907e2e23c
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p45_img1.png	9633	84e08d0328b710c13b398533d6ca8fc3af7eb663d5b03b4ee6dbdb355c3de18a
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p45_img2.png	8627	6d106c97f60838ad545bf6f9dc1079df45754405ce7adc7bea232fadb7d32e73
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p45_img3.png	8741	30bd980803bd103c5681f72be42ad941807a49c4fdf692b9c44188d69a35329a
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p46_img1.png	8617	6e8f11935cee6386cd9bbaf8cab338ea0b0c8aa97a6904a707c8cd9f8ed159c7
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p46_img2.png	10116	5d623ee18f419376e5eaa5c7736daff9f2dcea602c814817640869c788ab70d6
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p46_img3.png	18852	0dab6e0da706854966030886cf31fcc9e946cad5726af81d298ffbeca9fcbe69
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p46_img4.png	4701	69d8e6a504f0a31b8fc9c3a47e1b3a00d21b667903fdac165730f7211f0aaaac
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p47_img1.png	17190	3c2ea924f14e5d41c21aa5bd2521d4b9b132f69e37854dabfeec7cda9ac1aacd
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p47_img2.png	20645	7d972c655e630070cecea6e9ff4d7dedd7a68e2a808d939e682063b49cca2856
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p47_img3.png	17501	e5ce7d795def2c8fc44ba7bcc234bc6473b4735ab9f9b895afaf81ceb080d86e
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p48_img1.png	39792	71af91c7cb0fb5681a1ed39dea586a458c730cc970f2854a2a5c1dfa8a5cbab7
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p48_img2.png	8151	0773f3e2bdc158211f09356315a5e2a833011c3706823a8af223d147a7739112
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p49_img1.png	11035	d3471186cf6df37cb1179bbdafa66d9a6c0630d39d3f810ce7f16ca56a2d7ea2
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p49_img2.png	15904	4976fdae801765eddd9b48d837b59d6953864ea586b1dbeecc40a293651feb72
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p49_img3.png	19620	892bd0a6f04bd510423a32eef5916602a12755fc818145fb429bea3452c1aa70
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p4_img1.png	11509	45e0e1b0e4ffb5df6a4a7bdbb3264e0700bc122b958c9053bbcc33d17dbb4cf3
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p4_img2.png	18397	6fb9a35843586a14f6574a9ab8f7d7fdbe57f9bb70d6744492e15dfebbe6bda8
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p4_img3.png	15200	2a018faadd2fe0a2c835819d1f61d8ad5f13d88305ebc1970d1aa5d33e14b6d8
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p50_img1.png	16242	1dcf796d6712ea517ec4e3f917a0156f9615211d1828e67c56fb57ce87618bd6
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p50_img2.png	17514	dcd7be4855fff011b899f60bd6c9713ac4204225f945adf7beb5a65c085b5263
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p51_img1.png	12606	dbefcc7a0e54ab6b6445f1f3cbfd26b0bd35aa483c23622947d85bea9a425700
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p51_img2.png	10145	68d36e2bd7b9b3e6b1c9c45db7fe9a383d67ee65ff168c53fa65002d88a6e098
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p51_img3.png	51358	8f03546b58db44f9a51e68f5b5c766ddd774291beb36a2b8e42d294094b1fa9d
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p52_img1.jpg	19943	d441ee06e6358929a4a810f92ec61a180294c7d13c3878b164abe9a029b64f1b
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p52_img2.png	10593	857fdf7f334227a4f8bd2c176c9a440441f13ba1da6c28ec547481b9b929a6b6
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p53_img1.png	26727	9ac51113ed092dcee5b0276342a1e92350e63ccaecc308ade85236e4a160b47f
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p53_img2.png	1503	f9a59bc1ca411e51b5bfc94f0831b816d7458aecf288e55b77235af45be6ff58
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p53_img3.png	2079	18450c22419e34ac1b3065ce757d32713ce4fc329e4dd24775a156b992507d71
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p53_img4.jpg	30647	74e0704a3bec911d4640147f15e62a3e9a08452bd33c0692988306bf91ec11d8
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p54_img1.png	3903	a0169bf902a5b4797b351a2454a59ccdb1425b62dd737452d44cb47b4fcf5edd
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p5_img1.png	19670	483e97e5e1a3825549e7bcc20fc16fe8e9b26824d67281c079922f7163f8e1e8
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p5_img2.png	18954	29a1ae71a2532fb9edf448066c1732a967337040adc89688717883b44dd23e99
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p5_img3.png	10238	9d11ef53cae1fc7d5e01fdee7b3159e46a2a1f17c1f4452cc00be6412b7fd01d
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p6_img1.png	6567	4e4d3288304fb2a5a16d3b8cafa76ce72c8457d6554d70c23464855f22176664
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p6_img2.png	60049	b837b870989076fc07c2d7f19bf7339dff2273052eee47120ab70a9d83ec3485
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p6_img3.png	8353	2f257f2774c356acda2daae6382da1ffbc5303ffc18c1a1c9fc11c17e640c8fb
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p7_img1.png	164215	899d25d38470392b017804b66920d362f053685fea42ad931e1090464c478e09
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p7_img2.png	40471	e788fdf56623980f02928c8ae748f999a04d5c3c5bca687df9730f47221aa243
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p8_img1.png	19147	a21a7e2be534f2462f5fa75db304a1b8d28978aeb496abdb8e553b7167dcdc39
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p8_img2.png	3915	3c44c9c4724acbb9e79f59d4668f3175e5e05108f139941371d6875a29557162
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p8_img3.png	10834	2a1b3fdd7eed03fc01f559009c5ad1072c5554bd7c1407c0cfa3edb207e25b4c
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p9_img1.png	20189	4d186b9612002d88d2d5d86bd1d05358e2689244acc5df648e2be8c468534a1d
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p9_img2.png	6375	bdb6128e83a931442a4d1df92755a0a855d5cb396e119f3a53a0ceb52c2ca9af
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.md	49334	72dda9db70e159259c8e1fb7c7ac1124af781e9ca89149552ea12c476b779311
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.orig.pdf	2541167	fac173908dc7d877655b6df05c7cdaea6c1cf6baad22a84564daa37c52ad95e6
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.pdf	2138082	48a312b66fc7cb8d66462276e286ea9be7d67f8d033efc42275be8cdaf14afcb
+10.FL3014/2_software/RK_KU5P_USB.zip	76876	180e53ee0a54cc7b45ff4775ebefc65f3519ac513618fe042e6551c5b84894f5
+10.FL3014/2_software/ZYNQ7020.zip	367733	2eb5c700f738e13f9e84b85d84d9bcb97254c06278a46d4515ede1a44cceb19b
+10.FL3014/2_software/ZYNQ7100.zip	279167	64bf4b2fa61207f5255fa8f662a1d55b71f622dfddeb8836eeec4985b1c40626
+10.FL3014/2_software/ZYNQMP_15EG.zip	269209	c56c94fc73170c9238a9f1b93698ec557c7ff3dcbb8a1986c8af9a78e8f8ca40
+10.FL3014/2_software/ezusbfx3sdk_1.3.5_Windows_x32-x64.exe.DOWNLOAD.md	3614	a3abaf467c5244d08f7aeeb2018591f8eb5af3af64692fee2b4d5cd15790b0aa
+10.FL3014/3_reference/CYUSB3014 Chip Datasheet/CYUSB3014.pdf	1439784	b36ce40309f40b50c0041ed787f2807fb3913f9bd2b076519f50dc7607c606da
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-52136_CYUSB301X_CYUSB201X_EZ-USB_FX3_SUPERSPEED_USB_CONTROLLER.pdf	1397694	841fc741570636dc95710c48c10397fa3eb85cff2846910564b15f488f7c16c6
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-68829_AN68829_SLAVE_FIFO_INTERFACE_FOR_EZ-USB_R_FX3_TM_5-BIT_ADDRESS_MODE.pdf	526139	623c89773fb8473dad929f604488daca6f19ea5b07b869ed1d461b857e7db0ed
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-75705_AN75705_Getting_Started_with_EZ-USB_FX3.pdf	2008747	3a923e8c936b37991cc176c323e20d6e78e379a2037e7fa97899a697e3dd7d7b
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-76074_EZ-USB_FX3_Technical_Reference_Manual.pdf	5341323	006cb88de1868d7406ed421ca1a85c1b80d838c79d8bd49e0f2fce1d7d97f4b6
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-79276_CYUSB301X_CYUSB201X_EZ-USB_FX3_SuperSpeed_USB_Controller_Datasheet_Chinese.pdf	808311	f9fd7fc77b484c129cc65396a3c6addfe984985c5093079fdaafda962ab4bdd7
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-79276_CYUSB301X_CYUSB201X_EZ-USB_FX3_SuperSpeed_USB_Controller_Datasheet_Chinese.pdf.EN-ORIGINAL.txt	1286	66c07cf9159b8861b2836c44b4ded867fb9ad9e9704a942bf19a587562b9bc42
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-88777_AN75705_-_Getting_Started_With_EZ-USB_R_FX3_TM_Chinese.pdf	2508896	08baa7227dc1a9a071163311f3ee8a2fa9608d0d716cb0a107bc34f5cc88e4d4
+10.FL3014/3_reference/Cypress Official FX3 Materials/001-88777_AN75705_-_Getting_Started_With_EZ-USB_R_FX3_TM_Chinese.pdf.EN-ORIGINAL.txt	989	cc3cf3f60b30a0041b1c29db848186e21b635217b214f8ae9c20bf93dd6a23e0
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN65974 - Designing with the EZ-USB® FX3™ Slave FIFO Interface/001-65974_AN65974.zip	507179	5c8472fd922abf4583c6ee1db023d016cfe90f13fd6fb08f26f30621b6229c92
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN65974 - Designing with the EZ-USB® FX3™ Slave FIFO Interface/001-65974_AN65974_Designing_with_the_EZ-USB_FX3_Slave_FIFO_Interface.pdf	3405409	c038e9754be9f47bdaad4dedd9204320b25e36a2164aba7ccd85c5978467ec11
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN65974 - Designing with the EZ-USB® FX3™ Slave FIFO Interface/001-92219_AN65974_Designing_with_the_EZ-USB_FX3_Slave_FIFO_Interface_Chinese.pdf	3328365	e9eca77a7ea6638ac1579c83eb30d9187bc165deff2e3af1df3575a4bf00eb30
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN65974 - Designing with the EZ-USB® FX3™ Slave FIFO Interface/001-92219_AN65974_Designing_with_the_EZ-USB_FX3_Slave_FIFO_Interface_Chinese.pdf.EN-ORIGINAL.txt	1122	0ca0a3d28ef6fd325a5db2d892a2b2d515d1a31ebe2d1960f47ab61d92331e3f
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN75779 - How to Implement an Image Sensor Interface Using EZ-USB® FX3™ in a USB Video Class (UVC) Framework/001-75779_AN75779_EN.pdf	3169101	dacd4cfaba38f1f937e7d6b752902ab96fec171a64a2d2e1c7a51c5fafcafdb1
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN75779 - How to Implement an Image Sensor Interface Using EZ-USB® FX3™ in a USB Video Class (UVC) Framework/001-92220_AN75779_CN.pdf	3981686	1c861308f7e134d34c7d8e500789f218eead3651f6873c19935dec86a5b79287
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN75779 - How to Implement an Image Sensor Interface Using EZ-USB® FX3™ in a USB Video Class (UVC) Framework/001-92220_AN75779_CN.pdf.EN-ORIGINAL.txt	1199	608952528b9e3093209d9cbfd584158ae2273bdf21a16ea7bb427c99f9f57279
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN75779 - How to Implement an Image Sensor Interface Using EZ-USB® FX3™ in a USB Video Class (UVC) Framework/an75779.zip	123225	eef273b7e97df30e2ef4da7fb0511b140c110708df95996b386dde6003590532
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN76405 - EZ-USB® FX3™FX3S™ Boot Options/001-76405_AN76405_-_EZ-USB_R_FX3_TM_FX3S_TM_BOOT_OPTIONS.pdf	1886528	460f4481d4a88fc2a07d91d4eba9b507688ba29c2bab610dee00073c6137b625
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN76405 - EZ-USB® FX3™FX3S™ Boot Options/001-98024_AN76405EZ-USB_FX3_Boot_Options_Chinese.pdf	2452670	6a77a2cd5f62cf32ed09721e121b7e5c62045f3a4ce13de4999f50bcc16b2291
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN76405 - EZ-USB® FX3™FX3S™ Boot Options/001-98024_AN76405EZ-USB_FX3_Boot_Options_Chinese.pdf.EN-ORIGINAL.txt	1047	724ae4f78fd4a4f4f7cb84e37959f0bd9ce3ddcf3e337066defc05122519db0b
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN84868 - Configuring an FPGA Over USB Using Cypress EZ-USB® FX3™/AN84868 - Source files for FX3 Firmware.zip	728761	5b7aa762bbf81dc05d00de3c6398dfcfbc05d69adb550a7169f70044e3f480f8
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN86947 - Optimizing USB 3.0 Throughput with EZ-USB® FX3/001-86947_AN86947_Optimizing_USB_3.0_Throughpu.pdf	714442	bdc3ab491850cac022429b9b0850279e0fd99b75c45b522cb52be54ac3f80b04
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN86947 - Optimizing USB 3.0 Throughput with EZ-USB® FX3/001-98020_AN86947_Optimizing_USB_3.0_Throughput_with_EZ-USB_FX3_Chinese.pdf	1126807	be9700515c620a7c4417a1e19f26b320536670b039064f748185b5eda3628eb8
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN86947 - Optimizing USB 3.0 Throughput with EZ-USB® FX3/001-98020_AN86947_Optimizing_USB_3.0_Throughput_with_EZ-USB_FX3_Chinese.pdf.EN-ORIGINAL.txt	1040	266674ea3471d1df5d591260035e8747cd1503b1470b88e6fb6b0c32d892a432
+10.FL3014/3_reference/Cypress Official FX3 Materials/AN86947 - Optimizing USB 3.0 Throughput with EZ-USB® FX3/AN86947.zip	11249260	2ed9c2a3246909251de21553344702c824384a8534c2222702e5476452ef6c83
+10.FL3014/3_reference/Cypress Official FX3 Materials/Cypress Website Materials Link.NOTE.txt	1486	98089155190a2152864ef933ad6e03378d6dca3c681aeeb7a2db609249c42014
+10.FL3014/3_reference/Cypress Official FX3 Materials/Cypress Website Materials Link.txt	94	276b7077a783ca504636dbef5c3784a17cb820845211a6a54218874cacf2fec8
+10.FL3014/3_reference/Cypress Official FX3 Materials/Cypress_USBSuite_Application_Development_Guide.pdf	611288	9970fec7ccc0928c2ffae445d8f9f444566174717846e267ce8ccac377e64bb1
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3/001-88725_AN70707_EZ-USB_FX3_FX3S_Hardware_Design_Guidelines_and_Schematic_Checklist_Chinese.pdf	1079769	04acc9740a060427bad4fb3775de7a5ae0ae290ce01c07928c5a0e1aebf68e26
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3/001-88725_AN70707_EZ-USB_FX3_FX3S_Hardware_Design_Guidelines_and_Schematic_Checklist_Chinese.pdf.EN-ORIGINAL.txt	1178	5434cd3e1b8d2e9ef3602b78a3fafb2ed34b1bf26100ca29a87985593a948506
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3/CYUSB3014 Chinese Datasheet.pdf	446560	f33632dea46d1037706fd20b18e2f58d18d0f471e075b6f320c79b58a9d4745c
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3/CYUSB3014 Chinese Datasheet.pdf.EN-ORIGINAL.txt	1411	2cee7f6d27f979553658cefb973a727442f4c2e24d2834474a5b16bb7aaf8043
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3/CYUSB3014 datasheet.pdf	727542	f44892aa3258469f9c2ba992c6e1d16b0fb358f230c1fcff9f19574fd166299d
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3/EZ-USB FX3 Hardware Design Guidelines.pdf	318117	514d6b339ff3627bfe917e39448bd74781c0e3fe66a6685ae8f3390c37b4204d
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3/FX3APIGuide.pdf	3020391	90679c4853aace66aadd058ed96707e53ee87524b6e619aabe581bd9332c73f3
+10.FL3014/3_reference/Cypress Official FX3 Materials/FX3_PROGRAMMERS_MANUAL.pdf	1006637	9eed8925bfd014a2fc40a5ba0086a23d3f8fef271ae107336a848da4d4d7e8bd
+10.FL3014/REFINED_NOTES.md	89902	eb662daeaf7330581c9b100f3f3509c4ba0c351b7b65e758fd4504d56ffcb310
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p3_img1.jpg	82671	d1180679aec63cf51e5ada1a3a0074890b90a429125a3fefb9f5d754c70bda18
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p4_img1.png	29603	f758a2402e404426621f6436f5cca1eab0ebf36730d07f07828f54bfd7fd5b17
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p6_img1.png	46590	6053740192186e87971caeac0082339d835d1cd41240586187a0dd186115e0f3
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p7_img1.png	46324	0cf48575acf971d78661efa68754e202d4860b005da80850250386e64b7b16ec
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p7_img2.png	61897	880fc6873cb3c65d7a896c3f3ee4dc4a745aa36a86202e522ba6e31f13b6191f
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p8_img1.png	88073	12fee219581285e27a36e87302e58f20f7709c0f30eca2e3e817cd49f59b0a07
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p8_img2.png	71243	17cfe0fcc0a4efcedd92a8521a14acfb1b9b98290fb96a0c6fca894c7d2cd533
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p9_img1.png	6998	f6a4f2b1915b810f8ec996a5a05b79bbe24842c252b87cc242269410320ca4d7
+10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p9_img2.png	6076	6a544837c3951a0930fcddc09b651ee758f830b2af5326ca7d885a7f073c38c4
+10.FL3014/RK-FL3014 V1.0 Product Specification.md	4522	5c46200b2853f5a6a22cb155f981fa5df5e8dab70a8558cc4cf38be8dbfb1de3
+10.FL3014/RK-FL3014 V1.0 Product Specification.orig.pdf	725727	7499aeb5ad33f89b070b39c2238cf5cd24ed506b654ce070fbdc218df5b259c8
+10.FL3014/RK-FL3014 V1.0 Product Specification.pdf	487749	ad11124146afd5279206953a9e9079da886befb125571dc67d83e301a4da8b91
+# 11.FH1159 block generated 2026-12-04
+11.FH1159/1_hardware/RK-FH1159 V1.0 Dimensions & Reference Designators.pdf	411960	059f21cb8d12ae115c09a9abff55dd1aaef8730c418a8dc58a99b01cb0208914
+11.FH1159/1_hardware/RK-FH1159 V1.0 FMC Pin Definitions.orig.xls	26624	7d6b04fde52982225e4bba200497e2509f43019357b3b818b0ffe217be1b866d
+11.FH1159/1_hardware/RK-FH1159 V1.0 FMC Pin Definitions.xlsx	7012	7aebcccc4dd8e6113ca7a47b88beebead57efc17faad5f96288881c9e3895727
+11.FH1159/1_hardware/RK-FH1159 V1.0 Schematic.pdf	587024	0f44c15efd6996004634bfb7d64b1f198c85dce81c9b16ff9c96b8d2212fdc06
+11.FH1159/2_software/RK-FH1159+V1.0+FMC Pin Definitions.orig.xls	29696	cd0616726aa8fb681be1b947b2ab091efa0cf53d763197db0e13c990a8509b2e
+11.FH1159/2_software/RK-FH1159+V1.0+FMC Pin Definitions.xlsx	7373	d762255742d091f552d901334cc54bb8a92e877449d6ba6a156a251127978e82
+11.FH1159/2_software/XCZU15EG/ZYNQMPSOC_15EG_HDMI_4K_LOOP.zip	7085686	9fde6ab50846c19fee8de8cbf70f7b23471d7ff5ed8637b0d872b1e206b89673
+11.FH1159/2_software/XCZU15EG/ZYNQMPSOC_15EG_HDMI_4K_TX.zip	8296798	994165b536d885898c8a9d97e497ec12cb95df92d0bf8503bc5805064ced1712
+11.FH1159/2_software/XCZU19EG/HDMI_4K_LOOP_19EG_FMC1.zip	6936507	0f0c535532e805f7fd7fe0d0fa8203610c4144c7aca47744987509ef0cea6c56
+11.FH1159/2_software/ZYNQ7100/ZYNQ7100_4K_LOOP.zip	4760142	9cff12a8cd343cd98c16a422694570a6f3894ba81de6c786a9d3644883a6ada2
+11.FH1159/2_software/ZYNQ7100/ZYNQ7100_4K_TX.zip	3211917	89b62b113c3b54567cd10079e058d7e0061adb67522490aacd1e704421ff9243
+11.FH1159/2_software/ku5p.zip	4598845	d2491fc12d0a7c7a78107fea75a4182c285552b4f01d44206b2b6ea428e59df8
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p10_img1.png	42941	11a096fa160b417b137dea72f72e6de0279c29308b2b68f0e69313f9c7d8cb39
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p11_img1.png	14226	13a6cc43c76faeaff40b539274e4fde4c7cbffe8c779e8517ae9d6ca164d8958
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p11_img2.png	10171	b6ac50c105a1d1724a2b46e3f1e268d966436694c40f345c0ac8a96f53a6215c
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p12_img1.png	8572	58868d924f6190c0ae84d7f9cc7d64915f57d509fbb3f095a6aaecd214a07fb6
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p12_img2.png	9150	0891fa2c4db73ba9176cb5f8711cc34ccaacebd59a828744b57e7190e954fefd
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p12_img3.png	10724	213d162429402d5d8f6ebe1b0bcb65ada610adeb43f6132cb511a64031b2a53b
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p13_img1.png	13534	1e3d56136fa32c807fa7c5d271b444d97e6a41a479ab3ae7272dd8e76f6678e2
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p13_img2.png	39185	c2213ba511ec7c15bcc8f94fe22c55b41a479d1a58193e386f32574a3b47adb0
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p14_img1.png	47842	8d239c33a11c4a5055b6a9cefcc7d9b36ddfa0eb247007bebb4a8fe51435537d
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p14_img2.jpg	114605	7068fe696fb227db0b714101874e6ba3885fab1799124aa9fc3d67c667a80d96
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p15_img1.png	25370	8fd8cf875d5502042771d1a6e5fb61da49b3fe025fb1402ea57a5009b85f16eb
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p4_img1.jpg	169972	36e4f0f930ab4a03db980dbf2fa4f609a15acfec8951229a7317d76785388783
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p5_img1.png	24771	1a97e5c0ac2c76da6c4d2768020a3c318381794b961a6913245ada85eb91705a
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p6_img1.png	46078	06933275e3c617ac3e4deb412a17e24096f71cb2a9de677148a0b9006cd8be51
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p7_img1.png	52068	60ce6e1afad068c33eb255788f288cc479da10f4efd81a9c38f9b38777737ffc
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p8_img1.png	37806	f269f27ba33dafb5b9b46b0103401f622aa08a61e61685f13a8d94485ec40373
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p8_img2.jpg	133678	7b55eed3170add6ee2a9ef09eb563c30cae0a2335c5e634367b72fc0b4397fc8
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p9_img1.jpg	164265	e91282db463854e0879bd8cbda9be1d82dc7f0999bdd8d487fc309161c4c59e1
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p9_img2.jpg	119985	77f01e6aed4d6d4f2fdf6f2c5e83bf14e9180071101c49e7d91ee379cdaf8c4e
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.md	7699	6f2c6a0a74e9fa2221ca39b8c3c4404b2f58469ab3578b3da1df1d6541cf061e
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.orig.pdf	1334563	0267d409a1fdfda22cd62221bca5407dccce32c68de6b1162e80f8ca527fd680
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.pdf	1158838	031ea23e6ae6c30c88a22c5fbfb668c0e07b78010b74486d3d31727a156ee595
+11.FH1159/REFINED_NOTES.md	104583	399d28e99c81d859a0141a096171691083d65ed210e5c7dc70e8edc2384128f9
+# root block added 2026-12-04
+BAIDU.txt	99	e99a93380fe54d553eb48e08ee4da8d786449746e1a1a289b056bda4cc8bb829
+README.md	2983	8015de97082e1efe01a537000baba3305bcdc72aea0c38b3ad58a00e42257af8

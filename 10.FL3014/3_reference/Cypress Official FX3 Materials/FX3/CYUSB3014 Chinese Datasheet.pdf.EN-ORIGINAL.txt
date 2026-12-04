@@ -1,0 +1,15 @@
+This file is an official Chinese translation by Cypress Semiconductor (now Infineon Technologies).
+Per project rule U10 its content is NOT translated; the original Chinese PDF is kept unchanged.
+
+Title (English): CYUSB3014 (CYUSB301X) EZ-USB FX3: SuperSpeed USB Controller (datasheet)
+Chinese document: Cypress doc 001-79276 Rev ** (37 pages, 2012-05; original file name 'CYUSB3014 Chinese datasheet') (translated from English 001-52136 Rev *K, per its revision history)
+
+English version in this folder: 3_reference/Cypress Official FX3 Materials/FX3/CYUSB3014 datasheet.pdf
+  (001-52136 Rev *J, 39 pages, 2011 - one revision OLDER than the source of this translation.
+   A newer English copy is also in this folder: 3_reference/Cypress Official FX3 Materials/001-52136_CYUSB301X_CYUSB201X_EZ-USB_FX3_SUPERSPEED_USB_CONTROLLER.pdf (Rev *X).
+   A newer Chinese edition of the same doc (001-79276 Rev *C) is also in: 3_reference/Cypress Official FX3 Materials/001-79276_CYUSB301X_CYUSB201X_EZ-USB_FX3_SuperSpeed_USB_Controller_Datasheet_Chinese.pdf)
+
+Official English original: VERIFIED
+  https://www.infineon.com/assets/row/public/documents/30/49/infineon-cyusb301x-cyusb201x-ez-usb-fx3-superspeed-usb-controller-datasheet-en.pdf
+  (current: 001-52136 Rev *Z, 82 pages, 2022-09)
+  Checked 2026-11-21: URL fetched over HTTPS (HTTP 200, application/pdf); document number and revision read from the downloaded PDF.

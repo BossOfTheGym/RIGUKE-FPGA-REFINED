@@ -1,0 +1,13 @@
+This file is an official Chinese translation by Cypress Semiconductor (now Infineon Technologies).
+Per project rule U10 its content is NOT translated; the original Chinese PDF is kept unchanged.
+
+Title (English): AN75705 - Getting Started with EZ-USB FX3
+Chinese document: Cypress doc 001-88777 Rev *D (39 pages, 2018-10) (translated from English 001-75705 Rev *I, per its revision history)
+
+English version in this folder: 3_reference/Cypress Official FX3 Materials/001-75705_AN75705_Getting_Started_with_EZ-USB_FX3.pdf
+  (001-75705 Rev *I, 39 pages - same revision this translation was made from)
+
+Official English original: VERIFIED
+  https://www.infineon.com/assets/row/public/documents/30/42/infineon-an75705-getting-started-with-ez-usb-fx3-applicationnotes-en.pdf
+  (current: 001-75705 Rev *J, 49 pages, 2021-04 - newer than the copy in this folder)
+  Checked 2026-11-21: URL fetched over HTTPS (HTTP 200, application/pdf); document number and revision read from the downloaded PDF.
