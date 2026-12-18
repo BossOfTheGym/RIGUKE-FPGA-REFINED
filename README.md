@@ -12,17 +12,19 @@ Original vendor source: Baidu Netdisk share, see `BAIDU.txt`.
 > If you have questions or find an error, please open an issue.
 
 ## IMPORTANT: vendor warning
-Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Vivado newer than 2023.2
-(in practice: 2023.1 or earlier; the flash is not supported and may end up write-protected).
+Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Vivado 2023.2 or later
+(2023.1 and earlier are fine; the flash is not supported and may end up write-protected).
 
 ## Contents (sections done so far)
 | Folder | What it is |
 |---|---|
+| `6.RK-ZYNQ7020-F Dev Board Materials` | RK-ZYNQ7020-F manuals, hardware, FPGA, Vitis and PetaLinux tutorials with projects, factory software, AD9361 FMC example and community projects. Large Linux archives are split; see the JOIN.md notes. SD images and PetaLinux packages are documented separately. |
+| `8.RK-ZYNQ7100-F Dev Board Materials` | RK-ZYNQ7100-F manuals, hardware, FPGA and Vitis projects, factory software and FMC examples. Reassemble the three Linux ZIP parts using the supplied JOIN.md. The SD image is documented separately. |
 | `9.RK-XCKU5P-F Dev Board Materials` | RK-XCKU5P-F (Kintex UltraScale+ XCKU5P) development board: user manual, hardware docs, demo sources, tutorials, factory image |
 | `10.FL3014` | RK-FL3014 FMC module (Cypress CYUSB3014 / FX3 USB 3.0): hardware docs, product spec, development guide, sources |
 | `11.FH1159` | RK-FH1159 FMC module: hardware docs, development guide, sources |
 
-Other boards of the vendor share (XCZU15EG, ZYNQ7020, XCZU19EG, ZYNQ7100, other modules, open-source boards)
+Other boards of the vendor share (XCZU15EG, XCZU19EG, other modules, open-source boards)
 are not localized yet.
 
 ## Conventions
@@ -35,7 +37,7 @@ are not localized yet.
   Each note gives size, sha256, the reason and how to get the file back. Regeneration steps are
   APPROXIMATE unless marked VERIFIED.
 - Files kept as-is (binaries without source, drawings, etc.) carry a sidecar `*.NOTE.md` explaining what and why.
-- Zips stay zips: kept members are byte-identical to the vendor's, only note files were added.
+- Filtered project archives preserve the retained files from the English edition. Recovery notes describe omissions.
 - `FILELIST.txt`: every file with its size and sha256 (tab-separated: path, bytes, sha256).
 
 ## Copyright

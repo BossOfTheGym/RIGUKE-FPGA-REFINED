@@ -1,0 +1,3 @@
+# linux-xlnx-xlnx_rebase_v6.1_LTS_2023.1.zip
+
+This PetaLinux kernel tree retains upstream multilingual documentation and examples. Of the 350 affected upstream files matching Xilinx linux-xlnx revision 716921b6, 239 are Simplified Chinese, 63 Traditional Chinese, six Japanese and three Korean translations under Documentation/translations. For English, consult the corresponding guides in Documentation. The remaining 39 include driver comments, names and character data. These upstream resources are preserved for compatibility. Restore them from the matching upstream revision. The board-specific drivers/pwm/pwm-dglnt.c comments have been translated separately. Keep the vendor additions when rebuilding the kernel.

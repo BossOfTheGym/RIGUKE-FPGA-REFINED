@@ -1,0 +1,1 @@
+Press pskey1 to take a photo. When the photo has been taken, psled lights for 2 seconds. Photos are stored on the SD card in BMP format.

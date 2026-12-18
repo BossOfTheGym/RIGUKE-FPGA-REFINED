@@ -1,0 +1,2 @@
+Refer to the ALIENTEK Z100 2023.1 tutorial; it is not repeated in this document.
+http://www.openedv.com/docs/boards/fpga/Z100.html
