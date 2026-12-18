@@ -1,0 +1,1 @@
+IMPORTANT: on development boards that use MX25U51245GZ4I00 flash, do not develop with Vivado 2023.2 or later (2023.1 and earlier are fine): the flash is not supported and is easily left write-protected (e.g. 15EG 19EG KU5P)
