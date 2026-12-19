@@ -19,6 +19,7 @@ Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Viva
 | Folder | What it is |
 |---|---|
 | `6.RK-ZYNQ7020-F Dev Board Materials` | RK-ZYNQ7020-F manuals, hardware, FPGA, Vitis and PetaLinux tutorials with projects, factory software, AD9361 FMC example and community projects. Large Linux archives are split; see the JOIN.md notes. SD images and PetaLinux packages are documented separately. |
+| `7.RK-XCZU19EG-F Dev Board Materials` | RK-XCZU19EG-F manuals, hardware documents, factory projects with firmware (25G link test, camera over PCIe, PCIe speed test), PetaLinux BSPs and AD9361 FMC projects. SD images are documented separately. |
 | `8.RK-ZYNQ7100-F Dev Board Materials` | RK-ZYNQ7100-F manuals, hardware, FPGA and Vitis projects, factory software and FMC examples. Reassemble the three Linux ZIP parts using the supplied JOIN.md. The SD image is documented separately. |
 | `9.RK-XCKU5P-F Dev Board Materials` | RK-XCKU5P-F (Kintex UltraScale+ XCKU5P) development board: user manual, hardware docs, demo sources, tutorials, factory image |
 | `10.FL3014` | RK-FL3014 FMC module (Cypress CYUSB3014 / FX3 USB 3.0): hardware docs, product spec, development guide, sources |
@@ -26,8 +27,7 @@ Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Viva
 | `15.JH-FH9009` | JH-FH9009 FMC module (ADRV9009 transceiver): hardware docs, FPGA and no-OS projects, PetaLinux BSPs and firmware for three boards. Stock ADI sources are replaced by links and patches. |
 | `Open Source` | Open-source boards: JTAG-HS3 adapter and the FMC modules AD9361, SFP+, FL1010 and FL4322, with Altium projects, gerber files and test projects. |
 
-Other boards of the vendor share (XCZU15EG, XCZU19EG)
-are not localized yet.
+The XCZU15EG board of the vendor share is not localized yet.
 
 ## Conventions
 - Folder and file names are translated; the tree mirrors the vendor share.

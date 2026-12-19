@@ -1563,6 +1563,108 @@
 6.RK-ZYNQ7020-F Dev Board Materials/8.Community Contributions/zynq Camera Design based on ov5640(mipi) Image Capture/mipi_vdma_hdmi_take_photo1920x1080.zip.NOTES.md	987	c71343399e0f3c211858c1f37d4c297cc9e70bebc00a53bcc5ba29cc183961ad
 6.RK-ZYNQ7020-F Dev Board Materials/About Development Environment Setup.txt	130	f4b9ffdd83adae394ceb861ec79f33770aa972f90b7f1217fde8f730720d37d2
 6.RK-ZYNQ7020-F Dev Board Materials/REFINED_NOTES.md	4338	7f98c6971ac62e5a197ee9e481c95be5ef9a7524ec4ffe6038a9c3829cc748ab
+# 7.RK-XCZU19EG-F block added 2026-12-19
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p10_img1.png	33521	002ea7d30add2db08d56d30ed4844816e2d6d27cb8558807ec735f30e14c0740
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p10_img2.jpg	98610	54f378450dabf1f9ba97d225dffe33e53c641551f9d0d1c457eedb8e08a2c492
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p10_img3.png	21321	4f273512a0a88b458b7a0dcf1ded026eab7e29bbf43c4ad79bd8767fdc64aa60
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p11_img1.jpg	140309	cb8553f53e08281492d6d7f8f9626d634c27f07e0adf1deb9c4ac4b9000fb629
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p11_img2.png	23958	ca78b03f00f6315ab54b4433a7fcc7478e22105c8d452deff141c57631c971d4
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p11_img3.png	40871	370b51587e6481116d03eacd252769cd283d2fe85478b00776c2d57456ca290d
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p12_img1.jpg	48571	301ff94ed443e2f7b94453b2cbf05d4c55d0c30770910b999ceb5f13f584294f
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p12_img2.jpg	87915	a5c6738fc429b5a23417bfb9fad3dbabafa5a130352e5cdf057079839933fc71
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p12_img3.png	182435	1f60e894f64ad0e04a4328b7f912efc91ca5249260eb83a77fe17fe4e39724ca
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p13_img1.png	59078	859d4ed11929379d51ed471498cab3ba24cce02fb9360760d5dfee478fbbb20b
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p13_img2.jpg	180292	6eb6080f85862db12a77344faceded7b5f12c2fd803bfd708c2f5057805c1e81
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p14_img1.jpg	107355	48a97572c9ce0573f80cd481d0cd57b78e9e0f4634ed73484aba1072883aa00c
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p14_img2.jpg	146698	f7364d8fac5c4337ec4b57f3bc09eed0bb26505a917fba223f8291d71e8901fc
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p15_img1.jpg	134450	fbac87b18abbe3458c3a0830281b755f63dac65b5e714cf9b58a3a3b84b91c99
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p15_img2.png	85139	4fdd8564337b04f41c367090e83e26ae14c965276fe19ef1c263f572d12b32dd
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p15_img3.png	32306	81f5e62f20cc8e782f6bc1c82cf363f632258c52168d983ef677aca8509cac90
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p16_img1.png	64440	98d68b06aa2e109ce68e95f20ac7f17c5cc24db564fa4ad9d77ac2b7c0bb60ef
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p16_img2.jpg	68185	d8ab126110ee3b4a105b4977bdd7b38da1b17acf2330ca075589b29dc5fcb441
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p16_img3.png	22967	199bcd521950da63b08a6a908fd14bdcff62baabfc3998f409f253d91816c83e
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p17_img1.png	67748	ad5231abaf597e55a06352cbb24206869c8ad4cc834a0c8c638d4bd5d35728de
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p17_img2.png	26569	3b0b6d5dbbe2d085f1eab40080ffe545b88916f63800b965ca4879be3681e03a
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p17_img3.jpg	36111	091f027c80be884871e4ff28c0c57be5a689e6af7c8b0a6855d0c9c461e02bdc
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p4_img1.png	9723	3842e675ced7ab9fb9b7065bf2c9ca85799db9f8eba223c3461c52c1598a8f91
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p5_img1.jpg	123910	23ab0a4ce9f95aa6b8d01b7e7bc80900a1652ea24bf7f58e076168563ccd72cb
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p5_img2.jpg	55484	8d1cdd6912cc4b677bf9a1b78edba8a27c4e3cabe9e6f2c3affd4b5229e9c6c3
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p6_img1.jpg	164721	974573099acee2b07f3a82cb37d4c19c91a763c12beee186cbce51ed6e00f76b
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p6_img2.jpg	87093	6feec8ed1e0d04a4d2c143636a38baa0cac5c137ee50b3a2dd432914e1ea99c5
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p7_img1.jpg	89234	cf1f1b3c3aa600e56d577ba592ba95bc9117ddd7a8ee05ae18f85bd58577c192
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p7_img2.jpg	238293	fe13be76e7a36472107aea78898861c769dc47fbe4b666814679135aeb5bc905
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p8_img1.png	143120	019858c30d8aac8deef013365130a86881917ff0b3e3b233ca35d0d4cd76bb05
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p8_img2.png	19101	7e2015975bf1bedc3df9c229758d571fa8b8d00a54e8779fb9ca058a11362761
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p8_img3.png	22104	b731bf643ff61a370177711512636af163a92ed80cdb5d70c366b6b818f43781
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p9_img1.jpg	105806	f99b66eb7bf00445f5237acc1e1b4a5c7975a29d1eaaacac9799422c26c79106
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p9_img2.png	10242	63353849837819f55c00495bdb857d338c3283d134778693e14d6b575b4b7edd
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.md	10388	02ad2c9f0ff5d229e7eee3d7a58762c1fd1eb4471b5e7736b0e2e1f2a444b9e3
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.orig.pdf	2910565	d1cacccf812d350abdaf35af54e575b797cef070e474ca780f7def0c96b4340f
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.pdf	2797592	1efc64760702eab7370c3aa22f01e03e0c82402361368e22e5178dbe610eed1b
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p10_img1.png	74290	3827ffdd0eec8f7ea8798d0c02b5816e24ca847482b3fde00740921ad7725997
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p11_img1.png	206730	170a31c0f8f3cb6fe37dcca7cbb7c66072affe769747f0a939015bb55e65f61e
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p14_img1.png	19016	7e2c9e54b8f1de5444e64c11f2a0d9dd6acc7fce859732fad68e526ed970566c
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p14_img2.jpg	129319	eb5eb3ff386c5b373a3b7ad70a875580e30b5057e47228b712f07b810bfa81e5
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p15_img1.png	57728	c24ede5aeb0c14d955e1ed4186bd8968f628767e259a57bbe4e8f643ed5d8bbe
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p16_img1.png	543308	f0ebc658cd223f956681651fdcfbe99eec2f82a5eb27a129e21d323ff1d12d2d
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p16_img2.png	53116	63c3264ad771c9e1ff9371532cd56939f0e0425d24841c4bfb19e82c8604450b
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p17_img1.png	133875	a7a13293f61e590dcd9a6b53c276156dbe6f85e9ff5cf30f63827ad817655be8
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p17_img2.png	133673	f872ff918b13e5b286aed9219b84250de0da1d30850225884779d6e50296b9a1
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p17_img3.png	71503	0e49ccd5056681a5a4054f7b28e45c878b250642573e94b170a3ad2806fc5429
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p18_img1.png	73172	d9ba5dcffca9feb2f9247e5371f83c2fff7430f46f2110955076ca9e2cb2648a
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p18_img2.png	62938	ff2d2830582da2372760bb34bd166fa6e23150835f6e53e27fe19c8dd0271990
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p19_img1.png	123531	956012309250369c228f440e744f65edbeeda12c4bdab10bae551a343e30173a
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p20_img1.png	137499	dfc4839974363818b31ebf55ee18e82c2e80b168a27fc62d9e8790a37c27a0e0
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p21_img1.png	126672	91f524f6dcbf7f1e26efae6ed8edfdf3fa947ef81702ba6737f0ad063f307cfe
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p21_img2.png	286394	a8ab8f4489813be63fa3d670d4ec5667277ac5f3de46745703e47bc3cdb8cc7e
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p22_img1.png	111087	b717b30a7d3b33845db086d4dc69633ab401dc8bccef89eb5bc9585591732d75
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p5_img1.png	95134	732e43d3fb019685c1d87764d843b0470ba049e562f9b048a6654dec90a9697f
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p6_img1.png	84416	dbbe2686af87c0ee0488aa34ab3fc390a6b80fe3f417d182340e58d44643c537
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p7_img1.png	114452	b8af1b4ec5c4b1c1a81fed1c0fa83b2888d519c09dc4e84fc2af1efd49182bde
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p8_img1.png	92640	b43ed4ae20a1d02aaaffd5ad6aa457cb7db3f40b89703a8b4a6bf9ca12560e4d
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p8_img2.png	74604	5e5bb521a281bbd4e26d44a2e535036c24eb2fd7c076028b106edbd977b48c54
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p9_img1.png	92115	a3805290e615ac7c551f885e3fb26b4dfd6eafa8b23f3ddd1de538440c263d3a
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p9_img2.png	58643	f0b9b513949be1515660e661573dea4a71ab6179fe0a6a2f6fcbcb49e10c8f6d
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p9_img3.png	6051	1550b17211bb4f44459e5f4e19419f47f317496a061b37dbb590e5a02f76c127
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.md	16431	e9fec1011c903155cff249d3045da7904017f4fd17440e6605cff73751a13b73
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.orig.pdf	3250576	15222d9683958174a4e866d3e0e61ed93b36c68d8eccf27ec4b82e5531a363ea
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.pdf	3125424	5a6cbf94db2e99c1a738ba1c99ab1e3b7b519499b42c847ec944630f530f3d00
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Core Board Length Matching Notes.orig.xls	51200	e84af902ba8830c9196a5d990a387f03e67837831bb905b91cd9fbef289cdb42
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Core Board Length Matching Notes.xlsx	16711	726ed0703a7b5921582c4b7ca4684e8930423d77c5e03a00362b1229e05e49ba
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Dimensions & Reference Designators.pdf	960495	77e768f28219028a35553100b87ce6ff4e021ff86aff1390dd6d77253a7824b0
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Schematic.orig.pdf	6476795	f8c5c190c66e97ff68d2cc048f845fbb2d31d2712843b094b36ba60924195426
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Schematic.pdf	5889899	55db534932d6c32d8dd9126f5124ec6e37c4e498942a411153db76e1dc9833ab
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/2_Carrier Board/XCZU19EG-F V0.3 Dimensions & Reference Designators.pdf	2629461	baeab617e0b94e4fc4f2c7c369bf656e28c236686fd2b386e2a14909482ae815
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/2_Carrier Board/XCZU19EG-F V0.3 Pin Definitions.orig.xls	88064	f5379af09d6709c93841917faec7d7eba5a6b6544095f8b635e77a27c2c7c33e
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/2_Carrier Board/XCZU19EG-F V0.3 Pin Definitions.xlsx	29554	e6f0057ea843a899c87fa7bba8bbddf233dadad6352a23e4da13ecceb9791d95
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/2_Carrier Board/XCZU19EG-F V0.3 Schematic.orig.pdf	3935337	2466cf4a08142d46d551da258a66576e940198c1ca55b2e0f68c49b7a90e35f7
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/2_Carrier Board/XCZU19EG-F V0.3 Schematic.pdf	3673216	a070248350c534c5817408cda441cae568c6934264749d88b06a49adff854209
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/3_Files for Custom Carrier Boards/PAGE02 Connector1.SchDoc	503808	f42e6d13e47730400fd3830457839cd936633a4f2821521c4ca0061c69562810
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/3_Files for Custom Carrier Boards/PAGE03 Connector2.SchDoc	505856	8a613cf19f66d6798b517a4b6aa6f7517d5f0248392a802a1964510382d7a877
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/3_Files for Custom Carrier Boards/PAGE04 Connector3.SchDoc	522752	557469dea6352031bf8840975ba25ad18e81c31a3d213418445e832564faf93e
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/3_Files for Custom Carrier Boards/PAGE05 Connector4.SchDoc	507904	719ef2ec745427c31d1f6c133af221428feaf152743ca128ad5d979f86323b63
+7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/3_Files for Custom Carrier Boards/XCZU19EG-F V0.3 Reference.PcbDoc	36979712	f8c6ac07253d2c10b8d69c9f02440dd029ff44b8f22bf6e2f11876604ec57ef2
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/ibert_gty.zip	2221340	d8ac8d4ca2a1f4ef44e8879699d146f3d0ad49a911479802f7033c8696a49570
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/image_19eg/PWM_2.0.zip	15635	6d05034acddf223f5f4aa495df001be5edcfeae5c6c74036c0529e18935f8c0e
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/image_19eg/image_19eg.bsp	9481329	4d857ae5bddce70e72195ddc85b9f299b0cbe9a427af3cbf8d2fdab4a4b59e55
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/image_19eg/image_19eg.img.DOWNLOAD.md	2086	7aedd6312ba25c5b8109fa3e607871dc05a023d07ab0e057c23977e3fc3a0152
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/image_19eg/image_19eg.zip	4177011	3cdbb52027a14a3e7d67fff3c57c9a54e496d136e0ee66732045e9a895553632
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/mipi_pcie Host Software.zip	43072774	e9bc4cf10003bed29fba440a17f1cb12fd7ae2d1006b949828ce181807ce7c16
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/mipi_pcie Host Software.zip.NOTE.md	828	1154bf43c37b5ca13e6cdb2c1e4db6bd009acae6813196ccb45783379a9369ce
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/mipi_pcie.zip	19179541	a90315ba259a835fb3235d6b8d9745e5613a2223b05373cf97f10b5080f8c304
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/pcie_speed_boxed.exe	34998272	396f586bfc0e6f7ea8242a43f7d3179917fd20d254739442dca88e50c179cc3a
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/pcie_speed_boxed.exe.NOTE.md	601	b78cc13aa79521f31a6cacd82cad42c108e6cb4520cf69a5f85719bcad239cfb
+7.RK-XCZU19EG-F Dev Board Materials/5_Factory Image/pcie_test.zip	3450516	65ac93dde33d9e71ee8108175fb0b44fba44f98ac858b57be19569310508d8da
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/linux/fmc1-ad9361.bsp	5910656	b431be79254307ec6a9d3483d5e4457be0cf3eee2fe834ed8a9deb63f420238b
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/linux/fmc1_ad9361.img.DOWNLOAD.md	1672	a44f25e34da4ed26b709d84a67bd8c306744820244bf27347d358eae80decef0
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/linux/fmc2-ad9361.bsp	5907963	63cac96bcea38056556f75d09a8a42a753882d8fb39673472140d52d6cc91a9a
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/linux/fmc2_ad9361.img.DOWNLOAD.md	1672	06ad37cc73a7934878715622580d2f5cc3006cd0c914f9303a642f7342c0f5cf
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/linux/linux-main.delta.zip	34793	54a9fef7548aba642bcb4fc9932b0d092afcef0df27d8c218a297713a37dce13
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/linux/linux-main.zip.DOWNLOAD.md	3632	fa3df03d2cd0ed9a24c9231043cbce88ceec1658d02be6a5c53507a307dc6f7e
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/linux/system-user.dtsi	4732	45c9cfe9cd99580e1e4187ef49522665ce9f4b81ac0e42f71fd1b81aea106e90
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/vivado/fmc1-ad9361.zip	2603844	841d64e93b33cbf9ad38fd0d22574413e158d058bc60ff8493dc76674d572d66
+7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/vivado/fmc2-ad9361.zip	2599884	ba2f56c7a75b3c50076efca5d546c8bf2fe3cd09bd921f7fee91882e996912dd
+7.RK-XCZU19EG-F Dev Board Materials/REFINED_NOTES.md	3778	15b67f0b0c88b7858d6d804951001300ad5513c72a8e6f39d109e80b1573154f
 # 8.RK-ZYNQ7100-F block added 2026-12-17
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p10_img1.jpg	163480	3a4e6fb16439ebc96c2dde507e3bd9e8bacf716d7bbba32a2535905295eaeb7d
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p10_img2.jpg	118264	1d6eb1dbf32e142fc4d710272b79f9f19d4d1bfc43f69680db65214c91de562a
@@ -3587,5 +3689,5 @@ Open Source/4.RK-FMC-SFP+/The two versions use FMC DP0-3 and DP4-7 respectively,
 Open Source/REFINED_NOTES.md	3035	735a47dd1cb5829b97ed3801b48f3e3c8f00942e887a3507dac3ebe603014964
 # root block added 2026-12-04
 BAIDU.txt	99	e99a93380fe54d553eb48e08ee4da8d786449746e1a1a289b056bda4cc8bb829
-README.md	3859	eaf068964a0889b8bd9c68fbb75844bcc8182e5ce9fee11c49aa15abe2e6749c
+README.md	4090	d7167f171a50dfe3a1b66ef2389b806504b4ce484b5df2a2b7508edd7cb0f4b6
 IMPORTANT - MX25U51245GZ4I00 flash boards - do not use Vivado 2023.2 or later.txt	223	3b3e9f9e41a3b69f24ba75a5c120f592c36b1b578ff7397e5b33dcf53241ba6f
