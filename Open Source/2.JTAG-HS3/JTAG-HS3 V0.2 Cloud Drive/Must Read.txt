@@ -1,0 +1,4 @@
+Instructions for using the programming (flashing) tool (factory default: programmed as HS3):
+https://blog.csdn.net/weixin_42741023/article/details/106462147?ops_request_misc=&request_id=&biz_id=102&utm_term=jtag%20hs3&utm_medium=distribute.pc_search_result.none-task-blog-2~all~sobaiduweb~default-9-106462147.142^v96^pc_search_result_base1&spm=1018.2226.3001.4187
+Open-source source code (for reference only; I have not used it myself):
+https://github.com/LE-TOM/JTAG-HS3

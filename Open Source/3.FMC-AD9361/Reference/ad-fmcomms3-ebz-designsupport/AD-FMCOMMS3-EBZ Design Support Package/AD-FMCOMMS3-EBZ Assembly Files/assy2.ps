@@ -1,0 +1,1723 @@
+%!PS-Adobe-3.0
+%%Title: Allegro
+%%Creator: PScript5.dll Version 5.2.2
+%%CreationDate: 8/1/2018 20:51:20
+%%For: jpacamar
+%%BoundingBox: (atend)
+%%Pages: (atend)
+%%Orientation: Landscape
+%%PageOrder: Special
+%%DocumentNeededResources: (atend)
+%%DocumentSuppliedResources: (atend)
+%%DocumentData: Clean7Bit
+%%TargetDevice: (Ghostscript) (3010) 815
+%%LanguageLevel: 3
+%%EndComments
+
+%%BeginDefaults
+%%PageBoundingBox: 0 0 612 792
+%%ViewingOrientation: 0 1 -1 0
+%%EndDefaults
+
+
+%%BeginProlog
+%%BeginResource: file Pscript_WinNT_ErrorHandler 5.0 0
+/currentpacking where{pop/oldpack currentpacking def/setpacking where{pop false
+setpacking}if}if/$brkpage 64 dict def $brkpage begin/prnt{dup type/stringtype
+ne{=string cvs}if dup length 6 mul/tx exch def/ty 10 def currentpoint/toy exch
+def/tox exch def 1 setgray newpath tox toy 2 sub moveto 0 ty rlineto tx 0
+rlineto 0 ty neg rlineto closepath fill tox toy moveto 0 setgray show}bind def
+/nl{currentpoint exch pop lmargin exch moveto 0 -10 rmoveto}def/=={/cp 0 def
+typeprint nl}def/typeprint{dup type exec}readonly def/lmargin 72 def/rmargin 72
+def/tprint{dup length cp add rmargin gt{nl/cp 0 def}if dup length cp add/cp
+exch def prnt}readonly def/cvsprint{=string cvs tprint( )tprint}readonly def
+/integertype{cvsprint}readonly def/realtype{cvsprint}readonly def/booleantype
+{cvsprint}readonly def/operatortype{(--)tprint =string cvs tprint(-- )tprint}
+readonly def/marktype{pop(-mark- )tprint}readonly def/dicttype{pop
+(-dictionary- )tprint}readonly def/nulltype{pop(-null- )tprint}readonly def
+/filetype{pop(-filestream- )tprint}readonly def/savetype{pop(-savelevel- )
+tprint}readonly def/fonttype{pop(-fontid- )tprint}readonly def/nametype{dup
+xcheck not{(/)tprint}if cvsprint}readonly def/stringtype{dup rcheck{(\()tprint
+tprint(\))tprint}{pop(-string- )tprint}ifelse}readonly def/arraytype{dup rcheck
+{dup xcheck{({)tprint{typeprint}forall(})tprint}{([)tprint{typeprint}forall(])
+tprint}ifelse}{pop(-array- )tprint}ifelse}readonly def/packedarraytype{dup
+rcheck{dup xcheck{({)tprint{typeprint}forall(})tprint}{([)tprint{typeprint}
+forall(])tprint}ifelse}{pop(-packedarray- )tprint}ifelse}readonly def/courier
+/Courier findfont 10 scalefont def end errordict/handleerror{systemdict begin
+$error begin $brkpage begin newerror{/newerror false store vmstatus pop pop 0
+ne{grestoreall}if errorname(VMerror)ne{showpage}if initgraphics courier setfont
+lmargin 720 moveto errorname(VMerror)eq{userdict/ehsave known{clear userdict
+/ehsave get restore 2 vmreclaim}if vmstatus exch pop exch pop PrtVMMsg}{
+(ERROR: )prnt errorname prnt nl(OFFENDING COMMAND: )prnt/command load prnt
+$error/ostack known{nl nl(STACK:)prnt nl nl $error/ostack get aload length{==}
+repeat}if}ifelse systemdict/showpage get exec(%%[ Error: )print errorname
+=print(; OffendingCommand: )print/command load =print( ]%%)= flush}if end end
+end}dup 0 systemdict put dup 4 $brkpage put bind readonly put/currentpacking
+where{pop/setpacking where{pop oldpack setpacking}if}if
+%%EndResource
+userdict /Pscript_WinNT_Incr 230 dict dup begin put
+%%BeginResource: file Pscript_FatalError 5.0 0
+userdict begin/FatalErrorIf{{initgraphics findfont 1 index 0 eq{exch pop}{dup
+length dict begin{1 index/FID ne{def}{pop pop}ifelse}forall/Encoding
+{ISOLatin1Encoding}stopped{StandardEncoding}if def currentdict end
+/ErrFont-Latin1 exch definefont}ifelse exch scalefont setfont counttomark 3 div
+cvi{moveto show}repeat showpage quit}{cleartomark}ifelse}bind def end
+%%EndResource
+userdict begin/PrtVMMsg{vmstatus exch sub exch pop gt{[
+(This job requires more memory than is available in this printer.)100 500
+(Try one or more of the following, and then print again:)100 485
+(For the output format, choose Optimize For Portability.)115 470
+(In the Device Settings page, make sure the Available PostScript Memory is accurate.)
+115 455(Reduce the number of fonts in the document.)115 440
+(Print the document in parts.)115 425 12/Times-Roman showpage
+(%%[ PrinterError: Low Printer VM ]%%)= true FatalErrorIf}if}bind def end
+version cvi 2016 ge{/VM?{pop}bind def}{/VM? userdict/PrtVMMsg get def}ifelse
+105000 VM?
+%%BeginResource: file Pscript_Win_Basic 5.0 0
+/d/def load def/,/load load d/~/exch , d/?/ifelse , d/!/pop , d/`/begin , d/^
+/index , d/@/dup , d/+/translate , d/$/roll , d/U/userdict , d/M/moveto , d/-
+/rlineto , d/&/currentdict , d/:/gsave , d/;/grestore , d/F/false , d/T/true ,
+d/N/newpath , d/E/end , d/Ac/arc , d/An/arcn , d/A/ashow , d/D/awidthshow , d/C
+/closepath , d/V/div , d/O/eofill , d/L/fill , d/I/lineto , d/-c/curveto , d/-M
+/rmoveto , d/+S/scale , d/Ji/setfont , d/Lc/setlinecap , d/Lj/setlinejoin , d
+/Lw/setlinewidth , d/Lm/setmiterlimit , d/sd/setdash , d/S/show , d/LH/showpage
+, d/K/stroke , d/W/widthshow , d/R/rotate , d/L2? false/languagelevel where{pop
+languagelevel 2 ge{pop true}if}if d L2?{/xS/xshow , d/yS/yshow , d/zS/xyshow ,
+d}if/b{bind d}bind d/bd{bind d}bind d/xd{~ d}bd/ld{, d}bd/bn/bind ld/lw/Lw ld
+/lc/Lc ld/lj/Lj ld/sg/setgray ld/ADO_mxRot null d/self & d/OrgMx matrix
+currentmatrix d/reinitialize{: OrgMx setmatrix[/TextInit/GraphInit/UtilsInit
+counttomark{@ where{self eq}{F}?{cvx exec}{!}?}repeat cleartomark ;}b
+/initialize{`{/Pscript_Win_Data where{!}{U/Pscript_Win_Data & put}?/ADO_mxRot ~
+d/TextInitialised? F d reinitialize E}{U/Pscript_Win_Data 230 dict @ ` put
+/ADO_mxRot ~ d/TextInitialised? F d reinitialize}?}b/terminate{!{& self eq
+{exit}{E}?}loop E}b/suspend/terminate , d/resume{` Pscript_Win_Data `}b U `
+/lucas 21690 d/featurebegin{countdictstack lucas[}b/featurecleanup{stopped
+{cleartomark @ lucas eq{! exit}if}loop countdictstack ~ sub @ 0 gt{{E}repeat}
+{!}?}b E/snap{transform 0.25 sub round 0.25 add ~ 0.25 sub round 0.25 add ~
+itransform}b/dsnap{dtransform round ~ round ~ idtransform}b/nonzero_round{@ 0.5
+ge{round}{@ -0.5 lt{round}{0 ge{1}{-1}?}?}?}b/nonzero_dsnap{dtransform
+nonzero_round ~ nonzero_round ~ idtransform}b U<04>cvn{}put/rr{1 ^ 0 - 0 ~ -
+neg 0 - C}b/irp{4 -2 $ + +S fx 4 2 $ M 1 ^ 0 - 0 ~ - neg 0 -}b/rp{4 2 $ M 1 ^ 0
+- 0 ~ - neg 0 -}b/solid{[]0 sd}b/g{@ not{U/DefIf_save save put}if U/DefIf_bool
+2 ^ put}b/DefIf_El{if U/DefIf_bool get not @{U/DefIf_save get restore}if}b/e
+{DefIf_El !}b/UDF{L2?{undefinefont}{!}?}b/UDR{L2?{undefineresource}{! !}?}b
+/freeVM{/Courier findfont[40 0 0 -40 0 0]makefont Ji 2 vmreclaim}b/hfRedefFont
+{findfont @ length dict `{1 ^/FID ne{d}{! !}?}forall & E @ ` ~{/CharStrings 1
+dict `/.notdef 0 d & E d}if/Encoding 256 array 0 1 255{1 ^ ~/.notdef put}for d
+E definefont !}bind d/hfMkCIDFont{/CIDFont findresource @ length 2 add dict `{1
+^ @/FID eq ~ @/XUID eq ~/UIDBase eq or or{! !}{d}?}forall/CDevProc ~ d/Metrics2
+16 dict d/CIDFontName 1 ^ d & E 1 ^ ~/CIDFont defineresource ![~]composefont !}
+bind d
+%%EndResource
+%%BeginResource: file Pscript_Win_Utils_L2 5.0 0
+/rf/rectfill , d/fx{1 1 dtransform @ 0 ge{1 sub 0.5}{1 add -0.5}? 3 -1 $ @ 0 ge
+{1 sub 0.5}{1 add -0.5}? 3 1 $ 4 1 $ idtransform 4 -2 $ idtransform}b/BZ{4 -2 $
+snap + +S fx rf}b/rs/rectstroke , d/rc/rectclip , d/UtilsInit{currentglobal{F
+setglobal}if}b/scol{! setcolor}b/colspA/DeviceGray d/colspABC/DeviceRGB d
+/colspRefresh{colspABC setcolorspace}b/SetColSpace{colspABC setcolorspace}b
+/resourcestatus where{!/ColorRendering/ProcSet resourcestatus{! ! T}{F}?}{F}?
+not{/ColorRendering<</GetHalftoneName{currenthalftone @/HalftoneName known{
+/HalftoneName get}{!/none}?}bn/GetPageDeviceName{currentpagedevice @
+/PageDeviceName known{/PageDeviceName get @ null eq{!/none}if}{!/none}?}bn
+/GetSubstituteCRD{!/DefaultColorRendering/ColorRendering resourcestatus{! !
+/DefaultColorRendering}{(DefaultColorRendering*){cvn exit}127 string
+/ColorRendering resourceforall}?}bn>>/defineresource where{!/ProcSet
+defineresource !}{! !}?}if/buildcrdname{/ColorRendering/ProcSet findresource `
+mark GetHalftoneName @ type @/nametype ne ~/stringtype ne and{!/none}if(.)
+GetPageDeviceName @ type @/nametype ne ~/stringtype ne and{!/none}if(.)5 ^ 0 5
+-1 1{^ length add}for string 6 1 $ 5 ^ 5{~ 1 ^ cvs length 1 ^ length 1 ^ sub
+getinterval}repeat ! cvn 3 1 $ ! ! E}b/definecolorrendering{~ buildcrdname ~
+/ColorRendering defineresource !}b/findcolorrendering where{!}{
+/findcolorrendering{buildcrdname @/ColorRendering resourcestatus{! ! T}{
+/ColorRendering/ProcSet findresource ` GetSubstituteCRD E F}?}b}?
+/selectcolorrendering{findcolorrendering !/ColorRendering findresource
+setcolorrendering}b/G2UBegin{findresource/FontInfo get/GlyphNames2Unicode get
+`}bind d/G2CCBegin{findresource/FontInfo get/GlyphNames2HostCode get `}bind d
+/G2UEnd{E}bind d/AddFontInfoBegin{/FontInfo 8 dict @ `}bind d/AddFontInfo{
+/GlyphNames2Unicode 16 dict d/GlyphNames2HostCode 16 dict d}bind d
+/AddFontInfoEnd{E d}bind d/T0AddCFFMtx2{/CIDFont findresource/Metrics2 get ` d
+E}bind d
+%%EndResource
+end
+%%EndProlog
+
+%%BeginSetup
+statusdict begin (%%[ ProductName: ) print product print ( ]%%)= flush end
+[ 0 1 -1 0 0 0 ] false Pscript_WinNT_Incr dup /initialize get exec
+featurebegin{
+%%BeginNonPPDFeature: JobTimeout 0
+0 /languagelevel where{pop languagelevel}{1}ifelse 2 ge{1 dict dup/JobTimeout  4 -1 roll put setuserparams}{statusdict/setjobtimeout get exec}ifelse
+%%EndNonPPDFeature
+}featurecleanup
+
+featurebegin{
+%%BeginNonPPDFeature: WaitTimeout 300
+300 /languagelevel where{pop languagelevel}{1}ifelse 2 ge{1 dict dup/WaitTimeout 4 -1 roll put setuserparams}{statusdict/waittimeout 3 -1 roll put}ifelse
+%%EndNonPPDFeature
+}featurecleanup
+
+featurebegin{
+%%BeginFeature: *Resolution 600dpi
+<< /HWResolution [600 600] >> setpagedevice
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *PageSize Letter
+<< /PageSize [612 792] /ImagingBBox null >> setpagedevice
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *ColorModel Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *PDFSettings Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *GrayImageFilter Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *MonoImageFilter Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *CompatibilityLevel Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *AutoRotatePages Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *ParseDSCComments Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *EmbedAllFonts Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *SubsetFonts Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *CompressPages Default
+
+%%EndFeature
+}featurecleanup
+featurebegin{
+%%BeginFeature: *ColorImageFilter Default
+
+%%EndFeature
+}featurecleanup
+1 setlinecap 1 setlinejoin
+/mysetup [ 0 72 600 V 72 600 V 0 0 0 ] def 
+%%EndSetup
+
+userdict begin /ehsave save def end
+%%Page: 1 1
+%%PageBoundingBox: 0 0 612 792
+%%EndPageComments
+%%BeginPageSetup
+/DeviceRGB dup setcolorspace /colspABC exch def
+mysetup concat colspRefresh
+%%EndPageSetup
+
+Pscript_WinNT_Incr begin
+%%BeginResource: file Pscript_Win_GdiObject 5.0 0
+/SavedCTM null d/CTMsave{/SavedCTM SavedCTM currentmatrix d}b/CTMrestore
+{SavedCTM setmatrix}b/mp null d/ADO_mxRot null d/GDIHMatrix null d
+/GDIHPatternDict 22 dict d GDIHPatternDict `/PatternType 1 d/PaintType 2 d/Reps
+L2?{1}{5}? d/XStep 8 Reps mul d/YStep XStep d/BBox[0 0 XStep YStep]d/TilingType
+1 d/PaintProc{` 1 Lw[]0 sd PaintData , exec E}b/FGnd null d/BGnd null d
+/HS_Horizontal{horiz}b/HS_Vertical{vert}b/HS_FDiagonal{fdiag}b/HS_BDiagonal
+{biag}b/HS_Cross{horiz vert}b/HS_DiagCross{fdiag biag}b/MaxXYStep XStep YStep
+gt{XStep}{YStep}? d/horiz{Reps{0 4 M XStep 0 - 0 8 +}repeat 0 -8 Reps mul + K}b
+/vert{Reps{4 0 M 0 YStep - 8 0 +}repeat 0 -8 Reps mul + K}b/biag{Reps{0 0 M
+MaxXYStep @ - 0 YStep neg M MaxXYStep @ - 0 8 +}repeat 0 -8 Reps mul + 0 YStep
+M 8 8 - K}b/fdiag{Reps{0 0 M MaxXYStep @ neg - 0 YStep M MaxXYStep @ neg - 0 8
++}repeat 0 -8 Reps mul + MaxXYStep @ M 8 -8 - K}b E/makehatch{4 -2 $/yOrg ~ d
+/xOrg ~ d GDIHPatternDict/PaintData 3 -1 $ put CTMsave GDIHMatrix setmatrix
+GDIHPatternDict matrix xOrg yOrg + mp CTMrestore ~ U ~ 2 ^ put}b/h0{/h0
+/HS_Horizontal makehatch}b/h1{/h1/HS_Vertical makehatch}b/h2{/h2/HS_FDiagonal
+makehatch}b/h3{/h3/HS_BDiagonal makehatch}b/h4{/h4/HS_Cross makehatch}b/h5{/h5
+/HS_DiagCross makehatch}b/GDIBWPatternMx null d/pfprep{save 8 1 $
+/PatternOfTheDay 8 1 $ GDIBWPatternDict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/yExt
+~ d/Width ~ d/BGnd ~ d/FGnd ~ d/Height yExt RepsV mul d/mx[Width 0 0 Height 0
+0]d E build_pattern ~ !}b/pfbf{/fEOFill ~ d pfprep hbf fEOFill{O}{L}? restore}b
+/GraphInit{GDIHMatrix null eq{/SavedCTM matrix d : ADO_mxRot concat 0 0 snap +
+: 0.48 @ GDIHPatternDict ` YStep mul ~ XStep mul ~ nonzero_dsnap YStep V ~
+XStep V ~ E +S/GDIHMatrix matrix currentmatrix readonly d ; : 0.24 -0.24 +S
+GDIBWPatternDict ` Width Height E nonzero_dsnap +S/GDIBWPatternMx matrix
+currentmatrix readonly d ; ;}if}b
+%%EndResource
+%%BeginResource: file Pscript_Win_GdiObject_L3 5.0 0
+/GDIBWPatternDict 25 dict @ `/PatternType 1 d/PaintType 1 d/RepsV 1 d/RepsH 1 d
+/BBox[0 0 RepsH 1]d/TilingType 1 d/XStep 1 d/YStep 1 d/Height 8 RepsV mul d
+/Width 8 d/mx[Width 0 0 Height neg 0 Height]d/FGnd null d/BGnd null d
+/SetBGndFGnd{BGnd null ne{BGnd aload ! scol BBox aload ! 2 ^ sub ~ 3 ^ sub ~
+rf}if FGnd null ne{FGnd aload ! scol}if}b/PaintProc{` SetBGndFGnd RepsH{Width
+Height F mx PaintData imagemask Width 0 +}repeat E}b E d/mp/makepattern , d
+/build_pattern{CTMsave GDIBWPatternMx setmatrix/nupangle where{! nupangle -90
+eq{nupangle R}if}if GDIBWPatternDict @ ` Width Height ne{Width Height gt{Width
+Height V 1}{1 Height Width V}? +S}if xOrg yOrg E matrix + mp CTMrestore}b/hbf
+{setpattern}b/hf{:/fEOFill ~ d ~ ! setpattern fEOFill{O}{L}? ;}b/pbf{: !
+/fEOFill ~ d GDIBWPatternDict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/OutputBPP ~ d
+/Height ~ d/Width ~ d/PaintType 1 d/PatternType 1 d/TilingType 1 d/BBox[0 0
+Width Height]d/XStep Width d/YStep Height d/mx xOrg yOrg matrix + d 20 dict @ `
+/ImageType 1 d/Width Width d/Height Height d/ImageMatrix[1 0 0 1 0 0]d
+/BitsPerComponent 8 d OutputBPP 24 eq{/Decode[0 1 0 1 0 1]d}{OutputBPP 8 eq{
+/Decode[0 1]d}{/Decode[0 1 0 1 0 1 0 1]d}?}?/DataSource{PaintData}d E/ImageDict
+~ d/PaintProc{` ImageDict image E}b & mx makepattern setpattern E fEOFill{O}{L}
+? ;}b/mask_pbf{:/fEOFill ~ d 20 dict `/yOrg ~ d/xOrg ~ d/PaintData ~ d/Height ~
+d/Width ~ d/PatternType 1 d/PaintType 2 d/TilingType 1 d/BBox[0 0 Width Height]
+d/XStep Width d/YStep Height d/mx xOrg yOrg matrix + d/PaintProc{` Width Height
+T 1 1 dtransform abs ~ abs ~ 0 0 3 -1 $ 0 0 6 array astore{PaintData}imagemask
+E}b & mx makepattern setpattern E fEOFill{O}{L}? ;}b/grf4{4 dict `/ShadingType
+4 d/DataSource ~ d/ColorSpace ~ d & E shfill}b
+%%EndResource
+end reinitialize
+0 0 0 1 scol N 6343 2554 M 6343 2535 I K 
+N 6340 2552 M 6340 2537 I K 
+N 6337 2549 M 6337 2540 I K 
+N 6334 2546 M 6334 2543 I K 
+N 6343 2535 M 6286 2535 I K 
+N 6286 2554 M 6343 2554 I K 
+N 6340 2537 M 6283 2537 I K 
+N 6337 2540 M 6280 2540 I K 
+N 6334 2543 M 6278 2543 I K 
+N 6283 2552 M 6340 2552 I K 
+N 6280 2549 M 6337 2549 I K 
+N 6278 2546 M 6334 2546 I K 
+N 6264 4389 M 6286 4318 I 6308 4389 I K 
+N 6300 4364 M 6272 4364 I K 
+N 6229 3751 M 6314 3751 I K 
+N 6293 3145 M 6297 3142 I 6299 3136 I 6301 3127 I 6299 3120 I 6296 3116 I 6290 3112 I 6265 3112 I 6265 3183 I 6295 3183 I 6301 3178 I 6305 3171 I 6307 3163 I 6305 3155 I 6299 3148 I 6293 3145 I 6265 3145 I K 
+N 6286 2535 M 6286 2513 I K 
+N 6286 2576 M 6286 2554 I K 
+N 6286 2513 M 6229 2545 I K 
+N 6283 2537 M 6283 2518 I K 
+N 6283 2518 M 6234 2545 I K 
+N 6280 2540 M 6280 2522 I K 
+N 6280 2522 M 6238 2545 I K 
+N 6278 2543 M 6278 2526 I K 
+N 6278 2526 M 6242 2545 I K 
+N 6275 2530 M 6246 2545 I K 
+N 6272 2535 M 6251 2545 I K 
+N 6269 2539 M 6255 2545 I K 
+N 6266 2542 M 6259 2545 I K 
+N 6229 2545 M 6286 2576 I K 
+N 6234 2545 M 6283 2571 I K 
+N 6283 2571 M 6283 2552 I K 
+N 6238 2545 M 6280 2567 I K 
+N 6280 2567 M 6280 2549 I K 
+N 6242 2545 M 6278 2563 I K 
+N 6278 2563 M 6278 2546 I K 
+N 6246 2545 M 6275 2559 I K 
+N 6275 2559 M 6275 2530 I K 
+N 6251 2545 M 6272 2554 I K 
+N 6272 2554 M 6272 2535 I K 
+N 6255 2545 M 6269 2550 I K 
+N 6269 2550 M 6269 2539 I K 
+N 6259 2545 M 6266 2547 I K 
+N 6266 2547 M 6266 2542 I K 
+N 6306 1912 M 6300 1908 I 6294 1906 I 6287 1906 I 6279 1910 I 6273 1915 I 6268 1923 I 6265 1934 I 6264 1945 I 6265 1956 I 6268 1963 I 6274 1970 I 6280 1975 I 6286 1977 I 6292 1977 I 6299 1975 I 6304 1971 I 6308 1966 I K 
+N 6229 1338 M 6314 1338 I K 
+N 6266 771 M 6266 700 I 6284 700 I 6291 703 I 6297 708 I 6301 715 I 6305 724 I 6306 735 I 6305 747 I 6301 755 I 6297 763 I 6291 767 I 6284 771 I 6266 771 I K 
+N 6229 4815 M 4881 4815 I K 
+N 6229 4247 M 6229 4815 I K 
+N 4952 4744 M 6229 4744 I K 
+N 4952 4531 M 6229 4531 I K 
+N 4952 4318 M 6229 4318 I K 
+N 6229 4247 M 6229 274 I K 
+N 6262 2545 M 6265 2545 I K 
+N 6229 274 M 270 274 I K 
+N 6141 4701 M 6158 4645 I 6176 4701 I K 
+N 6170 4681 M 6147 4681 I K 
+N 6126 4588 M 6126 4565 I 6133 4565 I 6135 4566 I 6136 4568 I 6137 4571 I 6136 4574 I 6135 4576 I 6133 4577 I 6126 4577 I K 
+N 6133 4577 M 6137 4588 I K 
+N 6160 4588 M 6148 4588 I 6148 4565 I 6160 4565 I K 
+N 6155 4576 M 6148 4576 I K 
+N 6170 4565 M 6177 4588 I 6184 4565 I K 
+N 5721 4480 M 5725 4503 I 5730 4480 I 5734 4503 I 5738 4480 I K 
+N 5749 4480 M 5756 4480 I K 
+N 5753 4480 M 5753 4503 I K 
+N 5749 4503 M 5756 4503 I K 
+N 5770 4480 M 5770 4503 I 5781 4503 I K 
+N 5791 4503 M 5791 4480 I 5798 4499 I 5805 4480 I 5805 4503 I K 
+N 5817 4480 M 5824 4480 I K 
+N 5821 4480 M 5821 4503 I K 
+N 5817 4503 M 5824 4503 I K 
+N 5837 4503 M 5837 4480 I 5850 4503 I 5850 4480 I K 
+N 5868 4491 M 5873 4491 I 5873 4498 I 5872 4500 I 5870 4502 I 5867 4503 I 5864 4502 I 5862 4500 I 5860 4498 I 5859 4495 I 5859 4492 I 5859 4490 I 5859 4488 I 5860 4485 I 5862 4483 I 5864 4481 I 5866 4480 I 5868 4480 I 5870 4481 I 5872 4482 I K 
+N 5889 4480 M 5889 4503 I K 
+N 5882 4480 M 5895 4480 I K 
+N 5911 4503 M 5909 4502 I 5907 4501 I 5905 4499 I 5904 4496 I 5904 4493 I 5904 4490 I 5904 4487 I 5905 4484 I 5907 4482 I 5909 4480 I 5911 4480 I 5914 4480 I 5916 4482 I 5917 4484 I 5919 4487 I 5919 4490 I 5919 4493 I 5919 4496 I 5917 4499 I 5916 4501 I 5914 4502 I 5911 4503 I K 
+N 5928 4503 M 5928 4480 I 5941 4503 I 5941 4480 I K 
+N 5956 4507 M 5957 4502 I K 
+N 5995 4503 M 5995 4480 I 6002 4499 I 6010 4480 I 6010 4503 I K 
+N 6018 4503 M 6025 4480 I 6032 4503 I K 
+N 6030 4495 M 6020 4495 I K 
+N 6070 4480 M 6068 4481 I 6066 4483 I 6065 4485 I 6064 4488 I 6064 4491 I 6064 4495 I 6065 4498 I 6066 4500 I 6068 4502 I 6070 4503 I 6073 4502 I 6074 4500 I 6075 4498 I 6076 4495 I 6077 4491 I 6076 4488 I 6075 4485 I 6074 4483 I 6073 4481 I 6070 4480 I K 
+N 6093 4503 M 6093 4480 I 6090 4485 I K 
+N 6090 4503 M 6096 4503 I K 
+N 6116 4503 M 6118 4502 I 6120 4501 I 6121 4499 I 6122 4497 I 6121 4494 I 6120 4492 I 6117 4491 I 6114 4491 I 6113 4490 I 6111 4488 I 6111 4485 I 6112 4483 I 6114 4481 I 6116 4480 I 6118 4481 I 6120 4483 I 6121 4485 I 6120 4488 I 6119 4490 I 6117 4491 I 6114 4491 I 6112 4492 I 6110 4494 I 6110 4497 I 6110 4499 I 6112 4501 I 6114 4502 I 6116 4503 I K 
+N 6138 4503 M 6140 4502 I 6143 4501 I 6144 4499 I 6145 4497 I 6144 4494 I 6142 4492 I 6140 4491 I 6137 4491 I 6135 4490 I 6134 4488 I 6133 4485 I 6134 4483 I 6136 4481 I 6138 4480 I 6141 4481 I 6143 4483 I 6144 4485 I 6143 4488 I 6142 4490 I 6140 4491 I 6137 4491 I 6135 4492 I 6133 4494 I 6132 4497 I 6133 4499 I 6134 4501 I 6136 4502 I 6138 4503 I K 
+N 6161 4503 M 6161 4498 I 6162 4494 I 6163 4490 I 6165 4486 I 6167 4480 I 6156 4480 I K 
+N 6109 4770 M 6111 4767 I 6114 4766 I 6116 4765 I 6120 4766 I 6123 4768 I 6123 4771 I 6123 4774 I 6121 4777 I 6114 4781 I 6111 4785 I 6109 4789 I 6108 4794 I 6123 4794 I K 
+N 5764 4460 M 5766 4460 I 5768 4459 I 5770 4457 I 5770 4454 I 5770 4451 I 5768 4449 I 5765 4448 I 5762 4448 I 5761 4447 I 5759 4445 I 5759 4443 I 5760 4440 I 5762 4438 I 5764 4437 I 5766 4438 I 5768 4440 I 5769 4443 I 5768 4445 I 5767 4447 I 5765 4448 I 5762 4448 I 5760 4449 I 5758 4451 I 5758 4454 I 5758 4457 I 5760 4459 I 5762 4460 I 5764 4460 I K 
+N 5787 4437 M 5784 4438 I 5783 4440 I 5781 4442 I 5781 4445 I 5780 4449 I 5781 4452 I 5781 4455 I 5783 4457 I 5784 4459 I 5787 4460 I 5789 4459 I 5791 4457 I 5792 4455 I 5793 4452 I 5793 4449 I 5793 4445 I 5792 4442 I 5791 4440 I 5789 4438 I 5787 4437 I K 
+N 5813 4460 M 5813 4437 I 5802 4454 I 5816 4454 I K 
+N 5846 4437 M 5850 4460 I 5855 4437 I 5859 4460 I 5863 4437 I K 
+N 5877 4460 M 5875 4460 I 5873 4458 I 5871 4456 I 5870 4453 I 5870 4450 I 5870 4447 I 5870 4444 I 5871 4442 I 5873 4439 I 5875 4438 I 5877 4437 I 5880 4438 I 5882 4439 I 5883 4442 I 5884 4444 I 5885 4447 I 5885 4450 I 5884 4453 I 5883 4456 I 5882 4458 I 5880 4460 I 5877 4460 I K 
+N 5902 4448 M 5904 4447 I 5904 4445 I 5905 4442 I 5904 4440 I 5903 4439 I 5901 4437 I 5894 4437 I 5894 4460 I 5903 4460 I 5905 4459 I 5906 4456 I 5907 4454 I 5906 4451 I 5904 4449 I 5902 4448 I 5894 4448 I K 
+N 5917 4437 M 5917 4454 I 5918 4457 I 5920 4459 I 5923 4460 I 5926 4459 I 5928 4457 I 5929 4454 I 5929 4437 I K 
+N 5940 4460 M 5940 4437 I 5947 4437 I 5949 4439 I 5951 4440 I 5951 4443 I 5951 4446 I 5949 4448 I 5947 4449 I 5940 4449 I K 
+N 5947 4449 M 5951 4460 I K 
+N 5962 4460 M 5962 4437 I 5975 4460 I 5975 4437 I K 
+N 6008 4457 M 6010 4459 I 6012 4460 I 6015 4460 I 6017 4459 I 6019 4457 I 6020 4454 I 6019 4452 I 6018 4450 I 6015 4448 I 6012 4447 I 6010 4446 I 6009 4443 I 6009 4440 I 6011 4439 I 6013 4437 I 6015 4437 I 6017 4438 I 6018 4440 I K 
+N 6036 4437 M 6036 4460 I K 
+N 6030 4437 M 6043 4437 I K 
+N 6053 4460 M 6053 4437 I 6060 4437 I 6063 4439 I 6064 4440 I 6065 4443 I 6064 4446 I 6062 4448 I 6060 4449 I 6053 4449 I K 
+N 6060 4449 M 6065 4460 I K 
+N 6087 4460 M 6076 4460 I 6076 4437 I 6087 4437 I K 
+N 6083 4448 M 6076 4448 I K 
+N 6110 4460 M 6099 4460 I 6099 4437 I 6110 4437 I K 
+N 6106 4448 M 6099 4448 I K 
+N 6127 4437 M 6127 4460 I K 
+N 6121 4437 M 6134 4437 I K 
+N 6039 4794 M 6037 4793 I 6035 4792 I 6033 4789 I 6032 4787 I 6031 4784 I 6031 4781 I 6032 4778 I 6033 4775 I 6035 4773 I 6037 4771 I 6039 4771 I 6041 4771 I 6043 4773 I 6045 4775 I 6046 4778 I 6047 4781 I 6047 4784 I 6046 4787 I 6045 4789 I 6043 4792 I 6041 4793 I 6039 4794 I K 
+N 6056 4794 M 6056 4771 I 6067 4771 I K 
+N 6063 4782 M 6056 4782 I K 
+N 6087 4744 M 6087 4531 I K 
+N 5838 4418 M 5838 4389 I 5845 4389 I 5848 4391 I 5850 4392 I 5852 4395 I 5854 4399 I 5854 4403 I 5854 4408 I 5852 4411 I 5850 4414 I 5848 4416 I 5845 4418 I 5838 4418 I K 
+N 5870 4389 M 5879 4389 I K 
+N 5875 4389 M 5875 4418 I K 
+N 5870 4418 M 5879 4418 I K 
+N 5894 4389 M 5903 4418 I 5912 4389 I K 
+N 5927 4389 M 5936 4389 I K 
+N 5931 4389 M 5931 4418 I K 
+N 5927 4418 M 5936 4418 I K 
+N 5952 4414 M 5955 4416 I 5958 4418 I 5961 4418 I 5964 4416 I 5966 4414 I 5967 4410 I 5966 4407 I 5965 4404 I 5961 4402 I 5957 4401 I 5955 4400 I 5954 4396 I 5954 4393 I 5956 4391 I 5959 4389 I 5961 4389 I 5964 4390 I 5966 4392 I K 
+N 5984 4389 M 5992 4389 I K 
+N 5988 4389 M 5988 4418 I K 
+N 5984 4418 M 5992 4418 I K 
+N 6016 4418 M 6014 4417 I 6011 4415 I 6009 4412 I 6008 4409 I 6007 4405 I 6007 4401 I 6008 4398 I 6009 4394 I 6011 4392 I 6014 4390 I 6016 4389 I 6019 4390 I 6022 4392 I 6024 4394 I 6025 4398 I 6026 4401 I 6026 4405 I 6025 4409 I 6024 4412 I 6022 4415 I 6019 4417 I 6016 4418 I K 
+N 6037 4418 M 6037 4389 I 6053 4418 I 6053 4389 I K 
+N 5974 4770 M 5976 4767 I 5979 4766 I 5982 4765 I 5985 4766 I 5988 4768 I 5988 4771 I 5988 4774 I 5987 4777 I 5980 4781 I 5976 4785 I 5974 4789 I 5974 4794 I 5988 4794 I K 
+N 5906 4347 M 5911 4375 I 5917 4347 I 5923 4375 I 5928 4347 I K 
+N 5935 4347 M 5940 4375 I 5946 4347 I 5951 4375 I 5956 4347 I K 
+N 5965 4375 M 5965 4347 I 5974 4370 I 5983 4347 I 5983 4375 I K 
+N 5820 4791 M 5823 4792 I 5825 4794 I 5827 4794 I 5830 4792 I 5831 4791 I 5832 4788 I 5832 4785 I 5830 4783 I 5828 4781 I 5824 4781 I 5822 4779 I 5821 4777 I 5822 4774 I 5823 4772 I 5825 4771 I 5827 4771 I 5829 4772 I 5831 4773 I K 
+N 5843 4794 M 5843 4771 I K 
+N 5855 4771 M 5855 4794 I K 
+N 5855 4782 M 5843 4782 I K 
+N 5877 4794 M 5866 4794 I 5866 4771 I 5877 4771 I K 
+N 5873 4782 M 5866 4782 I K 
+N 5900 4794 M 5889 4794 I 5889 4771 I 5900 4771 I K 
+N 5896 4782 M 5889 4782 I K 
+N 5917 4771 M 5917 4794 I K 
+N 5911 4771 M 5924 4771 I K 
+N 5456 4645 M 5450 4646 I 5446 4651 I 5443 4657 I 5441 4664 I 5440 4673 I 5441 4681 I 5443 4689 I 5446 4695 I 5450 4699 I 5456 4701 I 5462 4699 I 5466 4695 I 5469 4689 I 5471 4681 I 5472 4673 I 5471 4664 I 5469 4657 I 5466 4651 I 5462 4646 I 5456 4645 I K 
+N 5513 4701 M 5513 4645 I 5504 4656 I K 
+N 5504 4701 M 5521 4701 I K 
+N 5560 4682 M 5579 4682 I K 
+N 5626 4645 M 5621 4646 I 5616 4651 I 5613 4657 I 5611 4664 I 5611 4673 I 5611 4681 I 5613 4689 I 5616 4695 I 5621 4699 I 5626 4701 I 5632 4699 I 5636 4695 I 5639 4689 I 5641 4681 I 5642 4673 I 5641 4664 I 5639 4657 I 5636 4651 I 5632 4646 I 5626 4645 I K 
+N 5667 4690 M 5672 4697 I 5677 4700 I 5684 4701 I 5689 4700 I 5695 4696 I 5699 4690 I 5699 4684 I 5698 4678 I 5693 4673 I 5688 4671 I 5682 4671 I K 
+N 5688 4671 M 5692 4668 I 5696 4663 I 5697 4658 I 5696 4652 I 5692 4647 I 5686 4645 I 5679 4646 I 5673 4649 I K 
+N 5738 4701 M 5740 4689 I 5742 4679 I 5745 4669 I 5748 4659 I 5754 4645 I 5726 4645 I K 
+N 5781 4693 M 5785 4698 I 5790 4700 I 5797 4701 I 5803 4699 I 5808 4696 I 5811 4689 I 5812 4681 I 5811 4674 I 5807 4669 I 5802 4665 I 5797 4664 I 5792 4665 I 5786 4669 I 5788 4645 I 5807 4645 I K 
+N 5853 4701 M 5853 4645 I 5845 4656 I K 
+N 5845 4701 M 5862 4701 I K 
+N 5894 4693 M 5899 4698 I 5904 4700 I 5910 4701 I 5916 4699 I 5921 4696 I 5925 4689 I 5926 4681 I 5924 4674 I 5921 4669 I 5916 4665 I 5911 4664 I 5906 4665 I 5899 4669 I 5902 4645 I 5921 4645 I K 
+N 5804 4744 M 5804 4815 I K 
+N 5394 4588 M 5394 4565 I 5400 4565 I 5402 4566 I 5404 4568 I 5405 4570 I 5407 4573 I 5407 4576 I 5407 4580 I 5405 4583 I 5404 4585 I 5402 4587 I 5400 4588 I 5394 4588 I K 
+N 5418 4588 M 5418 4565 I 5425 4565 I 5427 4566 I 5428 4568 I 5429 4571 I 5428 4574 I 5427 4576 I 5425 4577 I 5418 4577 I K 
+N 5425 4577 M 5429 4588 I K 
+N 5439 4588 M 5446 4565 I 5453 4588 I K 
+N 5451 4580 M 5441 4580 I K 
+N 5460 4565 M 5464 4588 I 5469 4565 I 5473 4588 I 5477 4565 I K 
+N 5488 4565 M 5495 4565 I K 
+N 5491 4565 M 5491 4588 I K 
+N 5488 4588 M 5495 4588 I K 
+N 5508 4588 M 5508 4565 I 5521 4588 I 5521 4565 I K 
+N 5539 4576 M 5544 4576 I 5544 4583 I 5543 4586 I 5541 4587 I 5538 4588 I 5535 4587 I 5533 4586 I 5531 4583 I 5530 4581 I 5529 4578 I 5529 4575 I 5530 4573 I 5531 4570 I 5533 4568 I 5535 4566 I 5537 4565 I 5539 4565 I 5541 4566 I 5543 4567 I K 
+N 5576 4588 M 5576 4565 I 5589 4588 I 5589 4565 I K 
+N 5599 4565 M 5599 4581 I 5600 4585 I 5602 4587 I 5605 4588 I 5608 4587 I 5610 4585 I 5611 4581 I 5611 4565 I K 
+N 5620 4588 M 5620 4565 I 5628 4584 I 5635 4565 I 5635 4588 I K 
+N 5653 4576 M 5654 4575 I 5655 4573 I 5655 4570 I 5655 4568 I 5653 4566 I 5652 4565 I 5644 4565 I 5644 4588 I 5653 4588 I 5655 4586 I 5656 4584 I 5657 4581 I 5656 4579 I 5655 4576 I 5653 4576 I 5644 4576 I K 
+N 5679 4588 M 5667 4588 I 5667 4565 I 5679 4565 I K 
+N 5674 4576 M 5667 4576 I K 
+N 5690 4588 M 5690 4565 I 5697 4565 I 5699 4566 I 5701 4568 I 5701 4571 I 5701 4574 I 5699 4576 I 5697 4577 I 5690 4577 I K 
+N 5697 4577 M 5701 4588 I K 
+N 4952 4289 M 4958 4294 I 4964 4297 I 4970 4297 I 4976 4294 I 4980 4289 I 4982 4283 I 4981 4276 I 4977 4270 I 4971 4267 I 4962 4265 I 4957 4261 I 4955 4254 I 4956 4248 I 4960 4243 I 4965 4240 I 4970 4240 I 4975 4242 I 4979 4247 I K 
+N 5038 4297 M 5010 4297 I 5010 4240 I 5038 4240 I K 
+N 5027 4268 M 5010 4268 I K 
+N 5096 4245 M 5092 4242 I 5087 4240 I 5081 4240 I 5075 4243 I 5070 4248 I 5066 4253 I 5064 4263 I 5063 4271 I 5064 4280 I 5066 4286 I 5071 4291 I 5076 4295 I 5081 4297 I 5086 4297 I 5091 4295 I 5095 4292 I 5098 4288 I K 
+N 5137 4297 M 5132 4296 I 5127 4292 I 5123 4287 I 5120 4280 I 5118 4272 I 5118 4265 I 5120 4257 I 5123 4251 I 5127 4245 I 5132 4241 I 5137 4240 I 5143 4241 I 5148 4245 I 5152 4251 I 5155 4257 I 5157 4265 I 5157 4272 I 5155 4280 I 5152 4287 I 5148 4292 I 5143 4296 I 5137 4297 I K 
+N 5178 4297 M 5178 4240 I 5210 4297 I 5210 4240 I K 
+N 5235 4297 M 5235 4240 I 5250 4240 I 5255 4243 I 5259 4247 I 5263 4252 I 5266 4259 I 5267 4269 I 5266 4278 I 5263 4285 I 5259 4290 I 5255 4294 I 5250 4297 I 5235 4297 I K 
+N 5290 4297 M 5308 4240 I 5325 4297 I K 
+N 5319 4277 M 5296 4277 I K 
+N 5350 4297 M 5350 4240 I 5368 4240 I 5374 4243 I 5377 4247 I 5379 4254 I 5377 4262 I 5373 4267 I 5368 4269 I 5350 4269 I K 
+N 5368 4269 M 5379 4297 I K 
+N 5421 4297 M 5421 4271 I 5407 4240 I K 
+N 5435 4240 M 5421 4271 I K 
+N 5520 4289 M 5525 4294 I 5532 4297 I 5538 4297 I 5543 4294 I 5547 4289 I 5550 4283 I 5548 4276 I 5545 4270 I 5538 4267 I 5530 4265 I 5525 4261 I 5523 4254 I 5524 4248 I 5528 4243 I 5533 4240 I 5538 4240 I 5543 4242 I 5547 4247 I K 
+N 5583 4240 M 5600 4240 I K 
+N 5591 4240 M 5591 4297 I K 
+N 5583 4297 M 5600 4297 I K 
+N 5633 4297 M 5633 4240 I 5647 4240 I 5652 4243 I 5657 4247 I 5660 4252 I 5663 4259 I 5664 4269 I 5663 4278 I 5660 4285 I 5657 4290 I 5652 4294 I 5647 4297 I 5633 4297 I K 
+N 5719 4297 M 5691 4297 I 5691 4240 I 5719 4240 I K 
+N 5708 4268 M 5691 4268 I K 
+N 5591 4914 M 5591 4843 I 5580 4857 I K 
+N 5580 4914 M 5601 4914 I K 
+1 Lj 1 Lc 3 Lw solid N 5617 4493 M 5611 4499 I K 
+N 5620 4485 M 5617 4493 I K 
+N 5618 4476 M 5620 4485 I K 
+N 5613 4469 M 5618 4476 I K 
+N 5606 4465 M 5613 4469 I K 
+N 5616 4440 M 5611 4434 I K 
+N 5619 4379 M 5599 4379 I K 
+N 5619 4401 M 5619 4379 I K 
+N 5613 4408 M 5619 4401 I K 
+N 5606 4412 M 5613 4408 I K 
+N 5614 4351 M 5609 4346 I K 
+1 Lw solid N 5591 246 M 5591 175 I 5580 189 I K 
+N 5580 246 M 5601 246 I K 
+3 Lw solid N 5589 4499 M 5582 4493 I K 
+N 5597 4503 M 5589 4499 I K 
+N 5604 4503 M 5597 4503 I K 
+N 5611 4499 M 5604 4503 I K 
+N 5594 4462 M 5606 4465 I K 
+N 5588 4458 M 5594 4462 I K 
+N 5586 4449 M 5588 4458 I K 
+N 5587 4441 M 5586 4449 I K 
+N 5592 4435 M 5587 4441 I K 
+N 5598 4432 M 5592 4435 I K 
+N 5604 4432 M 5598 4432 I K 
+N 5611 4434 M 5604 4432 I K 
+N 5596 4415 M 5606 4412 I K 
+N 5586 4412 M 5596 4415 I K 
+N 5579 4408 M 5586 4412 I K 
+N 5574 4401 M 5579 4408 I K 
+N 5569 4392 M 5574 4401 I K 
+N 5568 4383 M 5569 4392 I K 
+N 5568 4374 M 5568 4383 I K 
+N 5570 4366 M 5568 4374 I K 
+N 5574 4359 M 5570 4366 I K 
+N 5579 4352 M 5574 4359 I K 
+N 5586 4347 M 5579 4352 I K 
+N 5594 4344 M 5586 4347 I K 
+N 5601 4344 M 5594 4344 I K 
+N 5609 4346 M 5601 4344 I K 
+N 5515 4503 M 5551 4503 I K 
+N 5515 4432 M 5515 4503 I K 
+N 5551 4432 M 5515 4432 I K 
+N 5515 4466 M 5537 4466 I K 
+N 5506 4413 M 5499 4409 I K 
+N 5514 4415 M 5506 4413 I K 
+N 5523 4413 M 5514 4415 I K 
+N 5529 4409 M 5523 4413 I K 
+N 5499 4409 M 5493 4401 I K 
+N 5535 4402 M 5529 4409 I K 
+N 5539 4393 M 5535 4402 I K 
+N 5541 4384 M 5539 4393 I K 
+N 5541 4374 M 5541 4384 I K 
+N 5539 4365 M 5541 4374 I K 
+N 5535 4357 M 5539 4365 I K 
+N 5529 4349 M 5535 4357 I K 
+N 5494 4357 M 5499 4349 I K 
+N 5523 4345 M 5529 4349 I K 
+N 5514 4344 M 5523 4345 I K 
+N 5506 4345 M 5514 4344 I K 
+N 5499 4349 M 5506 4345 I K 
+N 5482 4497 M 5487 4492 I K 
+N 5477 4500 M 5482 4497 I K 
+N 5471 4503 M 5477 4500 I K 
+N 5464 4503 M 5471 4503 I K 
+N 5458 4500 M 5464 4503 I K 
+N 5452 4496 M 5458 4500 I K 
+N 5447 4488 M 5452 4496 I K 
+N 5444 4481 M 5447 4488 I K 
+N 5442 4471 M 5444 4481 I K 
+N 5443 4459 M 5442 4471 I K 
+N 5447 4448 M 5443 4459 I K 
+N 5451 4441 M 5447 4448 I K 
+N 5457 4435 M 5451 4441 I K 
+N 5465 4432 M 5457 4435 I K 
+N 5472 4432 M 5465 4432 I K 
+N 5479 4434 M 5472 4432 I K 
+N 5484 4437 M 5479 4434 I K 
+N 5415 4415 M 5455 4415 I K 
+N 5489 4393 M 5487 4384 I K 
+N 5493 4401 M 5489 4393 I K 
+N 5489 4365 M 5494 4357 I K 
+N 5487 4374 M 5489 4365 I K 
+N 5487 4384 M 5487 4374 I K 
+N 5386 4503 M 5407 4503 I K 
+N 5396 4432 M 5396 4503 I K 
+N 5355 4344 M 5380 4415 I K 
+N 5386 4432 M 5407 4432 I K 
+N 5415 4344 M 5415 4415 I K 
+1 Lw solid N 5378 4815 M 5378 4531 I K 
+N 5109 4654 M 5113 4648 I 5118 4646 I 5124 4645 I 5131 4646 I 5136 4651 I 5137 4657 I 5137 4663 I 5134 4667 I 5120 4677 I 5113 4683 I 5109 4693 I 5108 4701 I 5137 4701 I K 
+N 5188 4701 M 5188 4645 I 5162 4685 I 5197 4685 I K 
+N 5220 4690 M 5225 4697 I 5230 4700 I 5237 4701 I 5242 4700 I 5248 4696 I 5252 4690 I 5252 4684 I 5251 4678 I 5246 4673 I 5241 4671 I 5235 4671 I K 
+N 5241 4671 M 5245 4668 I 5249 4663 I 5250 4658 I 5249 4652 I 5245 4647 I 5239 4645 I 5232 4646 I 5226 4649 I K 
+N 5277 4693 M 5281 4698 I 5286 4700 I 5293 4701 I 5299 4699 I 5304 4696 I 5308 4689 I 5308 4681 I 5307 4674 I 5303 4669 I 5298 4665 I 5293 4664 I 5289 4665 I 5282 4669 I 5284 4645 I 5303 4645 I K 
+N 5334 4693 M 5338 4698 I 5343 4700 I 5350 4701 I 5356 4699 I 5361 4696 I 5364 4689 I 5365 4681 I 5364 4674 I 5360 4669 I 5355 4665 I 5350 4664 I 5345 4665 I 5339 4669 I 5341 4645 I 5360 4645 I K 
+3 Lw solid N 5328 4503 M 5351 4432 I K 
+N 5306 4432 M 5328 4503 I K 
+N 5331 4415 M 5355 4344 I K 
+N 5340 4390 M 5371 4390 I K 
+1 Lw solid N 5204 4794 M 5204 4765 I 5200 4771 I K 
+N 5200 4794 M 5208 4794 I K 
+N 5226 4795 M 5239 4765 I K 
+N 5261 4794 M 5261 4765 I 5257 4771 I K 
+N 5257 4794 M 5265 4794 I K 
+N 5140 4588 M 5140 4565 I 5151 4565 I K 
+N 5147 4576 M 5140 4576 I K 
+N 5162 4585 M 5164 4587 I 5167 4588 I 5169 4588 I 5171 4587 I 5173 4585 I 5174 4582 I 5173 4579 I 5172 4577 I 5169 4576 I 5166 4575 I 5164 4573 I 5163 4571 I 5164 4568 I 5165 4566 I 5167 4565 I 5169 4565 I 5171 4566 I 5173 4568 I K 
+N 5197 4567 M 5195 4566 I 5193 4565 I 5191 4565 I 5188 4566 I 5186 4568 I 5185 4570 I 5184 4574 I 5184 4578 I 5184 4581 I 5185 4583 I 5187 4586 I 5189 4587 I 5191 4588 I 5193 4588 I 5195 4587 I 5196 4586 I 5198 4584 I K 
+N 5206 4588 M 5206 4565 I 5213 4584 I 5221 4565 I 5221 4588 I K 
+N 5252 4588 M 5252 4565 I 5265 4588 I 5265 4565 I K 
+N 5281 4588 M 5279 4587 I 5277 4586 I 5275 4584 I 5274 4581 I 5274 4578 I 5274 4575 I 5274 4572 I 5275 4569 I 5277 4567 I 5279 4565 I 5281 4565 I 5284 4565 I 5286 4567 I 5287 4569 I 5289 4572 I 5289 4575 I 5289 4578 I 5289 4581 I 5287 4584 I 5286 4586 I 5284 4587 I 5281 4588 I K 
+3 Lw solid N 5243 4503 M 5279 4503 I K 
+N 5279 4432 M 5243 4432 I K 
+N 5243 4466 M 5264 4466 I K 
+N 5298 4415 M 5298 4344 I K 
+N 5253 4344 M 5298 4415 I K 
+N 5211 4479 M 5212 4467 I K 
+N 5208 4487 M 5211 4479 I K 
+N 5203 4494 M 5208 4487 I K 
+N 5198 4499 M 5203 4494 I K 
+N 5243 4432 M 5243 4503 I K 
+N 5203 4439 M 5198 4435 I K 
+N 5208 4447 M 5203 4439 I K 
+N 5211 4455 M 5208 4447 I K 
+N 5212 4467 M 5211 4455 I K 
+N 5196 4344 M 5221 4415 I K 
+N 5253 4415 M 5253 4344 I K 
+N 5182 4390 M 5212 4390 I K 
+N 5191 4503 M 5198 4499 I K 
+N 5172 4503 M 5191 4503 I K 
+N 5172 4432 M 5172 4503 I K 
+N 5191 4432 M 5172 4432 I K 
+N 5198 4435 M 5191 4432 I K 
+N 5172 4415 M 5196 4344 I K 
+1 Lw solid N 4983 4791 M 4985 4792 I 4988 4794 I 4990 4794 I 4993 4792 I 4994 4791 I 4995 4788 I 4995 4785 I 4993 4783 I 4991 4781 I 4987 4781 I 4985 4779 I 4984 4777 I 4985 4774 I 4986 4772 I 4988 4771 I 4990 4771 I 4992 4772 I 4994 4773 I K 
+N 5018 4773 M 5016 4772 I 5014 4771 I 5012 4771 I 5010 4772 I 5008 4774 I 5006 4776 I 5005 4780 I 5005 4783 I 5005 4787 I 5006 4789 I 5008 4791 I 5010 4793 I 5012 4794 I 5014 4794 I 5016 4793 I 5018 4792 I 5019 4790 I K 
+N 5027 4794 M 5035 4771 I 5042 4794 I K 
+N 5039 4786 M 5030 4786 I K 
+N 5052 4771 M 5052 4794 I 5063 4794 I K 
+N 5086 4794 M 5074 4794 I 5074 4771 I 5086 4771 I K 
+N 5081 4782 M 5074 4782 I K 
+N 5094 4744 M 5094 4531 I K 
+N 5137 4477 M 5018 4477 I K 
+N 5137 4480 M 5012 4480 I K 
+N 5137 4483 M 5006 4483 I K 
+N 5137 4486 M 5000 4486 I K 
+N 4981 4500 M 5137 4500 I K 
+N 4981 4497 M 5137 4497 I K 
+N 4981 4494 M 5137 4494 I K 
+N 4981 4491 M 5137 4491 I K 
+N 4981 4488 M 5137 4488 I K 
+N 5137 4503 M 4981 4503 I K 
+N 5137 4347 M 5137 4503 I K 
+N 5137 4474 M 5023 4474 I K 
+N 5103 4415 M 5137 4415 I K 
+N 5108 4418 M 5137 4418 I K 
+N 5114 4420 M 5137 4420 I K 
+N 5120 4423 M 5137 4423 I K 
+N 5137 4425 M 5123 4425 I K 
+N 5120 4426 M 5137 4426 I K 
+N 5114 4429 M 5137 4429 I K 
+N 5108 4432 M 5137 4432 I K 
+N 5103 4435 M 5137 4435 I K 
+N 5097 4437 M 5137 4437 I K 
+N 5091 4440 M 5137 4440 I K 
+N 5086 4443 M 5137 4443 I K 
+N 5080 4446 M 5137 4446 I K 
+N 5137 4449 M 5074 4449 I K 
+N 5137 4452 M 5069 4452 I K 
+N 5137 4454 M 5063 4454 I K 
+N 5137 4457 M 5057 4457 I K 
+N 5137 4460 M 5052 4460 I K 
+N 5137 4463 M 5046 4463 I K 
+N 5137 4466 M 5040 4466 I K 
+N 5137 4469 M 5035 4469 I K 
+N 5137 4471 M 5029 4471 I K 
+N 5123 4425 M 4995 4361 I K 
+N 4995 4488 M 5123 4425 I K 
+N 5057 4392 M 5137 4392 I K 
+N 5063 4395 M 5137 4395 I K 
+N 5069 4398 M 5137 4398 I K 
+N 5074 4401 M 5137 4401 I K 
+N 5080 4403 M 5137 4403 I K 
+N 5086 4406 M 5137 4406 I K 
+N 5091 4409 M 5137 4409 I K 
+N 5097 4412 M 5137 4412 I K 
+N 5000 4364 M 5137 4364 I K 
+N 5006 4366 M 5137 4366 I K 
+N 5012 4369 M 5137 4369 I K 
+N 5018 4372 M 5137 4372 I K 
+N 5023 4375 M 5137 4375 I K 
+N 5029 4378 M 5137 4378 I K 
+N 5035 4381 M 5137 4381 I K 
+N 5040 4383 M 5137 4383 I K 
+N 5046 4386 M 5137 4386 I K 
+N 5052 4389 M 5137 4389 I K 
+N 4981 4361 M 5137 4361 I K 
+N 4981 4358 M 5137 4358 I K 
+N 4981 4347 M 5137 4347 I K 
+N 4981 4355 M 5137 4355 I K 
+N 4981 4352 M 5137 4352 I K 
+N 4981 4349 M 5137 4349 I K 
+N 5039 4649 M 5035 4646 I 5030 4645 I 5024 4645 I 5018 4647 I 5013 4652 I 5009 4658 I 5006 4667 I 5005 4676 I 5007 4684 I 5009 4690 I 5013 4696 I 5018 4699 I 5023 4701 I 5028 4701 I 5033 4699 I 5037 4697 I 5041 4693 I K 
+N 4983 4585 M 4985 4587 I 4988 4588 I 4990 4588 I 4993 4587 I 4994 4585 I 4995 4582 I 4995 4579 I 4993 4577 I 4991 4576 I 4987 4575 I 4985 4573 I 4984 4571 I 4985 4568 I 4986 4566 I 4988 4565 I 4990 4565 I 4992 4566 I 4994 4568 I K 
+N 5008 4565 M 5015 4565 I K 
+N 5012 4565 M 5012 4588 I K 
+N 5008 4588 M 5015 4588 I K 
+N 5029 4565 M 5040 4565 I 5029 4588 I 5040 4588 I K 
+N 5063 4588 M 5052 4588 I 5052 4565 I 5063 4565 I K 
+N 5058 4576 M 5052 4576 I K 
+N 4981 4503 M 4981 4347 I K 
+N 4995 4361 M 4995 4488 I K 
+N 4981 4477 M 4995 4477 I K 
+N 4981 4486 M 4995 4486 I K 
+N 4981 4483 M 4995 4483 I K 
+N 4981 4480 M 4995 4480 I K 
+N 4981 4474 M 4995 4474 I K 
+N 4981 4443 M 4995 4443 I K 
+N 4981 4440 M 4995 4440 I K 
+N 4981 4452 M 4995 4452 I K 
+N 4981 4449 M 4995 4449 I K 
+N 4981 4446 M 4995 4446 I K 
+N 4981 4460 M 4995 4460 I K 
+N 4981 4457 M 4995 4457 I K 
+N 4981 4454 M 4995 4454 I K 
+N 4981 4469 M 4995 4469 I K 
+N 4981 4466 M 4995 4466 I K 
+N 4981 4463 M 4995 4463 I K 
+N 4981 4471 M 4995 4471 I K 
+N 4981 4437 M 4995 4437 I K 
+N 4981 4435 M 4995 4435 I K 
+N 4981 4432 M 4995 4432 I K 
+N 4981 4429 M 4995 4429 I K 
+N 4981 4426 M 4995 4426 I K 
+N 4981 4423 M 4995 4423 I K 
+N 4981 4420 M 4995 4420 I K 
+N 4981 4418 M 4995 4418 I K 
+N 4981 4415 M 4995 4415 I K 
+N 4981 4412 M 4995 4412 I K 
+N 4981 4409 M 4995 4409 I K 
+N 4981 4406 M 4995 4406 I K 
+N 4981 4403 M 4995 4403 I K 
+N 4981 4401 M 4995 4401 I K 
+N 4981 4398 M 4995 4398 I K 
+N 4981 4395 M 4995 4395 I K 
+N 4981 4392 M 4995 4392 I K 
+N 4981 4389 M 4995 4389 I K 
+N 4981 4386 M 4995 4386 I K 
+N 4981 4383 M 4995 4383 I K 
+N 4981 4381 M 4995 4381 I K 
+N 4981 4378 M 4995 4378 I K 
+N 4981 4375 M 4995 4375 I K 
+N 4981 4372 M 4995 4372 I K 
+N 4981 4369 M 4995 4369 I K 
+N 4981 4366 M 4995 4366 I K 
+N 4981 4364 M 4995 4364 I K 
+N 4952 4815 M 4952 4318 I K 
+N 270 4815 M 4881 4815 I K 
+N 4810 4900 M 4810 4815 I K 
+N 4810 189 M 4810 274 I K 
+N 4013 4855 M 4018 4848 I 4025 4844 I 4032 4843 I 4041 4846 I 4047 4851 I 4049 4859 I 4048 4866 I 4044 4872 I 4026 4883 I 4018 4892 I 4013 4904 I 4011 4914 I 4049 4914 I K 
+N 4013 187 M 4018 180 I 4025 176 I 4032 175 I 4041 177 I 4047 183 I 4049 190 I 4048 197 I 4044 203 I 4026 215 I 4018 223 I 4013 235 I 4011 246 I 4049 246 I K 
+N 1945 4724 M 1941 4721 I 1936 4719 I 1931 4719 I 1924 4722 I 1919 4727 I 1916 4732 I 1913 4742 I 1912 4750 I 1914 4759 I 1916 4764 I 1920 4770 I 1925 4774 I 1930 4776 I 1935 4776 I 1940 4774 I 1944 4771 I 1948 4767 I K 
+N 1971 4719 M 1971 4760 I 1974 4768 I 1980 4774 I 1987 4776 I 1994 4774 I 1999 4768 I 2002 4760 I 2002 4719 I K 
+N 2028 4768 M 2034 4773 I 2041 4776 I 2046 4776 I 2052 4773 I 2056 4768 I 2058 4762 I 2057 4755 I 2053 4749 I 2047 4746 I 2038 4744 I 2033 4740 I 2031 4733 I 2033 4727 I 2036 4722 I 2041 4719 I 2046 4719 I 2051 4721 I 2055 4726 I K 
+N 2100 4719 M 2100 4776 I K 
+N 2084 4719 M 2116 4719 I K 
+N 2157 4776 M 2151 4775 I 2146 4771 I 2142 4765 I 2139 4759 I 2138 4751 I 2138 4744 I 2139 4736 I 2142 4729 I 2146 4724 I 2151 4720 I 2157 4719 I 2163 4720 I 2168 4724 I 2172 4729 I 2175 4736 I 2176 4744 I 2176 4751 I 2175 4759 I 2172 4765 I 2168 4771 I 2163 4775 I 2157 4776 I K 
+N 2195 4776 M 2195 4719 I 2214 4766 I 2232 4719 I 2232 4776 I K 
+N 2285 4776 M 2256 4776 I 2256 4719 I 2285 4719 I K 
+N 2273 4746 M 2256 4746 I K 
+N 2313 4776 M 2313 4719 I 2331 4719 I 2336 4722 I 2340 4726 I 2341 4733 I 2340 4741 I 2336 4746 I 2331 4748 I 2313 4748 I K 
+N 2331 4748 M 2341 4776 I K 
+N 2455 4776 M 2427 4776 I 2427 4719 I 2455 4719 I K 
+N 2444 4746 M 2427 4746 I K 
+N 2480 4719 M 2497 4776 I 2515 4719 I K 
+N 2536 4776 M 2554 4719 I 2572 4776 I K 
+N 2566 4756 M 2543 4756 I K 
+N 2597 4719 M 2597 4776 I 2625 4776 I K 
+N 2652 4719 M 2652 4760 I 2655 4768 I 2661 4774 I 2668 4776 I 2675 4774 I 2681 4768 I 2683 4760 I 2683 4719 I K 
+N 2707 4776 M 2724 4719 I 2742 4776 I K 
+N 2736 4756 M 2713 4756 I K 
+N 2781 4719 M 2781 4776 I K 
+N 2765 4719 M 2798 4719 I K 
+N 2829 4719 M 2847 4719 I K 
+N 2838 4719 M 2838 4776 I K 
+N 2829 4776 M 2847 4776 I K 
+N 2895 4776 M 2889 4775 I 2884 4771 I 2880 4765 I 2877 4759 I 2876 4751 I 2876 4744 I 2877 4736 I 2880 4729 I 2884 4724 I 2889 4720 I 2895 4719 I 2900 4720 I 2905 4724 I 2910 4729 I 2912 4736 I 2914 4744 I 2914 4751 I 2912 4759 I 2910 4765 I 2905 4771 I 2900 4775 I 2895 4776 I K 
+N 2935 4776 M 2935 4719 I 2968 4776 I 2968 4719 I K 
+N 3071 4746 M 3074 4743 I 3076 4738 I 3077 4731 I 3076 4726 I 3073 4722 I 3068 4719 I 3049 4719 I 3049 4776 I 3072 4776 I 3077 4772 I 3080 4766 I 3081 4760 I 3080 4753 I 3076 4747 I 3071 4746 I 3049 4746 I K 
+N 3122 4776 M 3116 4775 I 3111 4771 I 3107 4765 I 3104 4759 I 3103 4751 I 3103 4744 I 3104 4736 I 3107 4729 I 3111 4724 I 3116 4720 I 3122 4719 I 3127 4720 I 3132 4724 I 3137 4729 I 3140 4736 I 3141 4744 I 3141 4751 I 3140 4759 I 3137 4765 I 3132 4771 I 3127 4775 I 3122 4776 I K 
+N 3161 4776 M 3179 4719 I 3196 4776 I K 
+N 3190 4756 M 3167 4756 I K 
+N 3221 4776 M 3221 4719 I 3239 4719 I 3245 4722 I 3248 4726 I 3250 4733 I 3248 4741 I 3244 4746 I 3239 4748 I 3221 4748 I K 
+N 3239 4748 M 3250 4776 I K 
+N 3276 4776 M 3276 4719 I 3291 4719 I 3296 4722 I 3301 4726 I 3304 4731 I 3307 4738 I 3308 4747 I 3307 4757 I 3304 4764 I 3301 4769 I 3296 4773 I 3291 4776 I 3276 4776 I K 
+N 3248 4920 M 3251 4920 I K 
+N 3245 4923 M 3254 4923 I K 
+N 3242 4926 M 3257 4926 I K 
+N 3240 4928 M 3259 4928 I K 
+N 3251 4920 M 3251 4863 I K 
+N 3254 4923 M 3254 4866 I K 
+N 3257 4926 M 3257 4869 I K 
+N 3259 4928 M 3259 4872 I K 
+N 3247 4852 M 3252 4852 I K 
+N 3244 4855 M 3255 4855 I K 
+N 3240 4857 M 3259 4857 I K 
+N 3235 4860 M 3264 4860 I K 
+N 3252 4852 M 3250 4845 I K 
+N 3255 4855 M 3250 4840 I K 
+N 3259 4857 M 3250 4836 I K 
+N 3264 4860 M 3250 4832 I K 
+N 3251 4863 M 3268 4863 I K 
+N 3268 4863 M 3250 4828 I K 
+N 3254 4866 M 3272 4866 I K 
+N 3272 4866 M 3250 4823 I K 
+N 3257 4869 M 3276 4869 I K 
+N 3276 4869 M 3250 4819 I K 
+N 3259 4872 M 3281 4872 I K 
+N 3281 4872 M 3250 4815 I K 
+N 3264 229 M 3235 229 I K 
+N 3259 232 M 3240 232 I K 
+N 3255 234 M 3244 234 I K 
+N 3252 237 M 3247 237 I K 
+N 3276 220 M 3257 220 I K 
+N 3257 220 M 3257 164 I K 
+N 3272 223 M 3254 223 I K 
+N 3254 223 M 3254 166 I K 
+N 3268 226 M 3251 226 I K 
+N 3251 226 M 3251 169 I K 
+N 3250 244 M 3252 237 I K 
+N 3281 217 M 3259 217 I K 
+N 3259 217 M 3259 161 I K 
+N 3250 274 M 3281 217 I K 
+N 3250 270 M 3276 220 I K 
+N 3250 266 M 3272 223 I K 
+N 3250 261 M 3268 226 I K 
+N 3250 257 M 3264 229 I K 
+N 3250 253 M 3259 232 I K 
+N 3250 249 M 3255 234 I K 
+N 3259 161 M 3240 161 I K 
+N 3257 164 M 3242 164 I K 
+N 3254 166 M 3245 166 I K 
+N 3251 169 M 3248 169 I K 
+N 3248 4863 M 3248 4920 I K 
+N 3245 4866 M 3245 4923 I K 
+N 3242 4869 M 3242 4926 I K 
+N 3240 4872 M 3240 4928 I K 
+N 3250 4845 M 3247 4852 I K 
+N 3250 4840 M 3244 4855 I K 
+N 3250 4836 M 3240 4857 I K 
+N 3250 4832 M 3235 4860 I K 
+N 3250 4828 M 3231 4863 I K 
+N 3231 4863 M 3248 4863 I K 
+N 3250 4823 M 3227 4866 I K 
+N 3227 4866 M 3245 4866 I K 
+N 3250 4819 M 3223 4869 I K 
+N 3223 4869 M 3242 4869 I K 
+N 3250 4847 M 3250 4850 I K 
+N 3250 4815 M 3218 4872 I K 
+N 3218 4872 M 3240 4872 I K 
+N 3242 164 M 3242 220 I K 
+N 3242 220 M 3223 220 I K 
+N 3245 166 M 3245 223 I K 
+N 3245 223 M 3227 223 I K 
+N 3248 169 M 3248 226 I K 
+N 3248 226 M 3231 226 I K 
+N 3247 237 M 3250 244 I K 
+N 3240 161 M 3240 217 I K 
+N 3250 242 M 3250 239 I K 
+N 3223 220 M 3250 270 I K 
+N 3227 223 M 3250 266 I K 
+N 3231 226 M 3250 261 I K 
+N 3235 229 M 3250 257 I K 
+N 3240 232 M 3250 253 I K 
+N 3244 234 M 3250 249 I K 
+N 3218 217 M 3250 274 I K 
+N 3240 217 M 3218 217 I K 
+N 2449 4900 M 2455 4908 I 2462 4913 I 2470 4914 I 2477 4913 I 2484 4907 I 2489 4900 I 2490 4893 I 2488 4885 I 2482 4879 I 2475 4876 I 2467 4876 I K 
+N 2475 4876 M 2481 4873 I 2485 4867 I 2487 4860 I 2485 4853 I 2481 4847 I 2473 4843 I 2465 4844 I 2457 4849 I K 
+N 2449 232 M 2455 240 I 2462 245 I 2470 246 I 2477 245 I 2484 239 I 2489 232 I 2490 225 I 2488 216 I 2482 210 I 2475 208 I 2467 208 I K 
+N 2475 208 M 2481 204 I 2485 199 I 2487 191 I 2485 184 I 2481 178 I 2473 175 I 2465 176 I 2457 181 I K 
+N 1689 4900 M 1689 4815 I K 
+N 1689 189 M 1689 274 I K 
+N 919 4914 M 919 4843 I 886 4894 I 931 4894 I K 
+N 919 246 M 919 175 I 886 226 I 931 226 I K 
+N 270 274 M 270 4815 I K 
+N 191 4389 M 213 4318 I 235 4389 I K 
+N 227 4364 M 199 4364 I K 
+N 185 3751 M 270 3751 I K 
+N 220 3145 M 224 3142 I 226 3136 I 228 3127 I 226 3120 I 223 3116 I 217 3112 I 192 3112 I 192 3183 I 222 3183 I 228 3178 I 232 3171 I 234 3163 I 232 3155 I 226 3148 I 220 3145 I 192 3145 I K 
+N 270 2545 M 213 2513 I K 
+N 265 2545 M 216 2518 I K 
+N 261 2545 M 219 2522 I K 
+N 257 2545 M 221 2526 I K 
+N 253 2545 M 224 2530 I K 
+N 248 2545 M 227 2535 I K 
+N 244 2545 M 230 2539 I K 
+N 240 2545 M 233 2542 I K 
+N 237 2545 M 234 2545 I K 
+N 213 2576 M 270 2545 I K 
+N 216 2571 M 265 2545 I K 
+N 219 2567 M 261 2545 I K 
+N 221 2563 M 257 2545 I K 
+N 224 2559 M 253 2545 I K 
+N 227 2554 M 248 2545 I K 
+N 230 2550 M 244 2545 I K 
+N 233 2547 M 240 2545 I K 
+N 233 1912 M 227 1908 I 221 1906 I 214 1906 I 206 1910 I 200 1915 I 195 1923 I 191 1934 I 191 1945 I 192 1956 I 195 1963 I 200 1970 I 207 1975 I 213 1977 I 219 1977 I 225 1975 I 231 1971 I 235 1966 I K 
+N 270 1338 M 185 1338 I K 
+N 193 771 M 193 700 I 211 700 I 218 703 I 224 708 I 228 715 I 232 724 I 233 735 I 232 747 I 228 755 I 224 763 I 218 767 I 211 771 I 193 771 I K 
+N 213 2535 M 156 2535 I K 
+N 216 2537 M 159 2537 I K 
+N 219 2540 M 162 2540 I K 
+N 221 2543 M 165 2543 I K 
+N 213 2513 M 213 2535 I K 
+N 216 2518 M 216 2537 I K 
+N 219 2522 M 219 2540 I K 
+N 221 2526 M 221 2543 I K 
+N 156 2554 M 213 2554 I K 
+N 159 2552 M 216 2552 I K 
+N 162 2549 M 219 2549 I K 
+N 165 2546 M 221 2546 I K 
+N 213 2554 M 213 2576 I K 
+N 216 2552 M 216 2571 I K 
+N 219 2549 M 219 2567 I K 
+N 221 2546 M 221 2563 I K 
+N 224 2530 M 224 2559 I K 
+N 227 2535 M 227 2554 I K 
+N 230 2539 M 230 2550 I K 
+N 233 2542 M 233 2547 I K 
+N 156 2535 M 156 2554 I K 
+N 159 2537 M 159 2552 I K 
+N 162 2540 M 162 2549 I K 
+N 165 2543 M 165 2546 I K 
+N 4752 2314 M 4753 2315 I 4754 2316 I 4756 2317 I 4757 2316 I 4758 2315 I 4759 2314 I 4760 2312 I 4760 2302 I K 
+N 4770 2317 M 4770 2302 I 4768 2305 I K 
+N 4768 2317 M 4773 2317 I K 
+N 4785 2317 M 4785 2302 I 4783 2305 I K 
+N 4783 2317 M 4787 2317 I K 
+N 4795 2314 M 4797 2315 I 4798 2316 I 4800 2317 I 4801 2316 I 4802 2315 I 4803 2314 I 4804 2312 I 4803 2311 I 4802 2309 I 4801 2309 I 4799 2309 I K 
+N 4801 2309 M 4802 2308 I 4803 2307 I 4803 2306 I 4803 2304 I 4802 2303 I 4800 2302 I 4799 2303 I 4797 2304 I K 
+N 4752 2107 M 4753 2108 I 4754 2109 I 4756 2109 I 4757 2109 I 4758 2108 I 4759 2107 I 4760 2105 I 4760 2095 I K 
+N 4770 2109 M 4770 2095 I 4768 2098 I K 
+N 4768 2109 M 4773 2109 I K 
+N 4785 2109 M 4785 2095 I 4783 2098 I K 
+N 4783 2109 M 4787 2109 I K 
+N 4799 2109 M 4799 2095 I 4797 2098 I K 
+N 4797 2109 M 4802 2109 I K 
+N 4782 1987 M 4782 2001 I K 
+N 4778 1987 M 4786 1987 I K 
+N 4793 2001 M 4793 1987 I 4797 1987 I 4799 1988 I 4800 1989 I 4800 1991 I 4800 1993 I 4799 1994 I 4797 1995 I 4793 1995 I K 
+N 4808 1989 M 4809 1988 I 4810 1987 I 4811 1987 I 4813 1987 I 4814 1989 I 4815 1990 I 4815 1991 I 4814 1993 I 4810 1995 I 4809 1997 I 4808 1999 I 4807 2001 I 4815 2001 I K 
+N 4828 2001 M 4828 1987 I 4821 1997 I 4830 1997 I K 
+N 4837 1995 M 4838 1993 I 4839 1993 I 4840 1992 I 4842 1993 I 4843 1993 I 4843 1995 I 4843 1997 I 4843 1998 I 4843 1999 I 4841 2001 I 4840 2001 I 4839 2001 I 4837 1999 I 4837 1997 I 4837 1995 I 4837 1992 I 4837 1990 I 4838 1988 I 4840 1987 I 4841 1987 I 4842 1987 I 4843 1989 I K 
+N 4782 1932 M 4782 1946 I K 
+N 4778 1932 M 4786 1932 I K 
+N 4793 1946 M 4793 1932 I 4797 1932 I 4799 1933 I 4800 1935 I 4800 1936 I 4800 1938 I 4799 1940 I 4797 1941 I 4793 1941 I K 
+N 4808 1935 M 4809 1933 I 4810 1932 I 4811 1932 I 4813 1933 I 4814 1934 I 4815 1935 I 4815 1937 I 4814 1938 I 4810 1940 I 4809 1942 I 4808 1944 I 4807 1946 I 4815 1946 I K 
+N 4828 1946 M 4828 1932 I 4821 1942 I 4830 1942 I K 
+N 4836 1944 M 4837 1945 I 4838 1946 I 4840 1946 I 4842 1946 I 4843 1945 I 4844 1943 I 4844 1941 I 4844 1940 I 4843 1938 I 4841 1937 I 4840 1937 I 4839 1937 I 4837 1938 I 4838 1932 I 4843 1932 I K 
+N 4782 1959 M 4782 1973 I K 
+N 4778 1959 M 4786 1959 I K 
+N 4793 1973 M 4793 1959 I 4797 1959 I 4799 1960 I 4800 1962 I 4800 1963 I 4800 1965 I 4799 1967 I 4797 1967 I 4793 1967 I K 
+N 4808 1962 M 4809 1960 I 4810 1959 I 4811 1959 I 4813 1960 I 4814 1961 I 4815 1962 I 4815 1964 I 4814 1965 I 4810 1967 I 4809 1969 I 4808 1971 I 4807 1973 I 4815 1973 I K 
+N 4828 1973 M 4828 1959 I 4821 1969 I 4830 1969 I K 
+N 4840 1973 M 4840 1970 I 4841 1968 I 4841 1965 I 4842 1963 I 4844 1959 I 4836 1959 I K 
+N 4752 1862 M 4753 1864 I 4754 1865 I 4756 1865 I 4757 1865 I 4758 1864 I 4759 1862 I 4760 1861 I 4760 1851 I K 
+N 4770 1865 M 4770 1851 I 4768 1854 I K 
+N 4768 1865 M 4773 1865 I K 
+N 4785 1865 M 4785 1851 I 4783 1854 I K 
+N 4783 1865 M 4787 1865 I K 
+N 4799 1851 M 4798 1852 I 4797 1853 I 4796 1854 I 4796 1856 I 4795 1858 I 4796 1860 I 4796 1862 I 4797 1864 I 4798 1865 I 4799 1865 I 4801 1865 I 4802 1864 I 4803 1862 I 4803 1860 I 4803 1858 I 4803 1856 I 4803 1854 I 4802 1853 I 4801 1852 I 4799 1851 I K 
+N 4758 1664 M 4759 1665 I 4760 1666 I 4761 1667 I 4763 1666 I 4764 1665 I 4765 1664 I 4765 1662 I 4765 1652 I K 
+N 4776 1667 M 4776 1652 I 4774 1655 I K 
+N 4774 1667 M 4778 1667 I K 
+N 4791 1667 M 4791 1652 I 4788 1655 I K 
+N 4788 1667 M 4793 1667 I K 
+N 4802 1655 M 4803 1653 I 4804 1653 I 4805 1652 I 4807 1653 I 4809 1654 I 4809 1656 I 4809 1657 I 4808 1658 I 4804 1661 I 4803 1662 I 4802 1665 I 4801 1667 I 4809 1667 I K 
+N 4672 2101 M 4676 2108 I K 
+N 4670 2102 M 4674 2100 I K 
+N 4684 2104 M 4679 2096 I 4679 2099 I K 
+N 4683 2105 M 4685 2103 I K 
+N 4687 2092 M 4686 2093 I 4686 2094 I 4686 2095 I 4687 2096 I 4687 2097 I 4688 2098 I 4689 2099 I 4690 2099 I 4691 2100 I 4692 2099 I 4692 2098 I 4692 2097 I 4692 2096 I 4691 2095 I 4691 2094 I 4690 2093 I 4689 2092 I 4688 2092 I 4687 2092 I K 
+N 4695 2093 M 4696 2092 I 4696 2091 I 4696 2090 I 4697 2090 I 4698 2090 I 4699 2091 I 4699 2092 I 4700 2093 I 4700 2094 I 4700 2095 I 4699 2095 I 4698 2095 I 4697 2095 I 4696 2094 I 4695 2093 I 4695 2091 I 4694 2090 I 4694 2089 I 4695 2088 I 4695 2087 I 4696 2087 I 4697 2088 I K 
+N 4683 2060 M 4683 2061 I 4684 2062 I 4685 2063 I 4686 2063 I 4687 2063 I 4688 2063 I 4689 2062 I 4690 2061 I 4691 2061 I 4691 2060 I 4691 2059 I 4691 2058 I 4691 2057 I 4690 2057 I 4690 2056 I 4689 2056 I K 
+N 4687 2050 M 4679 2055 I 4682 2055 I K 
+N 4688 2051 M 4686 2049 I K 
+N 4675 2047 M 4676 2048 I 4677 2048 I 4678 2048 I 4679 2047 I 4680 2047 I 4681 2046 I 4682 2045 I 4682 2044 I 4683 2044 I 4683 2043 I 4682 2042 I 4681 2042 I 4680 2042 I 4679 2042 I 4678 2043 I 4676 2044 I 4675 2045 I 4675 2046 I 4675 2047 I K 
+N 4678 2035 M 4678 2034 I 4677 2034 I 4676 2034 I 4675 2034 I 4674 2035 I 4674 2036 I 4674 2037 I 4674 2038 I 4674 2039 I 4673 2040 I 4672 2040 I 4671 2040 I 4671 2039 I 4670 2039 I 4671 2038 I 4671 2037 I 4672 2036 I 4673 2036 I 4674 2037 I 4674 2038 I 4675 2038 I 4676 2039 I 4677 2038 I 4678 2038 I 4678 2037 I 4678 2036 I 4678 2035 I K 
+N 4672 1930 M 4671 1931 I 4670 1932 I 4671 1933 I 4671 1934 I 4672 1935 I 4673 1936 I 4675 1937 I 4676 1937 I 4677 1937 I 4678 1936 I 4679 1935 I 4679 1934 I 4678 1933 I K 
+N 4683 1928 M 4675 1924 I 4676 1926 I K 
+N 4682 1929 M 4683 1927 I K 
+N 4679 1916 M 4679 1917 I 4679 1918 I 4680 1919 I 4681 1920 I 4682 1920 I 4683 1921 I 4684 1921 I 4685 1921 I 4686 1921 I 4687 1921 I 4687 1920 I 4687 1919 I 4686 1918 I 4685 1917 I 4684 1916 I 4683 1916 I 4682 1915 I 4681 1915 I 4680 1916 I 4679 1916 I K 
+N 4691 1913 M 4690 1912 I 4688 1911 I 4687 1910 I 4686 1909 I 4685 1907 I 4683 1910 I K 
+N 4675 1867 M 4671 1874 I K 
+N 4673 1865 M 4677 1868 I K 
+N 4678 1879 M 4683 1871 I 4681 1872 I K 
+N 4677 1878 M 4679 1879 I K 
+N 4690 1875 M 4689 1875 I 4688 1876 I 4687 1876 I 4687 1877 I 4686 1878 I 4685 1879 I 4685 1880 I 4685 1881 I 4685 1882 I 4686 1883 I 4687 1883 I 4688 1883 I 4688 1882 I 4689 1882 I 4690 1881 I 4691 1879 I 4691 1878 I 4691 1877 I 4691 1876 I 4690 1875 I K 
+N 4692 1885 M 4692 1886 I 4693 1887 I 4693 1888 I 4694 1888 I 4695 1888 I 4696 1887 I 4697 1886 I 4697 1885 I 4697 1884 I 4697 1883 I 4696 1883 I 4696 1882 I 4694 1882 I 4697 1879 I 4699 1881 I K 
+N 4591 2123 M 4591 2132 I K 
+N 4588 2123 M 4593 2123 I K 
+N 4599 2132 M 4599 2123 I 4598 2125 I K 
+N 4598 2132 M 4601 2132 I K 
+N 4608 2123 M 4607 2123 I 4607 2124 I 4606 2125 I 4606 2126 I 4606 2127 I 4606 2129 I 4606 2130 I 4607 2131 I 4608 2132 I 4609 2131 I 4610 2131 I 4610 2130 I 4611 2129 I 4611 2127 I 4611 2126 I 4610 2125 I 4610 2124 I 4609 2123 I 4608 2123 I K 
+N 4617 2132 M 4618 2131 I 4619 2131 I 4619 2130 I 4619 2129 I 4619 2128 I 4619 2127 I 4618 2127 I 4617 2127 I 4616 2127 I 4615 2126 I 4615 2125 I 4615 2124 I 4616 2123 I 4617 2123 I 4618 2123 I 4619 2124 I 4619 2125 I 4619 2126 I 4618 2127 I 4617 2127 I 4616 2127 I 4615 2128 I 4615 2129 I 4615 2130 I 4615 2131 I 4616 2131 I 4617 2132 I K 
+N 4653 2078 M 4653 2079 I 4653 2080 I 4654 2081 I 4655 2081 I 4656 2082 I 4657 2082 I 4658 2081 I 4660 2081 I 4661 2080 I 4661 2079 I 4662 2078 I 4662 2077 I 4662 2076 I 4661 2076 I 4661 2075 I 4660 2075 I 4659 2075 I K 
+N 4657 2069 M 4650 2073 I 4652 2073 I K 
+N 4658 2070 M 4657 2068 I K 
+N 4645 2065 M 4646 2066 I 4647 2066 I 4648 2066 I 4649 2066 I 4650 2065 I 4651 2065 I 4652 2064 I 4653 2063 I 4653 2062 I 4653 2061 I 4652 2060 I 4651 2060 I 4650 2060 I 4649 2061 I 4648 2061 I 4647 2062 I 4646 2063 I 4645 2064 I 4645 2065 I K 
+N 4648 2056 M 4649 2055 I 4648 2054 I 4648 2053 I 4647 2053 I 4645 2053 I 4644 2054 I 4643 2054 I 4642 2055 I 4641 2056 I 4641 2057 I 4641 2058 I 4642 2059 I 4643 2059 I 4644 2058 I 4645 2058 I 4646 2057 I 4646 2056 I 4646 2055 I 4645 2054 I 4644 2054 I 4643 2054 I K 
+N 4600 2076 M 4599 2077 I 4599 2078 I 4600 2079 I 4601 2080 I 4603 2081 I 4604 2081 I 4606 2081 I 4606 2080 I 4607 2080 I 4608 2079 I 4608 2078 I 4608 2077 I 4607 2076 I 4607 2075 I K 
+N 4608 2069 M 4599 2069 I 4601 2071 I K 
+N 4608 2071 M 4608 2068 I K 
+N 4601 2063 M 4600 2062 I 4599 2061 I 4599 2060 I 4600 2059 I 4600 2058 I 4601 2058 I 4602 2058 I 4603 2059 I 4604 2061 I 4605 2062 I 4607 2063 I 4608 2063 I 4608 2058 I K 
+N 4608 2050 M 4599 2050 I 4606 2054 I 4606 2049 I K 
+N 4617 2092 M 4617 2100 I 4621 2100 I K 
+N 4628 2100 M 4628 2092 I 4627 2093 I K 
+N 4627 2100 M 4629 2100 I K 
+N 4637 2092 M 4636 2092 I 4635 2093 I 4634 2095 I 4634 2096 I 4634 2097 I 4635 2098 I 4635 2099 I 4636 2100 I 4637 2100 I 4638 2100 I 4638 2099 I 4639 2098 I 4639 2097 I 4639 2096 I 4639 2095 I 4639 2093 I 4638 2093 I 4638 2092 I 4637 2092 I K 
+N 4643 2099 M 4644 2100 I 4645 2100 I 4646 2100 I 4647 2100 I 4648 2098 I 4648 2097 I 4648 2096 I 4647 2095 I 4646 2095 I 4645 2095 I 4644 2095 I 4644 2092 I 4647 2092 I K 
+N 4586 1978 M 4586 1988 I 4587 1990 I 4588 1992 I 4590 1992 I 4592 1992 I 4593 1990 I 4594 1988 I 4594 1978 I K 
+N 4604 1992 M 4604 1978 I 4602 1981 I K 
+N 4602 1992 M 4607 1992 I K 
+N 4619 1978 M 4617 1978 I 4616 1980 I 4616 1981 I 4615 1983 I 4615 1985 I 4615 1987 I 4616 1989 I 4616 1990 I 4617 1992 I 4619 1992 I 4620 1992 I 4621 1990 I 4622 1989 I 4623 1987 I 4623 1985 I 4623 1983 I 4622 1981 I 4621 1980 I 4620 1978 I 4619 1978 I K 
+N 4633 1992 M 4633 1978 I 4631 1981 I K 
+N 4631 1992 M 4636 1992 I K 
+N 4644 1913 M 4643 1913 I 4643 1914 I 4642 1914 I 4642 1915 I 4642 1916 I 4643 1917 I 4644 1918 I 4645 1919 I 4646 1920 I 4647 1920 I 4648 1920 I 4649 1919 I 4650 1919 I 4650 1918 I 4650 1917 I 4650 1916 I K 
+N 4654 1911 M 4647 1907 I 4647 1909 I K 
+N 4654 1912 M 4655 1910 I K 
+N 4651 1899 M 4651 1900 I 4651 1901 I 4652 1902 I 4652 1903 I 4654 1903 I 4655 1904 I 4656 1904 I 4657 1904 I 4658 1904 I 4659 1904 I 4659 1903 I 4658 1902 I 4658 1901 I 4657 1900 I 4656 1899 I 4655 1899 I 4654 1898 I 4653 1898 I 4652 1899 I 4651 1899 I K 
+N 4659 1896 M 4658 1895 I 4658 1894 I 4658 1893 I 4659 1892 I 4660 1892 I 4661 1892 I 4662 1893 I 4663 1894 I 4663 1895 I 4663 1896 I 4662 1896 I 4661 1897 I 4660 1896 I 4659 1896 I 4657 1895 I 4656 1894 I 4656 1893 I 4655 1892 I 4656 1891 I 4657 1890 I K 
+N 4646 1903 M 4638 1903 I 4638 1900 I 4638 1899 I 4639 1899 I 4640 1899 I 4641 1899 I 4642 1899 I 4642 1900 I 4642 1903 I K 
+N 4642 1900 M 4646 1899 I K 
+N 4646 1892 M 4638 1892 I 4639 1893 I K 
+N 4646 1893 M 4646 1891 I K 
+N 4639 1885 M 4638 1885 I 4638 1884 I 4638 1883 I 4638 1882 I 4639 1881 I 4640 1881 I 4641 1881 I 4643 1884 I 4644 1885 I 4645 1885 I 4646 1885 I 4646 1881 I K 
+N 4645 1877 M 4646 1876 I 4646 1875 I 4646 1874 I 4646 1873 I 4645 1872 I 4643 1872 I 4642 1872 I 4641 1873 I 4641 1874 I 4641 1875 I 4641 1876 I 4638 1876 I 4638 1873 I K 
+N 4604 1860 M 4604 1869 I 4608 1869 I K 
+N 4615 1869 M 4615 1860 I 4614 1862 I K 
+N 4614 1869 M 4616 1869 I K 
+N 4624 1860 M 4623 1861 I 4622 1861 I 4622 1862 I 4622 1863 I 4622 1865 I 4622 1866 I 4622 1867 I 4622 1868 I 4623 1869 I 4624 1869 I 4625 1869 I 4625 1868 I 4626 1867 I 4626 1866 I 4626 1865 I 4626 1863 I 4626 1862 I 4625 1861 I 4624 1860 I K 
+N 4630 1867 M 4631 1868 I 4632 1869 I 4633 1869 I 4634 1869 I 4635 1868 I 4635 1867 I 4635 1866 I 4635 1865 I 4634 1865 I 4633 1864 I 4632 1864 I K 
+N 4633 1864 M 4634 1864 I 4635 1863 I 4635 1862 I 4635 1861 I 4634 1861 I 4633 1860 I 4632 1860 I 4631 1861 I K 
+N 4568 2087 M 4567 2086 I 4566 2086 I 4565 2086 I 4564 2086 I 4564 2087 I 4563 2088 I 4563 2089 I 4562 2091 I 4563 2092 I 4563 2093 I 4564 2094 I 4565 2095 I 4566 2095 I 4567 2094 I 4568 2093 I K 
+N 4574 2095 M 4574 2086 I 4573 2088 I K 
+N 4573 2095 M 4575 2095 I K 
+N 4581 2087 M 4581 2086 I 4582 2086 I 4583 2086 I 4584 2086 I 4585 2087 I 4585 2088 I 4585 2089 I 4584 2089 I 4582 2091 I 4581 2092 I 4581 2093 I 4580 2095 I 4585 2095 I K 
+N 4589 2093 M 4590 2094 I 4591 2095 I 4592 2095 I 4593 2094 I 4594 2093 I 4594 2092 I 4594 2090 I 4593 2090 I 4592 2089 I 4591 2089 I 4590 2090 I 4590 2086 I 4593 2086 I K 
+N 4530 2066 M 4530 2075 I 4535 2075 I K 
+N 4541 2075 M 4541 2066 I 4540 2068 I K 
+N 4540 2075 M 4543 2075 I K 
+N 4550 2066 M 4549 2066 I 4549 2067 I 4548 2068 I 4548 2069 I 4548 2070 I 4548 2072 I 4548 2073 I 4549 2074 I 4549 2075 I 4550 2075 I 4551 2075 I 4552 2074 I 4552 2073 I 4552 2072 I 4553 2070 I 4552 2069 I 4552 2068 I 4552 2067 I 4551 2066 I 4550 2066 I K 
+N 4559 2075 M 4559 2073 I 4559 2071 I 4560 2070 I 4560 2068 I 4561 2066 I 4557 2066 I K 
+N 4552 1877 M 4551 1876 I 4550 1876 I 4549 1876 I 4548 1877 I 4547 1878 I 4547 1879 I 4547 1881 I 4547 1882 I 4547 1883 I 4548 1884 I 4549 1884 I 4550 1885 I 4551 1884 I 4552 1884 I 4552 1883 I K 
+N 4558 1885 M 4558 1876 I 4557 1878 I K 
+N 4557 1885 M 4560 1885 I K 
+N 4565 1877 M 4566 1876 I 4567 1876 I 4568 1876 I 4569 1877 I 4569 1878 I 4569 1879 I 4567 1881 I 4566 1882 I 4565 1883 I 4565 1885 I 4569 1885 I K 
+N 4574 1877 M 4575 1876 I 4576 1876 I 4577 1876 I 4578 1877 I 4578 1878 I 4578 1879 I 4576 1881 I 4575 1882 I 4574 1883 I 4574 1885 I 4578 1885 I K 
+N 4586 1913 M 4585 1913 I 4585 1914 I 4585 1915 I 4586 1916 I 4586 1917 I 4587 1917 I 4589 1918 I 4590 1918 I 4591 1917 I 4592 1917 I 4593 1916 I 4594 1916 I 4594 1915 I 4594 1914 I 4594 1913 I 4593 1913 I 4593 1912 I K 
+N 4594 1906 M 4585 1906 I 4587 1907 I K 
+N 4594 1907 M 4594 1905 I K 
+N 4587 1899 M 4586 1899 I 4585 1898 I 4585 1897 I 4585 1896 I 4586 1895 I 4587 1895 I 4588 1895 I 4589 1896 I 4590 1898 I 4591 1899 I 4593 1899 I 4594 1900 I 4594 1895 I K 
+N 4592 1891 M 4593 1890 I 4594 1889 I 4594 1888 I 4593 1887 I 4592 1886 I 4591 1886 I 4590 1886 I 4590 1887 I 4589 1888 I 4589 1889 I K 
+N 4589 1888 M 4589 1887 I 4588 1887 I 4587 1886 I 4586 1887 I 4585 1888 I 4585 1889 I 4586 1890 I K 
+N 4519 1904 M 4519 1913 I 4523 1913 I K 
+N 4530 1913 M 4530 1904 I 4529 1906 I K 
+N 4529 1913 M 4531 1913 I K 
+N 4539 1904 M 4538 1905 I 4537 1905 I 4537 1906 I 4536 1907 I 4536 1909 I 4536 1910 I 4537 1911 I 4537 1912 I 4538 1913 I 4539 1913 I 4540 1913 I 4540 1912 I 4541 1911 I 4541 1910 I 4541 1909 I 4541 1907 I 4541 1906 I 4540 1905 I 4539 1904 I K 
+N 4548 1913 M 4548 1904 I 4546 1906 I K 
+N 4546 1913 M 4549 1913 I K 
+N 4574 1838 M 4574 1846 I K 
+N 4572 1838 M 4577 1838 I K 
+N 4583 1846 M 4583 1838 I 4582 1839 I K 
+N 4582 1846 M 4585 1846 I K 
+N 4592 1838 M 4591 1838 I 4591 1839 I 4590 1840 I 4590 1841 I 4590 1842 I 4590 1843 I 4590 1844 I 4591 1845 I 4591 1846 I 4592 1846 I 4593 1846 I 4594 1845 I 4594 1844 I 4594 1843 I 4594 1842 I 4594 1841 I 4594 1840 I 4594 1839 I 4593 1838 I 4592 1838 I K 
+N 4601 1846 M 4601 1844 I 4601 1843 I 4602 1841 I 4602 1840 I 4603 1838 I 4599 1838 I K 
+N 4523 2013 M 4523 2014 I 4523 2015 I 4523 2016 I 4523 2017 I 4524 2017 I 4525 2018 I 4526 2018 I 4528 2018 I 4529 2018 I 4530 2018 I 4531 2017 I 4531 2016 I 4532 2016 I 4532 2015 I 4531 2014 I 4531 2013 I 4530 2013 I K 
+N 4530 2009 M 4531 2009 I 4531 2008 I 4532 2007 I 4531 2006 I 4531 2005 I 4530 2004 I 4529 2004 I 4528 2005 I 4527 2005 I 4527 2006 I 4527 2007 I K 
+N 4527 2006 M 4526 2005 I 4525 2005 I 4524 2005 I 4523 2005 I 4523 2006 I 4523 2007 I 4523 2008 I K 
+N 4530 2000 M 4531 2000 I 4531 1999 I 4532 1998 I 4531 1997 I 4531 1996 I 4530 1996 I 4528 1996 I 4527 1996 I 4526 1997 I 4526 1998 I 4526 1999 I 4527 2000 I 4523 1999 I 4523 1996 I K 
+N 4532 1988 M 4523 1988 I 4529 1992 I 4529 1987 I K 
+N 4538 2012 M 4537 2013 I 4537 2014 I 4537 2015 I 4538 2016 I 4539 2016 I 4540 2017 I 4542 2017 I 4543 2017 I 4544 2016 I 4545 2016 I 4545 2015 I 4546 2014 I 4546 2013 I 4545 2013 I 4545 2012 I 4544 2012 I K 
+N 4544 2008 M 4545 2007 I 4546 2006 I 4546 2005 I 4546 2004 I 4545 2004 I 4544 2003 I 4543 2003 I 4542 2003 I 4541 2004 I 4541 2005 I 4541 2006 I K 
+N 4541 2005 M 4541 2004 I 4540 2003 I 4539 2003 I 4538 2003 I 4537 2004 I 4537 2005 I 4537 2006 I 4538 2007 I K 
+N 4544 1999 M 4545 1998 I 4546 1998 I 4546 1997 I 4545 1996 I 4545 1995 I 4544 1994 I 4543 1994 I 4541 1994 I 4541 1995 I 4540 1996 I 4540 1997 I 4541 1998 I 4537 1998 I 4537 1995 I K 
+N 4544 1990 M 4545 1990 I 4546 1989 I 4546 1988 I 4545 1987 I 4545 1986 I 4544 1986 I 4543 1985 I 4541 1986 I 4540 1987 I 4540 1988 I 4540 1989 I 4541 1989 I 4537 1989 I 4537 1986 I K 
+N 4463 1661 M 4464 1663 I 4466 1664 I 4467 1665 I 4469 1664 I 4470 1663 I 4472 1661 I 4472 1659 I 4472 1647 I K 
+N 4486 1665 M 4486 1647 I 4483 1650 I K 
+N 4483 1665 M 4488 1665 I K 
+N 4504 1647 M 4502 1647 I 4500 1649 I 4500 1651 I 4499 1653 I 4499 1656 I 4499 1659 I 4500 1661 I 4500 1663 I 4502 1664 I 4504 1665 I 4505 1664 I 4507 1663 I 4508 1661 I 4508 1659 I 4508 1656 I 4508 1653 I 4508 1651 I 4507 1649 I 4505 1647 I 4504 1647 I K 
+N 4517 1662 M 4518 1664 I 4519 1664 I 4521 1665 I 4523 1664 I 4525 1663 I 4526 1661 I 4526 1659 I 4526 1656 I 4525 1655 I 4523 1653 I 4522 1653 I 4520 1653 I 4518 1655 I 4519 1647 I 4525 1647 I K 
+N 4324 2267 M 4333 2267 I K 
+N 4324 2269 M 4324 2264 I K 
+N 4333 2260 M 4324 2260 I 4324 2258 I 4325 2257 I 4326 2256 I 4327 2256 I 4328 2256 I 4329 2257 I 4329 2258 I 4329 2260 I K 
+N 4326 2251 M 4325 2251 I 4324 2250 I 4324 2249 I 4324 2248 I 4325 2247 I 4326 2247 I 4327 2247 I 4328 2248 I 4329 2250 I 4330 2251 I 4332 2251 I 4333 2252 I 4333 2247 I K 
+N 4331 2243 M 4332 2242 I 4333 2241 I 4333 2240 I 4332 2239 I 4331 2238 I 4330 2238 I 4329 2238 I 4328 2239 I 4328 2240 I 4328 2241 I K 
+N 4328 2240 M 4328 2239 I 4327 2239 I 4326 2238 I 4325 2239 I 4324 2240 I 4324 2241 I 4325 2242 I K 
+N 4332 2234 M 4333 2233 I 4333 2232 I 4333 2231 I 4332 2230 I 4330 2230 I 4329 2230 I 4327 2230 I 4326 2230 I 4325 2230 I 4324 2231 I 4324 2232 I 4324 2233 I 4325 2233 I 4326 2234 I 4327 2234 I 4328 2234 I 4329 2233 I 4330 2233 I 4330 2232 I 4329 2231 I 4329 2230 I 4327 2230 I K 
+N 4351 2266 M 4360 2266 I K 
+N 4351 2268 M 4351 2263 I K 
+N 4360 2259 M 4351 2259 I 4351 2256 I 4351 2255 I 4352 2255 I 4354 2255 I 4355 2255 I 4356 2255 I 4356 2256 I 4356 2259 I K 
+N 4352 2250 M 4352 2249 I 4351 2249 I 4351 2248 I 4351 2247 I 4352 2246 I 4353 2246 I 4354 2246 I 4355 2246 I 4356 2248 I 4357 2249 I 4359 2250 I 4360 2250 I 4360 2246 I K 
+N 4360 2238 M 4351 2238 I 4357 2242 I 4357 2236 I K 
+N 4351 2230 M 4351 2231 I 4352 2232 I 4353 2232 I 4354 2233 I 4355 2233 I 4357 2233 I 4358 2232 I 4359 2232 I 4360 2231 I 4360 2230 I 4360 2229 I 4359 2229 I 4358 2228 I 4357 2228 I 4355 2228 I 4354 2228 I 4353 2228 I 4352 2229 I 4351 2229 I 4351 2230 I K 
+N 4264 2270 M 4273 2270 I K 
+N 4264 2272 M 4264 2267 I K 
+N 4273 2263 M 4264 2263 I 4264 2261 I 4265 2260 I 4266 2259 I 4267 2259 I 4268 2259 I 4269 2260 I 4270 2261 I 4270 2263 I K 
+N 4266 2254 M 4265 2254 I 4265 2253 I 4264 2252 I 4265 2251 I 4266 2250 I 4267 2250 I 4268 2250 I 4269 2253 I 4270 2254 I 4272 2254 I 4273 2254 I 4273 2250 I K 
+N 4273 2242 M 4264 2242 I 4271 2246 I 4271 2241 I K 
+N 4273 2235 M 4264 2235 I 4266 2236 I K 
+N 4273 2236 M 4273 2233 I K 
+N 4297 2267 M 4306 2267 I K 
+N 4297 2269 M 4297 2264 I K 
+N 4306 2260 M 4297 2260 I 4297 2258 I 4298 2257 I 4299 2256 I 4300 2256 I 4301 2256 I 4302 2257 I 4302 2258 I 4302 2260 I K 
+N 4299 2251 M 4298 2251 I 4297 2250 I 4297 2249 I 4297 2248 I 4298 2247 I 4299 2247 I 4300 2247 I 4301 2248 I 4302 2250 I 4303 2251 I 4305 2251 I 4306 2252 I 4306 2247 I K 
+N 4304 2243 M 4305 2242 I 4306 2241 I 4306 2240 I 4305 2239 I 4304 2238 I 4303 2238 I 4302 2238 I 4302 2239 I 4301 2240 I 4301 2241 I K 
+N 4301 2240 M 4301 2239 I 4300 2239 I 4299 2238 I 4298 2239 I 4297 2240 I 4297 2241 I 4298 2242 I K 
+N 4306 2232 M 4306 2231 I 4305 2230 I 4304 2229 I 4303 2230 I 4302 2230 I 4301 2231 I 4301 2232 I 4301 2233 I 4300 2234 I 4299 2234 I 4298 2233 I 4297 2233 I 4297 2232 I 4297 2231 I 4298 2230 I 4299 2230 I 4300 2230 I 4301 2231 I 4301 2232 I 4302 2233 I 4303 2234 I 4304 2234 I 4305 2234 I 4305 2233 I 4306 2233 I 4306 2232 I K 
+N 4220 1859 M 4220 1841 I 4225 1841 I 4227 1842 I 4228 1844 I 4229 1846 I 4228 1849 I 4227 1850 I 4225 1851 I 4220 1851 I K 
+N 4238 1844 M 4239 1842 I 4241 1841 I 4243 1841 I 4245 1841 I 4247 1843 I 4247 1845 I 4247 1847 I 4246 1848 I 4241 1851 I 4239 1853 I 4238 1856 I 4238 1859 I 4247 1859 I K 
+N 4260 1841 M 4258 1841 I 4257 1843 I 4256 1845 I 4256 1847 I 4255 1850 I 4256 1852 I 4256 1855 I 4257 1857 I 4258 1858 I 4260 1859 I 4262 1858 I 4263 1857 I 4264 1855 I 4265 1852 I 4265 1850 I 4265 1847 I 4264 1845 I 4263 1843 I 4262 1841 I 4260 1841 I K 
+N 4274 1844 M 4275 1842 I 4277 1841 I 4279 1841 I 4281 1841 I 4282 1843 I 4283 1845 I 4283 1847 I 4282 1848 I 4277 1851 I 4275 1853 I 4274 1856 I 4273 1859 I 4283 1859 I K 
+N 4297 1626 M 4297 1644 I 4293 1644 I 4291 1643 I 4290 1642 I 4289 1640 I 4288 1638 I 4287 1635 I 4288 1632 I 4289 1630 I 4290 1628 I 4291 1627 I 4293 1626 I 4297 1626 I K 
+N 4279 1628 M 4277 1627 I 4275 1626 I 4274 1626 I 4272 1627 I 4270 1628 I 4270 1630 I 4270 1632 I 4271 1634 I 4273 1635 I 4276 1636 I 4278 1637 I 4278 1639 I 4278 1641 I 4277 1643 I 4275 1644 I 4274 1644 I 4272 1643 I 4271 1642 I K 
+N 4261 1641 M 4259 1642 I 4258 1643 I 4256 1644 I 4254 1643 I 4252 1642 I 4252 1640 I 4252 1638 I 4253 1636 I 4257 1633 I 4259 1631 I 4261 1628 I 4261 1626 I 4252 1626 I K 
+N 4239 1626 M 4239 1644 I 4241 1640 I K 
+N 4241 1626 M 4236 1626 I K 
+N 4272 1662 M 4272 1676 I 4268 1676 I 4266 1675 I 4265 1674 I 4265 1673 I 4265 1671 I 4267 1669 I 4268 1669 I 4272 1669 I K 
+N 4268 1669 M 4265 1662 I K 
+N 4258 1674 M 4257 1675 I 4255 1676 I 4254 1676 I 4252 1676 I 4251 1674 I 4250 1673 I 4251 1672 I 4251 1670 I 4255 1668 I 4257 1666 I 4258 1664 I 4258 1662 I 4250 1662 I K 
+N 4240 1676 M 4241 1676 I 4242 1674 I 4243 1673 I 4244 1671 I 4244 1669 I 4244 1667 I 4243 1665 I 4242 1664 I 4241 1662 I 4240 1662 I 4238 1662 I 4237 1664 I 4237 1665 I 4236 1667 I 4236 1669 I 4236 1671 I 4237 1673 I 4237 1674 I 4238 1676 I 4240 1676 I K 
+N 4229 1664 M 4228 1663 I 4227 1662 I 4225 1662 I 4224 1662 I 4222 1663 I 4222 1665 I 4221 1667 I 4222 1669 I 4223 1670 I 4224 1671 I 4225 1671 I 4226 1671 I 4228 1670 I 4227 1676 I 4223 1676 I K 
+N 4209 2271 M 4218 2271 I K 
+N 4209 2274 M 4209 2269 I K 
+N 4218 2265 M 4209 2265 I 4209 2262 I 4210 2261 I 4211 2260 I 4212 2260 I 4213 2260 I 4214 2261 I 4214 2262 I 4214 2265 I K 
+N 4211 2256 M 4210 2255 I 4209 2254 I 4209 2253 I 4209 2252 I 4210 2252 I 4211 2251 I 4212 2251 I 4213 2252 I 4214 2254 I 4215 2255 I 4217 2256 I 4218 2256 I 4218 2251 I K 
+N 4218 2244 M 4209 2244 I 4215 2248 I 4215 2242 I K 
+N 4218 2235 M 4209 2235 I 4215 2239 I 4215 2233 I K 
+N 4236 2271 M 4245 2271 I K 
+N 4236 2274 M 4236 2269 I K 
+N 4245 2265 M 4236 2265 I 4236 2262 I 4237 2261 I 4238 2260 I 4239 2260 I 4240 2260 I 4241 2261 I 4241 2262 I 4241 2265 I K 
+N 4238 2256 M 4237 2255 I 4236 2254 I 4236 2253 I 4236 2252 I 4237 2252 I 4238 2251 I 4239 2251 I 4240 2252 I 4241 2254 I 4242 2255 I 4244 2256 I 4245 2256 I 4245 2251 I K 
+N 4245 2244 M 4236 2244 I 4242 2248 I 4242 2242 I K 
+N 4243 2238 M 4244 2238 I 4245 2237 I 4245 2236 I 4245 2235 I 4244 2234 I 4243 2234 I 4242 2234 I 4241 2234 I 4240 2235 I 4240 2236 I K 
+N 4240 2235 M 4239 2234 I 4238 2234 I 4237 2234 I 4237 2235 I 4236 2236 I 4236 2237 I 4237 2238 I K 
+N 4163 2266 M 4163 2284 I 4157 2284 I 4156 2283 I 4154 2281 I 4154 2279 I 4154 2277 I 4155 2275 I 4157 2274 I 4163 2274 I K 
+N 4145 2270 M 4144 2268 I 4142 2267 I 4140 2266 I 4138 2267 I 4137 2268 I 4135 2270 I 4135 2272 I 4136 2274 I 4137 2275 I 4139 2276 I 4141 2276 I K 
+N 4139 2276 M 4137 2277 I 4136 2278 I 4136 2280 I 4136 2282 I 4137 2283 I 4139 2284 I 4141 2284 I 4143 2283 I K 
+N 4122 2284 M 4124 2284 I 4126 2282 I 4126 2280 I 4127 2278 I 4127 2275 I 4127 2273 I 4126 2270 I 4126 2268 I 4124 2267 I 4122 2266 I 4121 2267 I 4119 2268 I 4118 2270 I 4118 2273 I 4118 2275 I 4118 2278 I 4118 2280 I 4119 2282 I 4121 2284 I 4122 2284 I K 
+N 4105 2266 M 4105 2284 I 4107 2281 I K 
+N 4107 2266 M 4102 2266 I K 
+N 4069 2201 M 4078 2201 I K 
+N 4069 2203 M 4069 2198 I K 
+N 4078 2194 M 4069 2194 I 4069 2192 I 4069 2191 I 4070 2190 I 4071 2190 I 4073 2190 I 4073 2191 I 4074 2192 I 4074 2194 I K 
+N 4070 2185 M 4069 2185 I 4069 2184 I 4069 2183 I 4069 2182 I 4070 2181 I 4071 2181 I 4072 2181 I 4072 2182 I 4074 2184 I 4075 2185 I 4076 2185 I 4078 2186 I 4078 2181 I K 
+N 4069 2175 M 4070 2176 I 4071 2177 I 4072 2177 I 4073 2177 I 4074 2177 I 4076 2177 I 4077 2176 I 4077 2175 I 4078 2175 I 4077 2174 I 4077 2173 I 4076 2173 I 4074 2172 I 4073 2172 I 4072 2172 I 4071 2173 I 4070 2173 I 4069 2174 I 4069 2175 I K 
+N 4078 2166 M 4069 2166 I 4071 2167 I K 
+N 4078 2167 M 4078 2164 I K 
+N 4051 2138 M 4051 2147 I K 
+N 4049 2138 M 4054 2138 I K 
+N 4058 2147 M 4058 2138 I 4061 2138 I 4062 2139 I 4062 2140 I 4062 2142 I 4061 2143 I 4058 2143 I K 
+N 4067 2139 M 4068 2138 I 4069 2138 I 4070 2138 I 4071 2139 I 4071 2140 I 4071 2141 I 4069 2143 I 4068 2144 I 4067 2145 I 4067 2147 I 4071 2147 I K 
+N 4078 2147 M 4078 2138 I 4076 2140 I K 
+N 4076 2147 M 4079 2147 I K 
+N 4084 2145 M 4085 2146 I 4086 2146 I 4087 2147 I 4088 2146 I 4089 2145 I 4089 2144 I 4089 2142 I 4088 2142 I 4087 2141 I 4086 2141 I 4085 2142 I 4085 2138 I 4088 2138 I K 
+N 4051 2150 M 4051 2159 I K 
+N 4049 2150 M 4054 2150 I K 
+N 4058 2159 M 4058 2150 I 4061 2150 I 4062 2151 I 4062 2153 I 4062 2154 I 4062 2155 I 4061 2155 I 4058 2155 I K 
+N 4067 2151 M 4068 2150 I 4069 2150 I 4070 2150 I 4071 2151 I 4071 2152 I 4071 2153 I 4069 2155 I 4068 2156 I 4067 2157 I 4067 2159 I 4071 2159 I K 
+N 4078 2159 M 4078 2150 I 4076 2152 I K 
+N 4076 2159 M 4079 2159 I K 
+N 4088 2159 M 4088 2150 I 4084 2156 I 4089 2156 I K 
+N 4072 2133 M 4081 2133 I K 
+N 4072 2135 M 4072 2130 I K 
+N 4081 2126 M 4072 2126 I 4072 2124 I 4073 2123 I 4074 2122 I 4075 2122 I 4076 2122 I 4077 2123 I 4078 2124 I 4078 2126 I K 
+N 4074 2117 M 4073 2117 I 4073 2116 I 4072 2115 I 4073 2114 I 4073 2113 I 4074 2113 I 4075 2113 I 4076 2114 I 4077 2116 I 4078 2117 I 4080 2117 I 4081 2118 I 4081 2113 I K 
+N 4072 2106 M 4073 2107 I 4073 2108 I 4074 2108 I 4075 2109 I 4077 2109 I 4078 2109 I 4079 2108 I 4080 2108 I 4081 2107 I 4081 2106 I 4080 2105 I 4079 2105 I 4078 2104 I 4077 2104 I 4075 2104 I 4074 2105 I 4073 2105 I 4073 2106 I 4072 2106 I K 
+N 4079 2100 M 4080 2099 I 4081 2099 I 4081 2098 I 4081 2097 I 4080 2096 I 4079 2095 I 4078 2095 I 4077 2096 I 4077 2097 I 4077 2098 I K 
+N 4077 2097 M 4076 2096 I 4075 2096 I 4074 2096 I 4073 2096 I 4072 2097 I 4073 2098 I 4073 2099 I K 
+N 4066 2044 M 4066 2053 I K 
+N 4063 2044 M 4068 2044 I K 
+N 4072 2053 M 4072 2044 I 4075 2044 I 4076 2045 I 4076 2046 I 4077 2047 I 4076 2048 I 4076 2049 I 4075 2049 I 4072 2049 I K 
+N 4081 2046 M 4082 2045 I 4082 2044 I 4083 2044 I 4084 2045 I 4085 2045 I 4085 2046 I 4085 2047 I 4085 2048 I 4083 2049 I 4082 2050 I 4081 2052 I 4081 2053 I 4085 2053 I K 
+N 4092 2044 M 4091 2045 I 4090 2045 I 4090 2046 I 4090 2047 I 4090 2049 I 4090 2050 I 4090 2051 I 4090 2052 I 4091 2053 I 4092 2053 I 4093 2053 I 4093 2052 I 4094 2051 I 4094 2050 I 4094 2049 I 4094 2047 I 4094 2046 I 4093 2045 I 4092 2044 I K 
+N 4101 2053 M 4101 2051 I 4101 2050 I 4101 2048 I 4102 2046 I 4103 2044 I 4099 2044 I K 
+N 4097 2074 M 4097 2083 I K 
+N 4095 2074 M 4100 2074 I K 
+N 4104 2083 M 4104 2074 I 4107 2074 I 4108 2074 I 4108 2075 I 4108 2077 I 4108 2078 I 4108 2079 I 4107 2079 I 4104 2079 I K 
+N 4113 2075 M 4114 2075 I 4114 2074 I 4115 2074 I 4116 2074 I 4117 2075 I 4117 2076 I 4117 2077 I 4115 2079 I 4114 2080 I 4113 2081 I 4113 2083 I 4117 2083 I K 
+N 4124 2074 M 4123 2074 I 4122 2075 I 4122 2076 I 4122 2077 I 4121 2078 I 4122 2080 I 4122 2081 I 4122 2082 I 4123 2082 I 4124 2083 I 4125 2082 I 4126 2081 I 4126 2080 I 4126 2078 I 4126 2077 I 4126 2076 I 4125 2075 I 4125 2074 I 4124 2074 I K 
+N 4131 2079 M 4131 2078 I 4132 2077 I 4133 2077 I 4134 2077 I 4134 2078 I 4135 2079 I 4135 2080 I 4135 2081 I 4134 2082 I 4133 2083 I 4132 2082 I 4131 2082 I 4131 2080 I 4131 2079 I 4131 2077 I 4131 2076 I 4132 2075 I 4132 2074 I 4133 2074 I 4134 2074 I 4135 2075 I K 
+N 4098 2087 M 4098 2096 I K 
+N 4095 2087 M 4100 2087 I K 
+N 4104 2096 M 4104 2087 I 4107 2087 I 4108 2087 I 4108 2088 I 4109 2089 I 4108 2091 I 4107 2092 I 4104 2092 I K 
+N 4113 2088 M 4114 2087 I 4115 2087 I 4116 2087 I 4117 2088 I 4117 2089 I 4117 2090 I 4115 2092 I 4114 2093 I 4113 2094 I 4113 2096 I 4117 2096 I K 
+N 4124 2087 M 4123 2087 I 4122 2088 I 4122 2089 I 4122 2090 I 4122 2091 I 4122 2092 I 4122 2094 I 4123 2095 I 4124 2096 I 4125 2095 I 4125 2094 I 4126 2094 I 4126 2092 I 4126 2091 I 4126 2090 I 4126 2089 I 4125 2088 I 4125 2087 I 4124 2087 I K 
+N 4130 2094 M 4131 2095 I 4132 2095 I 4133 2096 I 4134 2095 I 4135 2094 I 4135 2092 I 4135 2091 I 4134 2091 I 4134 2090 I 4133 2090 I 4132 2090 I 4131 2091 I 4131 2087 I 4134 2087 I K 
+N 4066 2030 M 4066 2039 I K 
+N 4063 2030 M 4068 2030 I K 
+N 4072 2039 M 4072 2030 I 4075 2030 I 4076 2030 I 4076 2032 I 4077 2033 I 4076 2034 I 4076 2035 I 4075 2035 I 4072 2035 I K 
+N 4081 2032 M 4082 2031 I 4082 2030 I 4083 2030 I 4084 2030 I 4085 2031 I 4085 2032 I 4085 2033 I 4085 2034 I 4083 2035 I 4082 2036 I 4081 2038 I 4081 2039 I 4085 2039 I K 
+N 4092 2030 M 4091 2030 I 4090 2031 I 4090 2032 I 4090 2033 I 4090 2034 I 4090 2036 I 4090 2037 I 4090 2038 I 4091 2039 I 4092 2039 I 4093 2039 I 4093 2038 I 4094 2037 I 4094 2036 I 4094 2034 I 4094 2033 I 4094 2032 I 4093 2031 I 4093 2030 I 4092 2030 I K 
+N 4101 2039 M 4102 2038 I 4103 2038 I 4103 2037 I 4103 2035 I 4102 2035 I 4101 2034 I 4100 2034 I 4099 2033 I 4099 2032 I 4099 2031 I 4100 2030 I 4101 2030 I 4102 2030 I 4102 2031 I 4103 2032 I 4102 2033 I 4102 2034 I 4101 2034 I 4100 2034 I 4099 2035 I 4098 2037 I 4099 2038 I 4100 2039 I 4101 2039 I K 
+N 4066 1946 M 4066 1954 I K 
+N 4063 1946 M 4068 1946 I K 
+N 4072 1954 M 4072 1946 I 4075 1946 I 4076 1946 I 4076 1947 I 4077 1948 I 4076 1949 I 4076 1950 I 4075 1951 I 4072 1951 I K 
+N 4081 1947 M 4082 1946 I 4083 1946 I 4084 1946 I 4085 1947 I 4085 1948 I 4085 1949 I 4083 1951 I 4082 1952 I 4081 1953 I 4081 1954 I 4085 1954 I K 
+N 4092 1954 M 4092 1946 I 4091 1947 I K 
+N 4091 1954 M 4093 1954 I K 
+N 4101 1954 M 4101 1946 I 4099 1947 I K 
+N 4099 1954 M 4102 1954 I K 
+N 4017 2223 M 4017 2232 I K 
+N 4014 2223 M 4019 2223 I K 
+N 4023 2232 M 4023 2223 I 4026 2223 I 4027 2223 I 4027 2224 I 4028 2226 I 4027 2227 I 4027 2228 I 4026 2228 I 4023 2228 I K 
+N 4032 2224 M 4033 2224 I 4034 2223 I 4036 2223 I 4036 2224 I 4037 2225 I 4036 2226 I 4034 2228 I 4033 2229 I 4032 2230 I 4032 2232 I 4037 2232 I K 
+N 4043 2232 M 4043 2223 I 4042 2225 I K 
+N 4042 2232 M 4044 2232 I K 
+N 4050 2224 M 4051 2223 I 4052 2223 I 4053 2223 I 4054 2224 I 4054 2225 I 4054 2226 I 4051 2228 I 4050 2229 I 4050 2230 I 4050 2232 I 4054 2232 I K 
+N 4056 2201 M 4065 2201 I K 
+N 4056 2203 M 4056 2198 I K 
+N 4065 2194 M 4056 2194 I 4056 2192 I 4056 2191 I 4057 2190 I 4059 2190 I 4060 2190 I 4061 2191 I 4061 2192 I 4061 2194 I K 
+N 4057 2185 M 4056 2184 I 4056 2183 I 4056 2182 I 4057 2181 I 4058 2181 I 4059 2181 I 4060 2182 I 4061 2184 I 4062 2185 I 4063 2185 I 4065 2186 I 4065 2181 I K 
+N 4056 2175 M 4057 2176 I 4058 2177 I 4059 2177 I 4060 2177 I 4062 2177 I 4063 2177 I 4064 2176 I 4064 2175 I 4065 2175 I 4064 2174 I 4064 2173 I 4063 2173 I 4062 2172 I 4060 2172 I 4059 2172 I 4058 2173 I 4057 2173 I 4056 2174 I 4056 2175 I K 
+N 4057 2168 M 4057 2167 I 4056 2166 I 4056 2164 I 4057 2164 I 4058 2164 I 4059 2164 I 4060 2164 I 4061 2166 I 4062 2167 I 4063 2168 I 4065 2168 I 4065 2164 I K 
+N 4017 2209 M 4017 2218 I K 
+N 4014 2209 M 4019 2209 I K 
+N 4023 2218 M 4023 2209 I 4026 2209 I 4027 2209 I 4027 2210 I 4028 2211 I 4027 2213 I 4026 2214 I 4023 2214 I K 
+N 4032 2210 M 4033 2209 I 4034 2209 I 4036 2209 I 4036 2210 I 4037 2211 I 4036 2212 I 4034 2214 I 4033 2215 I 4032 2216 I 4032 2218 I 4037 2218 I K 
+N 4043 2218 M 4043 2209 I 4042 2211 I K 
+N 4042 2218 M 4044 2218 I K 
+N 4049 2216 M 4050 2217 I 4051 2217 I 4052 2218 I 4053 2217 I 4054 2217 I 4054 2216 I 4054 2215 I 4054 2214 I 4053 2213 I 4052 2213 I K 
+N 4053 2213 M 4053 2212 I 4054 2212 I 4054 2211 I 4054 2210 I 4053 2209 I 4052 2209 I 4051 2209 I 4050 2209 I K 
+N 3980 2134 M 3980 2143 I K 
+N 3978 2134 M 3983 2134 I K 
+N 3987 2143 M 3987 2134 I 3990 2134 I 3991 2135 I 3991 2136 I 3991 2137 I 3991 2138 I 3991 2139 I 3990 2139 I 3987 2139 I K 
+N 3996 2136 M 3997 2135 I 3997 2134 I 3998 2134 I 3999 2134 I 4000 2135 I 4000 2136 I 4000 2137 I 4000 2138 I 3998 2139 I 3997 2140 I 3996 2142 I 3996 2143 I 4000 2143 I K 
+N 4004 2141 M 4005 2142 I 4006 2143 I 4007 2143 I 4008 2143 I 4009 2142 I 4009 2141 I 4009 2140 I 4009 2139 I 4008 2139 I 4008 2138 I 4007 2138 I K 
+N 4008 2138 M 4009 2137 I 4009 2136 I 4009 2135 I 4008 2135 I 4007 2134 I 4006 2134 I 4005 2135 I K 
+N 4016 2134 M 4015 2134 I 4014 2135 I 4014 2136 I 4013 2137 I 4013 2139 I 4013 2140 I 4014 2141 I 4014 2142 I 4015 2143 I 4016 2143 I 4017 2142 I 4018 2141 I 4018 2140 I 4018 2139 I 4018 2137 I 4018 2136 I 4017 2135 I 4016 2134 I K 
+N 4040 2119 M 4049 2119 I K 
+N 4040 2121 M 4040 2116 I K 
+N 4049 2112 M 4040 2112 I 4040 2109 I 4041 2109 I 4042 2108 I 4043 2108 I 4044 2108 I 4045 2108 I 4045 2109 I 4045 2112 I K 
+N 4042 2103 M 4041 2103 I 4040 2102 I 4040 2101 I 4041 2100 I 4041 2099 I 4042 2099 I 4043 2099 I 4044 2099 I 4045 2102 I 4046 2103 I 4048 2103 I 4049 2103 I 4049 2099 I K 
+N 4049 2092 M 4040 2092 I 4042 2094 I K 
+N 4049 2094 M 4049 2091 I K 
+N 4049 2084 M 4047 2083 I 4046 2083 I 4044 2083 I 4042 2082 I 4040 2081 I 4040 2086 I K 
+N 4058 2133 M 4066 2133 I K 
+N 4058 2135 M 4058 2130 I K 
+N 4066 2126 M 4058 2126 I 4058 2124 I 4058 2123 I 4059 2122 I 4060 2122 I 4061 2122 I 4062 2123 I 4063 2124 I 4063 2126 I K 
+N 4059 2117 M 4058 2117 I 4058 2116 I 4058 2115 I 4058 2114 I 4059 2113 I 4060 2113 I 4061 2114 I 4062 2116 I 4064 2117 I 4065 2117 I 4066 2118 I 4066 2113 I K 
+N 4058 2106 M 4058 2107 I 4059 2108 I 4061 2109 I 4062 2109 I 4063 2109 I 4064 2108 I 4065 2108 I 4066 2107 I 4066 2106 I 4065 2105 I 4064 2105 I 4063 2104 I 4062 2104 I 4061 2104 I 4059 2105 I 4058 2106 I K 
+N 4066 2096 M 4058 2096 I 4064 2100 I 4064 2095 I K 
+N 4007 2070 M 4007 2078 I K 
+N 4005 2070 M 4010 2070 I K 
+N 4014 2078 M 4014 2070 I 4017 2070 I 4018 2071 I 4018 2072 I 4018 2074 I 4017 2075 I 4014 2075 I K 
+N 4023 2071 M 4024 2070 I 4025 2070 I 4026 2070 I 4027 2071 I 4027 2072 I 4027 2073 I 4025 2075 I 4024 2076 I 4023 2077 I 4023 2078 I 4027 2078 I K 
+N 4034 2078 M 4034 2070 I 4032 2071 I K 
+N 4032 2078 M 4035 2078 I K 
+N 4043 2078 M 4044 2078 I 4045 2077 I 4045 2076 I 4045 2075 I 4044 2074 I 4043 2074 I 4042 2074 I 4041 2074 I 4041 2073 I 4041 2072 I 4041 2071 I 4042 2070 I 4043 2070 I 4044 2071 I 4045 2072 I 4044 2073 I 4044 2074 I 4043 2074 I 4042 2074 I 4041 2074 I 4040 2075 I 4040 2076 I 4040 2077 I 4041 2078 I 4042 2078 I 4043 2078 I K 
+N 3980 2002 M 3980 2010 I K 
+N 3977 2002 M 3982 2002 I K 
+N 3986 2010 M 3986 2002 I 3989 2002 I 3990 2002 I 3990 2003 I 3991 2004 I 3990 2005 I 3990 2006 I 3989 2007 I 3986 2007 I K 
+N 3995 2003 M 3996 2002 I 3997 2002 I 3998 2002 I 3999 2002 I 3999 2003 I 4000 2004 I 3999 2004 I 3999 2005 I 3997 2007 I 3996 2008 I 3995 2009 I 3995 2010 I 4000 2010 I K 
+N 4004 2003 M 4005 2002 I 4006 2002 I 4007 2002 I 4008 2003 I 4008 2004 I 4008 2005 I 4006 2007 I 4005 2008 I 4004 2009 I 4004 2010 I 4008 2010 I K 
+N 4013 2007 M 4014 2006 I 4014 2005 I 4015 2005 I 4016 2005 I 4016 2006 I 4017 2007 I 4017 2008 I 4017 2009 I 4016 2009 I 4016 2010 I 4015 2010 I 4014 2010 I 4013 2009 I 4013 2008 I 4013 2007 I 4013 2005 I 4013 2004 I 4014 2003 I 4015 2002 I 4016 2002 I 4017 2003 I K 
+N 4008 2033 M 4008 2042 I K 
+N 4006 2033 M 4011 2033 I K 
+N 4015 2042 M 4015 2033 I 4017 2033 I 4018 2033 I 4019 2034 I 4019 2035 I 4019 2037 I 4018 2037 I 4017 2038 I 4015 2038 I K 
+N 4024 2034 M 4024 2033 I 4025 2033 I 4026 2033 I 4027 2033 I 4028 2034 I 4028 2035 I 4028 2036 I 4027 2036 I 4025 2038 I 4024 2039 I 4024 2040 I 4023 2042 I 4028 2042 I K 
+N 4034 2042 M 4034 2033 I 4033 2035 I K 
+N 4033 2042 M 4036 2042 I K 
+N 4041 2041 M 4042 2041 I 4043 2042 I 4044 2041 I 4045 2040 I 4045 2039 I 4045 2038 I 4045 2036 I 4045 2035 I 4045 2034 I 4044 2033 I 4043 2033 I 4042 2033 I 4042 2034 I 4041 2035 I 4041 2036 I 4041 2037 I 4042 2038 I 4043 2039 I 4044 2038 I 4045 2037 I 4045 2036 I K 
+N 4042 1988 M 4051 1988 I K 
+N 4042 1991 M 4042 1986 I K 
+N 4051 1982 M 4042 1982 I 4042 1979 I 4042 1978 I 4043 1977 I 4044 1977 I 4046 1977 I 4046 1978 I 4047 1979 I 4047 1982 I K 
+N 4043 1973 M 4042 1972 I 4042 1971 I 4042 1970 I 4042 1969 I 4043 1969 I 4044 1968 I 4045 1968 I 4045 1969 I 4047 1971 I 4048 1972 I 4049 1973 I 4051 1973 I 4051 1968 I K 
+N 4051 1962 M 4042 1962 I 4044 1963 I K 
+N 4051 1963 M 4051 1961 I K 
+N 4042 1953 M 4042 1954 I 4043 1955 I 4044 1955 I 4045 1955 I 4046 1955 I 4048 1955 I 4049 1955 I 4050 1955 I 4050 1954 I 4051 1953 I 4050 1952 I 4049 1951 I 4048 1951 I 4046 1951 I 4045 1951 I 4044 1951 I 4043 1952 I 4042 1952 I 4042 1953 I K 
+N 4027 1988 M 4036 1988 I K 
+N 4027 1991 M 4027 1986 I K 
+N 4036 1982 M 4027 1982 I 4027 1979 I 4027 1978 I 4028 1977 I 4030 1977 I 4031 1977 I 4032 1978 I 4032 1979 I 4032 1982 I K 
+N 4028 1973 M 4027 1972 I 4027 1971 I 4027 1970 I 4027 1969 I 4028 1969 I 4029 1968 I 4030 1968 I 4030 1969 I 4032 1971 I 4033 1972 I 4034 1973 I 4036 1973 I 4036 1968 I K 
+N 4027 1962 M 4027 1963 I 4028 1963 I 4029 1964 I 4030 1964 I 4031 1964 I 4033 1964 I 4034 1964 I 4035 1963 I 4036 1962 I 4035 1961 I 4035 1960 I 4034 1960 I 4033 1960 I 4031 1959 I 4030 1960 I 4029 1960 I 4028 1960 I 4027 1961 I 4027 1962 I K 
+N 4035 1955 M 4035 1954 I 4036 1953 I 4035 1952 I 4033 1951 I 4032 1951 I 4030 1951 I 4029 1951 I 4028 1952 I 4027 1952 I 4027 1953 I 4027 1954 I 4028 1955 I 4029 1955 I 4030 1955 I 4031 1955 I 4032 1954 I 4033 1953 I 4032 1952 I 4030 1951 I K 
+N 4007 1904 M 4007 1913 I K 
+N 4005 1904 M 4010 1904 I K 
+N 4014 1913 M 4014 1904 I 4017 1904 I 4017 1905 I 4018 1906 I 4018 1907 I 4018 1908 I 4018 1909 I 4017 1909 I 4014 1909 I K 
+N 4023 1906 M 4024 1905 I 4024 1904 I 4025 1904 I 4026 1905 I 4027 1905 I 4027 1906 I 4027 1907 I 4027 1908 I 4025 1909 I 4024 1910 I 4023 1912 I 4023 1913 I 4027 1913 I K 
+N 4032 1906 M 4032 1905 I 4033 1904 I 4034 1904 I 4035 1905 I 4036 1905 I 4036 1906 I 4036 1907 I 4035 1908 I 4033 1909 I 4032 1910 I 4032 1912 I 4031 1913 I 4036 1913 I K 
+N 4043 1913 M 4044 1912 I 4045 1912 I 4045 1911 I 4045 1910 I 4044 1909 I 4043 1908 I 4042 1908 I 4041 1908 I 4041 1907 I 4041 1906 I 4041 1905 I 4042 1905 I 4043 1904 I 4043 1905 I 4044 1905 I 4045 1906 I 4044 1907 I 4044 1908 I 4043 1908 I 4042 1908 I 4041 1909 I 4040 1910 I 4040 1911 I 4040 1912 I 4041 1912 I 4042 1913 I 4043 1913 I K 
+N 4007 1889 M 4007 1897 I K 
+N 4005 1889 M 4010 1889 I K 
+N 4014 1897 M 4014 1889 I 4017 1889 I 4018 1890 I 4018 1891 I 4018 1892 I 4018 1893 I 4017 1894 I 4014 1894 I K 
+N 4023 1890 M 4024 1889 I 4025 1889 I 4026 1889 I 4027 1890 I 4027 1891 I 4027 1892 I 4025 1894 I 4024 1895 I 4023 1896 I 4023 1897 I 4027 1897 I K 
+N 4032 1890 M 4032 1889 I 4033 1889 I 4034 1889 I 4035 1889 I 4036 1890 I 4036 1891 I 4035 1892 I 4033 1894 I 4032 1895 I 4032 1896 I 4031 1897 I 4036 1897 I K 
+N 4041 1896 M 4041 1897 I 4042 1897 I 4043 1897 I 4044 1896 I 4045 1895 I 4045 1894 I 4045 1892 I 4045 1891 I 4044 1890 I 4043 1889 I 4042 1889 I 4041 1890 I 4040 1892 I 4041 1893 I 4041 1894 I 4042 1894 I 4043 1894 I 4044 1893 I 4045 1892 I K 
+N 3975 2202 M 3984 2202 I K 
+N 3975 2204 M 3975 2199 I K 
+N 3984 2195 M 3975 2195 I 3975 2192 I 3976 2191 I 3978 2191 I 3979 2191 I 3980 2191 I 3980 2192 I 3980 2195 I K 
+N 3976 2186 M 3975 2185 I 3975 2184 I 3975 2183 I 3976 2182 I 3977 2182 I 3978 2182 I 3979 2182 I 3980 2185 I 3981 2186 I 3982 2186 I 3984 2186 I 3984 2182 I K 
+N 3976 2177 M 3975 2176 I 3975 2175 I 3975 2174 I 3976 2173 I 3977 2173 I 3978 2173 I 3979 2174 I 3980 2176 I 3981 2177 I 3982 2177 I 3984 2178 I 3984 2173 I K 
+N 3984 2167 M 3975 2167 I 3977 2168 I K 
+N 3984 2168 M 3984 2165 I K 
+N 3988 2202 M 3997 2202 I K 
+N 3988 2204 M 3988 2199 I K 
+N 3997 2195 M 3988 2195 I 3988 2192 I 3989 2191 I 3990 2191 I 3992 2191 I 3993 2192 I 3993 2195 I K 
+N 3989 2186 M 3988 2186 I 3988 2185 I 3988 2184 I 3988 2183 I 3989 2182 I 3990 2182 I 3991 2182 I 3993 2185 I 3994 2186 I 3995 2186 I 3997 2186 I 3997 2182 I K 
+N 3989 2177 M 3988 2177 I 3988 2176 I 3988 2175 I 3988 2174 I 3989 2173 I 3990 2173 I 3991 2173 I 3991 2174 I 3993 2176 I 3994 2177 I 3995 2177 I 3997 2178 I 3997 2173 I K 
+N 3988 2167 M 3989 2168 I 3990 2168 I 3991 2169 I 3992 2169 I 3993 2169 I 3995 2168 I 3996 2168 I 3996 2167 I 3997 2167 I 3996 2166 I 3996 2165 I 3995 2165 I 3993 2164 I 3992 2164 I 3991 2164 I 3990 2165 I 3989 2165 I 3988 2166 I 3988 2167 I K 
+N 3931 2134 M 3931 2143 I K 
+N 3928 2134 M 3933 2134 I K 
+N 3937 2143 M 3937 2134 I 3940 2134 I 3941 2135 I 3941 2136 I 3942 2137 I 3941 2138 I 3941 2139 I 3940 2139 I 3937 2139 I K 
+N 3946 2136 M 3947 2135 I 3948 2134 I 3949 2134 I 3950 2134 I 3950 2135 I 3951 2136 I 3951 2137 I 3950 2138 I 3948 2139 I 3947 2140 I 3946 2142 I 3946 2143 I 3951 2143 I K 
+N 3955 2141 M 3955 2142 I 3956 2143 I 3957 2143 I 3958 2143 I 3959 2142 I 3960 2141 I 3960 2140 I 3959 2139 I 3958 2138 I 3957 2138 I K 
+N 3958 2138 M 3959 2138 I 3959 2137 I 3959 2136 I 3959 2135 I 3958 2134 I 3957 2134 I 3956 2135 I K 
+N 3966 2143 M 3966 2134 I 3965 2136 I K 
+N 3965 2143 M 3967 2143 I K 
+N 3948 2120 M 3957 2120 I K 
+N 3948 2123 M 3948 2118 I K 
+N 3957 2114 M 3948 2114 I 3948 2111 I 3949 2110 I 3950 2109 I 3951 2109 I 3952 2109 I 3953 2110 I 3953 2111 I 3953 2114 I K 
+N 3950 2105 M 3949 2104 I 3948 2103 I 3948 2102 I 3948 2101 I 3949 2101 I 3950 2100 I 3951 2100 I 3952 2101 I 3953 2103 I 3954 2104 I 3956 2105 I 3957 2105 I 3957 2100 I K 
+N 3950 2096 M 3949 2095 I 3948 2094 I 3948 2093 I 3949 2092 I 3950 2092 I 3951 2092 I 3952 2092 I 3953 2094 I 3954 2095 I 3956 2096 I 3957 2096 I 3957 2092 I K 
+N 3955 2087 M 3956 2087 I 3957 2086 I 3957 2085 I 3957 2084 I 3956 2083 I 3955 2083 I 3954 2083 I 3953 2083 I 3952 2084 I 3952 2085 I K 
+N 3952 2084 M 3951 2083 I 3950 2083 I 3949 2083 I 3949 2084 I 3948 2085 I 3948 2086 I 3949 2087 I K 
+N 3962 2120 M 3970 2120 I K 
+N 3962 2123 M 3962 2118 I K 
+N 3970 2114 M 3962 2114 I 3962 2111 I 3962 2110 I 3963 2109 I 3964 2109 I 3965 2109 I 3966 2110 I 3967 2111 I 3967 2114 I K 
+N 3963 2105 M 3962 2104 I 3962 2103 I 3962 2102 I 3962 2101 I 3963 2101 I 3964 2100 I 3965 2101 I 3967 2103 I 3968 2104 I 3969 2105 I 3970 2105 I 3970 2100 I K 
+N 3963 2096 M 3962 2095 I 3962 2094 I 3962 2093 I 3963 2092 I 3964 2092 I 3965 2092 I 3967 2094 I 3968 2095 I 3969 2096 I 3970 2096 I 3970 2092 I K 
+N 3963 2087 M 3962 2086 I 3962 2085 I 3962 2084 I 3963 2083 I 3964 2083 I 3965 2083 I 3967 2085 I 3968 2086 I 3969 2087 I 3970 2087 I 3970 2083 I K 
+N 4006 2121 M 4015 2121 I K 
+N 4006 2123 M 4006 2118 I K 
+N 4015 2114 M 4006 2114 I 4006 2112 I 4007 2111 I 4008 2110 I 4009 2110 I 4010 2110 I 4011 2111 I 4011 2112 I 4011 2114 I K 
+N 4008 2105 M 4007 2105 I 4006 2104 I 4006 2103 I 4007 2102 I 4007 2101 I 4008 2101 I 4009 2101 I 4010 2101 I 4011 2104 I 4012 2105 I 4014 2105 I 4015 2106 I 4015 2101 I K 
+N 4015 2094 M 4006 2094 I 4008 2096 I K 
+N 4015 2096 M 4015 2093 I K 
+N 4011 2088 M 4010 2087 I 4010 2086 I 4009 2085 I 4010 2085 I 4010 2084 I 4011 2084 I 4012 2084 I 4013 2084 I 4014 2084 I 4015 2085 I 4015 2086 I 4014 2087 I 4013 2088 I 4011 2088 I 4009 2087 I 4008 2087 I 4007 2087 I 4006 2086 I 4006 2085 I 4007 2084 I K 
+N 3982 2061 M 3990 2061 I K 
+N 3982 2063 M 3982 2058 I K 
+N 3990 2054 M 3982 2054 I 3982 2051 I 3982 2050 I 3983 2050 I 3984 2050 I 3985 2050 I 3986 2050 I 3987 2051 I 3987 2054 I K 
+N 3983 2045 M 3982 2044 I 3982 2043 I 3982 2042 I 3983 2041 I 3984 2041 I 3985 2041 I 3987 2043 I 3988 2044 I 3989 2045 I 3990 2045 I 3990 2041 I K 
+N 3983 2036 M 3982 2036 I 3982 2035 I 3982 2034 I 3982 2033 I 3983 2032 I 3984 2032 I 3985 2032 I 3987 2035 I 3988 2036 I 3989 2036 I 3990 2036 I 3990 2032 I K 
+N 3989 2028 M 3990 2027 I 3990 2026 I 3990 2025 I 3990 2024 I 3988 2023 I 3987 2023 I 3986 2023 I 3985 2024 I 3985 2025 I 3985 2026 I 3985 2027 I 3982 2027 I 3982 2024 I K 
+N 3968 2061 M 3977 2061 I K 
+N 3968 2063 M 3968 2058 I K 
+N 3977 2054 M 3968 2054 I 3968 2051 I 3969 2050 I 3970 2050 I 3971 2050 I 3972 2050 I 3973 2050 I 3973 2051 I 3973 2054 I K 
+N 3970 2045 M 3969 2044 I 3968 2044 I 3968 2043 I 3968 2042 I 3969 2041 I 3970 2041 I 3971 2041 I 3972 2041 I 3973 2043 I 3974 2044 I 3976 2045 I 3977 2045 I 3977 2041 I K 
+N 3970 2036 M 3969 2036 I 3968 2035 I 3968 2034 I 3968 2033 I 3969 2032 I 3970 2032 I 3971 2032 I 3972 2032 I 3973 2035 I 3974 2036 I 3976 2036 I 3977 2036 I 3977 2032 I K 
+N 3977 2024 M 3968 2024 I 3974 2028 I 3974 2023 I K 
+N 3979 1987 M 3979 1996 I K 
+N 3976 1987 M 3981 1987 I K 
+N 3986 1996 M 3986 1987 I 3988 1987 I 3989 1988 I 3990 1989 I 3990 1990 I 3990 1991 I 3989 1992 I 3988 1993 I 3986 1993 I K 
+N 3995 1989 M 3995 1988 I 3996 1988 I 3997 1987 I 3998 1988 I 3999 1989 I 3999 1990 I 3998 1991 I 3996 1992 I 3995 1993 I 3995 1995 I 3994 1996 I 3999 1996 I K 
+N 4003 1989 M 4004 1988 I 4005 1988 I 4006 1987 I 4007 1988 I 4007 1989 I 4008 1989 I 4008 1990 I 4007 1991 I 4005 1992 I 4004 1993 I 4003 1995 I 4003 1996 I 4008 1996 I K 
+N 4014 1996 M 4014 1994 I 4014 1993 I 4015 1991 I 4015 1990 I 4016 1987 I 4012 1987 I K 
+N 3964 1888 M 3964 1879 I 3967 1879 I 3968 1879 I 3968 1880 I 3969 1881 I 3968 1882 I 3968 1883 I 3967 1883 I 3964 1883 I K 
+N 3967 1883 M 3969 1888 I K 
+N 3973 1880 M 3974 1879 I 3975 1879 I 3976 1879 I 3977 1880 I 3977 1881 I 3977 1882 I 3975 1884 I 3974 1885 I 3973 1886 I 3973 1888 I 3977 1888 I K 
+N 3982 1880 M 3983 1879 I 3984 1879 I 3985 1879 I 3986 1880 I 3986 1881 I 3986 1882 I 3984 1884 I 3983 1885 I 3982 1886 I 3982 1888 I 3986 1888 I K 
+N 3990 1886 M 3991 1887 I 3992 1887 I 3993 1888 I 3994 1887 I 3995 1886 I 3995 1884 I 3995 1883 I 3994 1883 I 3994 1882 I 3993 1882 I 3992 1882 I 3991 1883 I 3991 1879 I 3994 1879 I K 
+N 3964 1920 M 3964 1911 I 3967 1911 I 3968 1912 I 3969 1914 I 3968 1915 I 3967 1916 I 3964 1916 I K 
+N 3967 1916 M 3969 1920 I K 
+N 3973 1913 M 3974 1912 I 3975 1911 I 3976 1912 I 3977 1912 I 3977 1913 I 3977 1914 I 3977 1915 I 3975 1916 I 3974 1917 I 3973 1919 I 3973 1920 I 3977 1920 I K 
+N 3982 1913 M 3983 1912 I 3984 1911 I 3985 1912 I 3986 1912 I 3986 1913 I 3986 1914 I 3986 1915 I 3984 1916 I 3983 1917 I 3982 1919 I 3982 1920 I 3986 1920 I K 
+N 3991 1917 M 3991 1915 I 3992 1915 I 3993 1915 I 3994 1915 I 3995 1916 I 3995 1917 I 3995 1918 I 3994 1919 I 3994 1920 I 3993 1920 I 3992 1920 I 3991 1919 I 3991 1918 I 3991 1916 I 3991 1914 I 3991 1913 I 3992 1912 I 3993 1912 I 3993 1911 I 3994 1912 I 3995 1912 I K 
+N 3912 2058 M 3912 2066 I K 
+N 3910 2058 M 3915 2058 I K 
+N 3919 2066 M 3919 2058 I 3922 2058 I 3923 2059 I 3923 2060 I 3923 2061 I 3923 2062 I 3922 2063 I 3919 2063 I K 
+N 3928 2059 M 3929 2058 I 3930 2058 I 3931 2058 I 3932 2059 I 3932 2060 I 3932 2061 I 3930 2063 I 3929 2064 I 3928 2065 I 3928 2066 I 3932 2066 I K 
+N 3936 2065 M 3937 2066 I 3938 2066 I 3939 2066 I 3940 2066 I 3941 2066 I 3941 2065 I 3941 2064 I 3941 2063 I 3940 2062 I 3939 2062 I K 
+N 3940 2062 M 3940 2061 I 3941 2061 I 3941 2060 I 3941 2059 I 3940 2058 I 3939 2058 I 3938 2058 I 3937 2058 I K 
+N 3945 2065 M 3946 2066 I 3947 2066 I 3948 2066 I 3949 2066 I 3950 2065 I 3950 2064 I 3950 2063 I 3949 2062 I 3948 2062 I 3947 2062 I K 
+N 3948 2062 M 3949 2061 I 3950 2061 I 3950 2060 I 3950 2059 I 3949 2058 I 3948 2058 I 3947 2058 I 3946 2058 I K 
+N 3912 2072 M 3912 2081 I K 
+N 3909 2072 M 3914 2072 I K 
+N 3918 2081 M 3918 2072 I 3921 2072 I 3922 2072 I 3922 2073 I 3923 2074 I 3922 2076 I 3922 2077 I 3921 2077 I 3918 2077 I K 
+N 3927 2073 M 3928 2072 I 3929 2072 I 3931 2072 I 3931 2073 I 3932 2074 I 3931 2075 I 3929 2077 I 3928 2078 I 3927 2079 I 3927 2081 I 3932 2081 I K 
+N 3936 2079 M 3936 2080 I 3937 2080 I 3938 2081 I 3939 2080 I 3940 2080 I 3940 2079 I 3941 2078 I 3940 2077 I 3940 2076 I 3939 2076 I 3938 2076 I K 
+N 3939 2076 M 3939 2075 I 3940 2075 I 3940 2074 I 3940 2073 I 3939 2072 I 3938 2072 I 3937 2073 I K 
+N 3945 2073 M 3945 2072 I 3946 2072 I 3947 2072 I 3948 2072 I 3949 2073 I 3949 2074 I 3949 2075 I 3946 2077 I 3945 2078 I 3945 2079 I 3945 2081 I 3949 2081 I K 
+N 3912 2002 M 3912 2011 I K 
+N 3910 2002 M 3915 2002 I K 
+N 3919 2011 M 3919 2002 I 3922 2002 I 3922 2003 I 3923 2004 I 3923 2005 I 3923 2006 I 3923 2007 I 3922 2007 I 3919 2007 I K 
+N 3928 2004 M 3929 2003 I 3929 2002 I 3930 2002 I 3931 2003 I 3932 2003 I 3932 2004 I 3932 2005 I 3932 2006 I 3930 2007 I 3929 2008 I 3928 2010 I 3928 2011 I 3932 2011 I K 
+N 3936 2009 M 3937 2010 I 3938 2011 I 3939 2011 I 3940 2011 I 3941 2010 I 3941 2009 I 3941 2008 I 3941 2007 I 3940 2007 I 3940 2006 I 3939 2006 I K 
+N 3940 2006 M 3941 2005 I 3941 2004 I 3941 2003 I 3940 2003 I 3939 2002 I 3938 2002 I 3937 2003 I K 
+N 3945 2010 M 3946 2011 I 3947 2011 I 3948 2011 I 3949 2011 I 3949 2010 I 3950 2009 I 3950 2008 I 3950 2007 I 3949 2006 I 3948 2006 I 3948 2005 I 3947 2006 I 3946 2006 I 3946 2002 I 3949 2002 I K 
+N 3912 2016 M 3912 2025 I K 
+N 3910 2016 M 3915 2016 I K 
+N 3919 2025 M 3919 2016 I 3922 2016 I 3922 2017 I 3923 2018 I 3923 2019 I 3923 2020 I 3923 2021 I 3922 2022 I 3919 2022 I K 
+N 3928 2018 M 3929 2017 I 3930 2016 I 3931 2017 I 3932 2018 I 3932 2019 I 3932 2020 I 3930 2021 I 3929 2022 I 3928 2024 I 3928 2025 I 3932 2025 I K 
+N 3936 2024 M 3937 2025 I 3938 2025 I 3939 2025 I 3940 2025 I 3941 2024 I 3941 2023 I 3941 2022 I 3940 2021 I 3939 2021 I K 
+N 3940 2021 M 3940 2020 I 3941 2019 I 3941 2018 I 3940 2017 I 3939 2016 I 3938 2017 I 3937 2017 I K 
+N 3949 2025 M 3949 2016 I 3945 2023 I 3950 2023 I K 
+N 3915 1904 M 3915 1913 I K 
+N 3913 1904 M 3918 1904 I K 
+N 3922 1913 M 3922 1904 I 3924 1904 I 3925 1905 I 3926 1906 I 3926 1907 I 3926 1908 I 3925 1909 I 3924 1909 I 3922 1909 I K 
+N 3931 1906 M 3931 1905 I 3932 1904 I 3933 1904 I 3934 1905 I 3935 1905 I 3935 1906 I 3935 1907 I 3934 1908 I 3932 1909 I 3931 1910 I 3931 1912 I 3930 1913 I 3935 1913 I K 
+N 3939 1911 M 3940 1912 I 3941 1913 I 3942 1913 I 3943 1913 I 3943 1912 I 3944 1911 I 3944 1910 I 3944 1909 I 3943 1909 I 3942 1908 I 3941 1908 I K 
+N 3942 1908 M 3943 1908 I 3943 1907 I 3944 1906 I 3943 1905 I 3942 1904 I 3941 1904 I 3940 1905 I K 
+N 3948 1909 M 3949 1908 I 3950 1908 I 3951 1908 I 3952 1908 I 3952 1909 I 3952 1910 I 3952 1911 I 3952 1912 I 3951 1913 I 3950 1913 I 3949 1912 I 3948 1911 I 3948 1909 I 3948 1907 I 3949 1906 I 3949 1905 I 3950 1904 I 3951 1904 I 3952 1905 I K 
+N 3915 1890 M 3915 1899 I K 
+N 3913 1890 M 3918 1890 I K 
+N 3922 1899 M 3922 1890 I 3924 1890 I 3925 1891 I 3926 1892 I 3926 1893 I 3926 1894 I 3925 1895 I 3924 1895 I 3922 1895 I K 
+N 3931 1892 M 3931 1891 I 3932 1890 I 3933 1890 I 3934 1890 I 3935 1891 I 3935 1892 I 3935 1893 I 3934 1894 I 3932 1895 I 3931 1896 I 3931 1898 I 3930 1899 I 3935 1899 I K 
+N 3939 1897 M 3940 1898 I 3941 1899 I 3942 1899 I 3943 1899 I 3943 1898 I 3944 1897 I 3944 1896 I 3944 1895 I 3943 1894 I 3942 1894 I 3941 1894 I K 
+N 3942 1894 M 3943 1894 I 3943 1893 I 3944 1892 I 3943 1891 I 3942 1890 I 3941 1890 I 3940 1891 I K 
+N 3950 1899 M 3950 1897 I 3951 1895 I 3951 1894 I 3952 1892 I 3952 1890 I 3948 1890 I K 
+N 4711 2105 M 4703 2105 I K 
+N 4710 2101 M 4704 2101 I K 
+N 4671 2053 M 4662 2053 I K 
+N 4670 2049 M 4663 2049 I K 
+N 4686 1853 M 4678 1853 I K 
+N 4685 1849 M 4679 1849 I K 
+N 4619 2149 M 4615 2149 I K 
+N 4622 2145 M 4613 2145 I K 
+N 4618 2141 M 4617 2141 I K 
+N 4637 2049 M 4634 2049 I K 
+N 4638 2045 M 4633 2045 I K 
+N 4623 1889 M 4622 1889 I K 
+N 4625 1885 M 4620 1885 I K 
+N 4571 2081 M 4566 2081 I K 
+N 4558 1921 M 4552 1921 I K 
+N 4575 1826 M 4572 1826 I K 
+N 4578 1822 M 4569 1822 I K 
+N 4575 1818 M 4572 1818 I K 
+N 4938 2344 M 4895 2344 I K 
+N 4945 2330 M 4938 2344 I K 
+N 4945 2288 M 4945 2330 I K 
+N 4938 2273 M 4945 2288 I K 
+N 4924 2344 M 4924 2337 I K 
+N 4938 2344 M 4938 2337 I K 
+N 4910 2273 M 4910 2344 I K 
+N 4924 2337 M 4924 2344 I K 
+N 4924 2273 M 4924 2337 I K 
+N 4938 2281 M 4938 2344 I K 
+N 4938 2281 M 4938 2273 I K 
+N 4938 2273 M 4938 2281 I K 
+N 4895 2273 M 4938 2273 I K 
+N 4938 2273 M 4938 2281 I K 
+N 4938 2140 M 4895 2140 I K 
+N 4945 2125 M 4938 2140 I K 
+N 4945 2083 M 4945 2125 I K 
+N 4924 2140 M 4924 2132 I K 
+N 4938 2140 M 4938 2132 I K 
+N 4910 2069 M 4910 2140 I K 
+N 4924 2132 M 4924 2140 I K 
+N 4924 2069 M 4924 2132 I K 
+N 4938 2076 M 4938 2140 I K 
+N 4938 2069 M 4945 2083 I K 
+N 4938 2076 M 4938 2069 I K 
+N 4938 2069 M 4938 2076 I K 
+N 4895 2069 M 4938 2069 I K 
+N 4938 2069 M 4938 2076 I K 
+N 4938 1893 M 4895 1893 I K 
+N 4945 1879 M 4938 1893 I K 
+N 4945 1836 M 4945 1879 I K 
+N 4924 1893 M 4924 1886 I K 
+N 4938 1893 M 4938 1886 I K 
+N 4910 1822 M 4910 1893 I K 
+N 4924 1886 M 4924 1893 I K 
+N 4924 1822 M 4924 1886 I K 
+N 4938 1829 M 4938 1893 I K 
+N 4938 1822 M 4945 1836 I K 
+N 4938 1829 M 4938 1822 I K 
+N 4938 1822 M 4938 1829 I K 
+N 4895 1822 M 4938 1822 I K 
+N 4938 1822 M 4938 1829 I K 
+N 4938 1698 M 4895 1698 I K 
+N 4945 1684 M 4938 1698 I K 
+N 4924 1698 M 4924 1691 I K 
+N 4938 1698 M 4938 1691 I K 
+N 4910 1627 M 4910 1698 I K 
+N 4924 1691 M 4924 1698 I K 
+N 4938 1634 M 4938 1698 I K 
+N 4945 1641 M 4945 1684 I K 
+N 4938 1627 M 4945 1641 I K 
+N 4924 1627 M 4924 1691 I K 
+N 4938 1634 M 4938 1627 I K 
+N 4938 1627 M 4938 1634 I K 
+N 4895 1627 M 4938 1627 I K 
+N 4938 1627 M 4938 1634 I K 
+N 4847 2256 M 4847 2362 I K 
+N 4860 2362 M 4860 2256 I K 
+N 4847 2362 M 4860 2362 I K 
+N 4789 2349 M 4847 2349 I K 
+N 4847 2362 M 4789 2362 I K 
+N 4888 2337 M 4860 2337 I K 
+N 4895 2344 M 4888 2337 I K 
+N 4888 2288 M 4888 2281 I K 
+N 4819 2306 M 4847 2306 I K 
+N 4847 2312 M 4819 2312 I K 
+N 4895 2344 M 4895 2337 I K 
+N 4895 2339 M 4895 2344 I K 
+N 4895 2273 M 4895 2339 I K 
+N 4888 2330 M 4888 2337 I K 
+N 4888 2288 M 4888 2330 I K 
+N 4888 2281 M 4888 2288 I K 
+N 4860 2256 M 4847 2256 I K 
+N 4888 2281 M 4895 2273 I K 
+N 4789 2256 M 4847 2256 I K 
+N 4847 2269 M 4789 2269 I K 
+N 4860 2281 M 4888 2281 I K 
+N 4847 2051 M 4847 2157 I K 
+N 4860 2157 M 4860 2051 I K 
+N 4847 2157 M 4860 2157 I K 
+N 4888 2132 M 4860 2132 I K 
+N 4895 2140 M 4888 2132 I K 
+N 4789 2145 M 4847 2145 I K 
+N 4847 2157 M 4789 2157 I K 
+N 4895 2140 M 4895 2132 I K 
+N 4895 2134 M 4895 2140 I K 
+N 4895 2069 M 4895 2134 I K 
+N 4888 2125 M 4888 2132 I K 
+N 4888 2083 M 4888 2125 I K 
+N 4860 2051 M 4847 2051 I K 
+N 4888 2076 M 4895 2069 I K 
+N 4888 2083 M 4888 2076 I K 
+N 4789 2051 M 4847 2051 I K 
+N 4847 2064 M 4789 2064 I K 
+N 4819 2101 M 4847 2101 I K 
+N 4847 2107 M 4819 2107 I K 
+N 4888 2076 M 4888 2083 I K 
+N 4860 2076 M 4888 2076 I K 
+N 4847 1804 M 4847 1911 I K 
+N 4860 1911 M 4860 1804 I K 
+N 4847 1911 M 4860 1911 I K 
+N 4888 1886 M 4860 1886 I K 
+N 4895 1893 M 4888 1886 I K 
+N 4789 1898 M 4847 1898 I K 
+N 4847 1911 M 4789 1911 I K 
+N 4895 1893 M 4895 1886 I K 
+N 4895 1887 M 4895 1893 I K 
+N 4895 1822 M 4895 1887 I K 
+N 4888 1879 M 4888 1886 I K 
+N 4888 1836 M 4888 1879 I K 
+N 4888 1829 M 4895 1822 I K 
+N 4888 1836 M 4888 1829 I K 
+N 4847 1817 M 4789 1817 I K 
+N 4819 1855 M 4847 1855 I K 
+N 4847 1860 M 4819 1860 I K 
+N 4888 1829 M 4888 1836 I K 
+N 4860 1829 M 4888 1829 I K 
+N 4860 1804 M 4847 1804 I K 
+N 4789 1804 M 4847 1804 I K 
+N 4847 1609 M 4847 1716 I K 
+N 4860 1716 M 4860 1609 I K 
+N 4847 1716 M 4860 1716 I K 
+N 4895 1698 M 4888 1691 I K 
+N 4789 1703 M 4847 1703 I K 
+N 4847 1716 M 4789 1716 I K 
+N 4895 1698 M 4895 1691 I K 
+N 4895 1692 M 4895 1698 I K 
+N 4888 1691 M 4860 1691 I K 
+N 4888 1641 M 4888 1634 I K 
+N 4819 1660 M 4847 1660 I K 
+N 4847 1665 M 4819 1665 I K 
+N 4895 1627 M 4895 1692 I K 
+N 4888 1684 M 4888 1691 I K 
+N 4888 1641 M 4888 1684 I K 
+N 4888 1634 M 4888 1641 I K 
+N 4860 1609 M 4847 1609 I K 
+N 4888 1634 M 4895 1627 I K 
+N 4789 1609 M 4847 1609 I K 
+N 4847 1622 M 4789 1622 I K 
+N 4860 1634 M 4888 1634 I K 
+N 4789 2362 M 4789 2349 I K 
+N 4819 2312 M 4819 2306 I K 
+N 4789 2269 M 4789 2256 I K 
+N 4789 2157 M 4789 2145 I K 
+N 4789 2064 M 4789 2051 I K 
+N 4819 2107 M 4819 2101 I K 
+N 4789 1911 M 4789 1898 I K 
+N 4789 1817 M 4789 1804 I K 
+N 4819 1860 M 4819 1855 I K 
+N 4789 1716 M 4789 1703 I K 
+N 4819 1665 M 4819 1660 I K 
+N 4789 1622 M 4789 1609 I K 
+N 4710 2103 M 4710 2101 4708 2100 4706 2100 -c 4704 2100 4703 2101 4703 2103 -c 4703 2105 4704 2107 4706 2107 -c 4708 2107 4710 2105 4710 2103 -c C 
+K 
+N 4679 2126 M 4656 2087 I K 
+N 4715 2105 M 4679 2126 I K 
+N 4666 2055 M 4670 2061 I K 
+N 4669 2053 M 4666 2055 I K 
+N 4673 2059 M 4669 2053 I K 
+N 4670 2061 M 4673 2059 I K 
+N 4670 2051 M 4670 2049 4668 2048 4666 2048 -c 4664 2048 4663 2049 4663 2051 -c 4663 2053 4664 2055 4666 2055 -c 4668 2055 4670 2053 4670 2051 -c C 
+K 
+N 4693 2066 M 4715 2105 I K 
+N 4656 2087 M 4693 2066 I K 
+N 4669 1918 M 4673 1912 I K 
+N 4666 1916 M 4669 1918 I K 
+N 4670 1910 M 4666 1916 I K 
+N 4673 1912 M 4670 1910 I K 
+N 4693 1905 M 4656 1884 I K 
+N 4715 1866 M 4693 1905 I K 
+N 4685 1851 M 4685 1849 4683 1848 4681 1848 -c 4679 1848 4678 1849 4678 1851 -c 4678 1853 4679 1855 4681 1855 -c 4683 1855 4685 1853 4685 1851 -c C 
+K 
+N 4656 1884 M 4678 1844 I K 
+N 4678 1844 M 4715 1866 I K 
+N 4620 2145 M 4620 2143 4618 2142 4616 2142 -c 4614 2142 4613 2143 4613 2145 -c 4613 2147 4614 2149 4616 2149 -c 4618 2149 4620 2147 4620 2145 -c C 
+K 
+N 4624 2105 M 4624 2151 I K 
+N 4624 2151 M 4582 2151 I K 
+N 4657 2061 M 4660 2067 I K 
+N 4660 2059 M 4657 2061 I K 
+N 4663 2065 M 4660 2059 I K 
+N 4660 2067 M 4663 2065 I K 
+N 4610 2090 M 4610 2083 I K 
+N 4607 2090 M 4610 2090 I K 
+N 4610 2083 M 4607 2083 I K 
+N 4582 2105 M 4624 2105 I K 
+N 4637 2046 M 4637 2045 4636 2045 4635 2045 -c 4634 2045 4634 2045 4634 2046 -c 4634 2047 4634 2048 4635 2048 -c 4636 2048 4637 2047 4637 2046 -c C 
+K 
+N 4612 2054 M 4612 2073 I K 
+N 4637 2054 M 4612 2054 I K 
+N 4637 2073 M 4637 2054 I K 
+N 4612 2073 M 4637 2073 I K 
+N 4667 2041 M 4555 2041 I K 
+N 4667 1930 M 4667 2041 I K 
+N 4660 1912 M 4663 1906 I K 
+N 4657 1910 M 4660 1912 I K 
+N 4660 1904 M 4657 1910 I K 
+N 4663 1906 M 4660 1904 I K 
+N 4638 1905 M 4638 1911 I K 
+N 4642 1905 M 4638 1905 I K 
+N 4642 1911 M 4642 1905 I K 
+N 4638 1911 M 4642 1911 I K 
+N 4555 1930 M 4667 1930 I K 
+N 4623 1886 M 4623 1885 4622 1885 4621 1885 -c 4620 1885 4620 1885 4620 1886 -c 4620 1887 4620 1888 4621 1888 -c 4622 1888 4623 1887 4623 1886 -c C 
+K 
+N 4624 1894 M 4598 1894 I K 
+N 4624 1913 M 4624 1894 I K 
+N 4598 1913 M 4624 1913 I K 
+N 4582 2151 M 4582 2105 I K 
+N 4607 2083 M 4607 2090 I K 
+N 4599 2090 M 4599 2083 I K 
+N 4596 2090 M 4599 2090 I K 
+N 4596 2083 M 4596 2090 I K 
+N 4599 2083 M 4596 2083 I K 
+N 4570 2080 M 4570 2079 4569 2079 4568 2079 -c 4567 2079 4567 2079 4567 2080 -c 4567 2081 4567 2082 4568 2082 -c 4569 2082 4570 2081 4570 2080 -c C 
+K 
+N 4593 2073 M 4593 2054 I K 
+N 4567 2073 M 4593 2073 I K 
+N 4567 2054 M 4567 2073 I K 
+N 4593 2054 M 4567 2054 I K 
+N 4555 2041 M 4555 1930 I K 
+N 4580 1878 M 4580 1884 I K 
+N 4584 1878 M 4580 1878 I K 
+N 4584 1884 M 4584 1878 I K 
+N 4580 1884 M 4584 1884 I K 
+N 4592 1878 M 4592 1884 I K 
+N 4595 1878 M 4592 1878 I K 
+N 4595 1884 M 4595 1878 I K 
+N 4592 1884 M 4595 1884 I K 
+N 4598 1894 M 4598 1913 I K 
+N 4556 1919 M 4556 1918 4555 1918 4554 1918 -c 4553 1918 4553 1918 4553 1919 -c 4553 1920 4553 1921 4554 1921 -c 4555 1921 4556 1920 4556 1919 -c C 
+K 
+N 4579 1913 M 4579 1894 I K 
+N 4553 1913 M 4579 1913 I K 
+N 4553 1894 M 4553 1913 I K 
+N 4579 1894 M 4553 1894 I K 
+N 4576 1821 M 4576 1819 4574 1818 4572 1818 -c 4570 1818 4569 1819 4569 1821 -c 4569 1823 4570 1825 4572 1825 -c 4574 1825 4576 1823 4576 1821 -c C 
+K 
+N 4566 1862 M 4566 1817 I K 
+N 4609 1862 M 4566 1862 I K 
+N 4609 1817 M 4609 1862 I K 
+N 4566 1817 M 4609 1817 I K 
+N 4533 1983 M 4533 1971 I K 
+N 4527 1983 M 4533 1983 I K 
+N 4527 1971 M 4527 1983 I K 
+N 4533 1971 M 4527 1971 I K 
+N 4543 1980 M 4543 1974 I K 
+N 4540 1980 M 4543 1980 I K 
+N 4540 1974 M 4540 1980 I K 
+N 4543 1974 M 4540 1974 I K 
+N 4537 1655 M 4537 1632 4518 1613 4494 1613 -c 4471 1613 4452 1632 4452 1655 -c 4452 1678 4471 1698 4494 1698 -c 4518 1698 4537 1678 4537 1655 -c C 
+K 
+N 4391 1878 M 4398 1871 I K 
+N 4114 1878 M 4391 1878 I K 
+N 4398 1871 M 4398 1828 I K 
+N 4391 1821 M 4114 1821 I K 
+N 4398 1828 M 4391 1821 I K 
+N 4257 1637 M 4274 1637 I K 
+N 4257 1628 M 4257 1637 I K 
+N 4274 1637 M 4274 1628 I K 
+N 4265 1637 M 4265 1629 I K 
+N 4273 1633 M 4265 1637 I K 
+N 4237 1657 M 4257 1657 I K 
+N 4257 1647 M 4237 1647 I K 
+N 4257 1657 M 4257 1647 I K 
+N 4274 1628 M 4257 1628 I K 
+N 4265 1629 M 4273 1633 I K 
+N 4237 1647 M 4237 1657 I K 
+N 4182 2289 M 4188 2283 I K 
+N 4103 2289 M 4182 2289 I K 
+N 4174 2244 M 4174 2258 I 4176 2255 I K 
+N 4176 2244 M 4172 2244 I K 
+N 4188 2283 M 4188 2266 I K 
+N 4182 2261 M 4103 2261 I K 
+N 4182 2261 M 4188 2266 I K 
+N 4103 2261 M 4103 2289 I K 
+N 4114 1821 M 4114 1878 I K 
+N 3989 1892 M 3982 1892 I K 
+N 3989 1895 M 3989 1892 I K 
+N 3982 1895 M 3989 1895 I K 
+N 3982 1892 M 3982 1895 I K 
+N 3989 1906 M 3982 1906 I K 
+N 3989 1909 M 3989 1906 I K 
+N 3982 1909 M 3989 1909 I K 
+N 3982 1906 M 3982 1909 I K 
+N 4847 1600 M 4847 2371 I K 
+N 4847 2371 M 3908 2371 I K 
+N 3908 1600 M 4847 1600 I K 
+N 3908 2371 M 3908 1600 I K 
+LH
+(%%[Page: 1]%%) = 
+%%PageTrailer
+
+%%Trailer
+%%BoundingBox: 0 0 612 792
+%%DocumentNeededResources: 
+%%DocumentSuppliedResources: 
+%%+ procset Pscript_WinNT_ErrorHandler 5.0 0
+%%+ procset Pscript_FatalError 5.0 0
+%%+ procset Pscript_Win_Basic 5.0 0
+%%+ procset Pscript_Win_Utils_L2 5.0 0
+%%+ procset Pscript_Win_GdiObject 5.0 0
+%%+ procset Pscript_Win_GdiObject_L3 5.0 0
+Pscript_WinNT_Incr dup /terminate get exec
+ehsave restore
+%%Pages: 1
+(%%[LastPage]%%) = 
+%%EOF
+

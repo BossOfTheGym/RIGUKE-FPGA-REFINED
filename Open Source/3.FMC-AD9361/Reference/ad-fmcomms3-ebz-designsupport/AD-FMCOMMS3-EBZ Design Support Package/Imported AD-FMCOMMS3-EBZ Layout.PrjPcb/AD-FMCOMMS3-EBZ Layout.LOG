@@ -1,0 +1,89 @@
+Importer Log Report
+Project : AD-FMCOMMS3-EBZ Layout.PrjPcb
+
+Section : Document - D:\RIGUKE\3.FMC-AD9361\Reference\ad-fmcomms3-ebz-designsupport\AD-FMCOMMS3-EBZ Design Support Package\AD-FMCOMMS3-EBZ Layout.brd
+    Section : Load Messages
+        File Version: Allegro V16.6
+
+        Warning : Added new obj type - TRIANGLE_1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13347 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13348 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13349 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13350 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13351 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13352 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13353 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13354 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13355 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13356 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13357 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13358 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13359 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13360 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13361 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13362 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13363 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13364 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13365 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13366 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13367 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13368 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13369 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13370 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13371 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13372 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13373 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13374 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13375 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13376 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13377 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13378 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13379 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13380 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13381 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13382 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13383 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13384 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13385 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13386 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13387 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13388 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13389 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13390 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13391 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13392 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13393 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13394 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13395 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13396 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13397 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13398 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13399 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13400 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13401 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13402 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13403 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13404 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13405 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13406 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13407 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13408 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13409 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13410 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13411 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13412 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13413 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13414 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13415 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13416 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13417 1
+        Warning : Missing PinName or PinNumber values in Package Geometry view. Record:13418 1
+    EndSection
+
+    Section : Import Messages
+        Warning : CONSTRAINT REGION is translated as Mechanical 1 layer lines/arcs.
+        Warning : CONSTRAINT REGION is translated as Mechanical 1 layer lines/arcs.
+        Warning : CONSTRAINT REGION is translated as Mechanical 1 layer lines/arcs.
+        Warning : CONSTRAINT REGION is translated as Mechanical 1 layer lines/arcs.
+    EndSection
+EndSection

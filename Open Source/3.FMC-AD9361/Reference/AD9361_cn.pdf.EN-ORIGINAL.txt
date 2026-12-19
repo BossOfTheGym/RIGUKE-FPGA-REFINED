@@ -1,0 +1,16 @@
+This file is an official Chinese translation by Analog Devices, Inc. (ADI).
+Its content is NOT translated; the original Chinese PDF is kept unchanged.
+
+Title (English): AD9361 RF Agile Transceiver (data sheet)
+Chinese document: AD9361 data sheet, Rev. D (38 PDF pages, footer numbering "Page x of 36"; PDF created 2013-12-12,
+  modified 2021-08-25; original file name 'AD9361_cn.pdf'). Its revision history lists 2013-09 Rev. C (initial version)
+  and 2013-11 Rev. C to Rev. D. Its cover states that ADI Chinese data sheets are translations of the English data
+  sheets and that the latest English data sheet from ADI should be consulted to confirm the exact wording.
+
+English version in this folder: none.
+
+Official English original: VERIFIED
+  https://www.analog.com/media/en/technical-documentation/data-sheets/AD9361.pdf
+  (current: Rev. G, 39 pages, 2024-03 - three revisions NEWER than the source of this translation (Rev. D))
+  Checked 2026-12-11: URL fetched over HTTPS (HTTP 200, application/pdf); title and revision read from page 1
+  of the downloaded PDF ("Data Sheet / AD9361 / RF Agile Transceiver", "Rev. G").

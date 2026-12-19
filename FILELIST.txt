@@ -3326,7 +3326,266 @@
 15.JH-FH9009/test/Screen_0002.png	92894	d060cff51c0421f5a70b7428b2a847ed6e8423ee1a3df1e27226442f6df97ff2
 15.JH-FH9009/test/adrv9009 6g.png	92424	557b132dc4d52c5255822ad6731083349a6db637e541c8c8b33531d98648b70a
 15.JH-FH9009/test/e18e200270d6efef686a0adae0123040.png	213096	0478296937de71a4563485a3bda2d1aa5fe00b7dc566777859d64d3bf385a38b
+# Open Source block added 2026-12-19
+Open Source/12.FL1010/RK-FL1010 V1.0 Dimension Drawing.pdf	309248	1c36983b08dd268af4118ccdbbb09c1416e90b1e07e4b411b4189d6abc2ec346
+Open Source/12.FL1010/RK-FL1010 V1.0 Reference Designators.pdf	371412	f882c272d6278f3a09498e84003f1a81670a8e7c281121b818901e60be4ce29c
+Open Source/12.FL1010/RK-FL1010 V1.0 Schematic.orig.pdf	253292	efa6cd4b04a946aaf7b3466394c65f55616f8a8b3c5dc8d055285fe8ba1690d1
+Open Source/12.FL1010/RK-FL1010 V1.0 Schematic.pdf	203913	16c5d2a9362663f907de5143dd8496d9afdbf504260587712e1236299f49271c
+Open Source/12.FL1010/RK-FL1010 V1.0.DWG	179715	5d1e41670fb64e42260547f7fa27137695ff05e6c63c8ac405b38ce5a59e757e
+Open Source/12.FL1010/RK-FL1010 V1.0.DWG.NOTE.md	1375	8d66d642dcec2e81c8c95621f26d0dc48c0b43dfd70a23018c5e13c588d98987
+Open Source/12.FL1010/RK-FL1010 V1.0.en.dxf	964972	0ba15e04bb34da60e3f911bba7465cb3bc1fad753fc91f5578a259b0d202357e
+Open Source/12.FL1010/V1.0.zip	29871809	d7672763d3884b31c500e64b53eebb02f20db7efaba3776ed411a8cd5bc1efe1
+Open Source/12.FL1010/V1.0.zip.NOTES.md	4049	f9aa82f8db93e851853fb96f9214029e38cd97cd60a0fd3830f405b3e21f089a
+Open Source/12.FL1010/XCZU15EG.zip	555516	ce1f6bbb13c2b2d8bd72030ea1e50ab56a2f6414b889d1482db63e2e41c15540
+Open Source/13.FL4322/V0.1/FL4322 V0.1.PcbDoc	14468096	26c810059a19a7f6217d21ecd5cfcbd515942a1b66055576d5b48cb6d1d08d90
+Open Source/13.FL4322/V0.1/FL4322 V0.1.PrjPCB	57723	2df780f6006b2ea0099f53e8338de266d725c072346346f85d5755e920b1f1b6
+Open Source/13.FL4322/V0.1/FL4322 V0.1.PrjPCB.NOTES.md	5254	dad9589f8dc5fecdd8d142c006193d198164ee7c5a70b5dbcf5086e32bc0952f
+Open Source/13.FL4322/V0.1/FL4322 V0.1.orig.pdf	579972	cbabe863f56c42e35539bcad197e4d29f9eae4fe831ee5d7cbc6f8ef3725a3c9
+Open Source/13.FL4322/V0.1/FL4322 V0.1.pdf	453917	d690b0387985ce4755e32ce2e3b48c645e49072fbb639fdab64e8a2c3c4fa847
+Open Source/13.FL4322/V0.1/FL4322V0.html	1790249	e38524c29d1678bb20df035bd5abe0c99738443aaa25c10505484f618b6fa03f
+Open Source/13.FL4322/V0.1/PAGE01 FMC.SchDoc	250880	794b0f3ffce6bec7c52e2785ae8f3306bc2603aa45a6b84ed95e35781bfaf32b
+Open Source/13.FL4322/V0.1/PAGE02 ADDA.SchDoc	549888	90a8c538f6f41e20e50ff3978bc1caa4bafd1feabd9ee81d12a42bd108a0e800
+Open Source/13.FL4322/V0.1/PAGE03 PLL.SchDoc	364032	c85d2315d858c542013093f4e3f3058db9c5b2ba4aaf5a023f4078e088702012
+Open Source/13.FL4322/V0.1/PAGE04 POW.SchDoc	270336	cbca13d36e9dbca0914336bfa3f3ac243995fa1f747b14f9fd3b845de780ac89
+Open Source/13.FL4322/V0.1/Specs not tested, basic functions work, layer stackup is in the gerber, prototyped by Huaqiu.txt	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Open Source/13.FL4322/V0.1/gerber_FL4322 V0.1.zip	533341	083e1a13e16b8a9cd119fc49b3d2230c4f4d7c78a38d0d38ebfe544418d2860a
+Open Source/13.FL4322/V0.1/gerber_FL4322 V0.1.zip.NOTES.md	2637	5713e57df57aee979f16a63b5384575c01818a375114c6cb954130f1f848e4b9
+Open Source/13.FL4322/demo/fmcadda_9643_9122_sinewave_demo_for_zu19eg_fmc2.zip	2280467	4551da8782b3ef850c0cb9b7e00bc284adc83c57a347be7ad42340adebb795c7
+Open Source/13.FL4322/demo/fmcadda_9643_9122_sinewave_demo_for_zu19eg_fmc2.zip.NOTES.md	1471	5fbd53bea82c68e901080bd17cf7c9f6f27277568c5159d59047a6a5475c3a3c
+Open Source/2.JTAG-HS3/JTAG-HS3 V0.2 Cloud Drive/DigilentFTDIConfig.exe	84480	3e3df938aafe029e86883fa440178bb883ac18dbbcccc7987040f62cb44d8483
+Open Source/2.JTAG-HS3/JTAG-HS3 V0.2 Cloud Drive/DigilentFTDIConfig.exe.NOTE.md	2267	75b852da37be550fd529d4703c08b43653d2f725505a9bfcf27457e9e7c1695e
+Open Source/2.JTAG-HS3/JTAG-HS3 V0.2 Cloud Drive/JTAG-HS3 V0.2 Reference Designators.pdf	109693	b42fc5cf44413a1af0570d76c41f544ba7958ac4694bad150af9d4f2a4842eb6
+Open Source/2.JTAG-HS3/JTAG-HS3 V0.2 Cloud Drive/JTAG-HS3 V0.2 Schematic.orig.pdf	244551	1eee7209d95e2cd0b88fc13bcf687acd528916db77a0ff4b039eab5432d6ef13
+Open Source/2.JTAG-HS3/JTAG-HS3 V0.2 Cloud Drive/JTAG-HS3 V0.2 Schematic.pdf	276360	54a5ae6d03859317bdb5199ae592bfec677398879c43427fac486acf447882fa
+Open Source/2.JTAG-HS3/JTAG-HS3 V0.2 Cloud Drive/Must Read.txt	474	c51eedcfebab1f34493320e5d9d41e967f34db278df54fe55c7562457293ef99
+Open Source/2.JTAG-HS3/SCH&PCB/JTAG-HS3 V0.2/JTAG-HS3 V0.2.PcbDoc	6382080	6083e66eead908cade565047cdb1a6043c0a425a4255c77e56976aaeef7bbd8d
+Open Source/2.JTAG-HS3/SCH&PCB/JTAG-HS3 V0.2/JTAG-HS3 V0.2.PrjPCB	63366	542416a4e196d45bb6f85b5506d1a55e31bab74738e063975fcf682c2df47c73
+Open Source/2.JTAG-HS3/SCH&PCB/JTAG-HS3 V0.2/JTAG-HS3 V0.2.PrjPCB.NOTES.md	3964	e0fcac93eae5ecffb63be2104918e7f07f3366689c08ada2ef5f8c5b974be778
+Open Source/2.JTAG-HS3/SCH&PCB/JTAG-HS3 V0.2/JTAG-HS3 V0.2.SchDoc	466432	8d6f93a84beba6b33d8e26d6302b6f551d377fce7876866b1abb19f15f406728
+Open Source/2.JTAG-HS3/SCH&PCB/JTAG-HS3 V0.2/JTAG-HS3 V0.2.orig.pdf	244551	412848b86e7e7398f72a09f94145dcfd0e3d6c4af872eaade50ba934a0ec5851
+Open Source/2.JTAG-HS3/SCH&PCB/JTAG-HS3 V0.2/JTAG-HS3 V0.2.pdf	276360	ecf3e8edcec856dc9c4c9a83897c3693c5d6bcad62fa04f608f72e08c179ee8f
+Open Source/3.FMC-AD9361/Process Information.orig.png	51205	3b526483fc39d22e97d7742d13a5d199c6d56761912ee6e7994cd0c34ab000f3
+Open Source/3.FMC-AD9361/Process Information.png	81670	8a3eba35b8ef2a95b81f590abf6fa726adc56fcb851512674a5ad5499c10fd62
+Open Source/3.FMC-AD9361/Reference/AD9361_cn.pdf	964659	291c79dd8c1267190f5057e9ac23bfb8cc7b3cf720fa95f1512f3e4903788d47
+Open Source/3.FMC-AD9361/Reference/AD9361_cn.pdf.EN-ORIGINAL.txt	1125	f837354dd524b91442d4bee93c33e64a8ead1613aeff88f020421ebbe1533e77
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/01_037515a.placement	17704	5c7bc3563afa2ec4be47ec55a2e0d3e2da94d29ffa6c0940802d48a6f6ab010c
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/art_param.txt	291	e298f5f6962bcd32ad805385c56ca494ea593e368ad6fb3a38a5681b8c6cfd72
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy1.art	300699	5730fe26076c61170b27ae5c7c1acc2b7b344bf58ec571c7ffe31ef2d49ca29c
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy1.pdf	48545	e60428310d62745c594a1ac51c392019c8812ce5e1bbbd26f30a55fef3cef239
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy1.plt	255073	1c89297a5852aa9c34d42e2e2eba521a5190003bb1f858ed0ef5f164b600d9ac
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy1.ps	227271	f677a068a6764c84873b92957fb6cc784f7c794216c8aae9f715a6a4fcfc65c4
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy2.art	133106	3755aca8392df6ebb0750b7a6ee51472a903640746027eb29e88dc4a90a84e2e
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy2.pdf	23888	4af552e14e9eb2a96abd2af03dfa5c29ffe47e5a3daf973843c17f2253830a8d
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy2.plt	114466	4e34dd10cbd0faeabc15a0cff099db330141f73ae8a205f2c13e37edabb169a2
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/assy2.ps	109958	11543bd4f057e46f9d48474da3152125d33bd473e13a7519837096777543b183
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/cds2f_08_037515a.cad	2744466	f0e5dda03a8b58c75221e3d952c01ff0ddd148ee963aa95d595d8314ea421c51
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/paste_prm.art	16668	bf1a9faa47c3e146a353035ecda5887f322d5fd7f1d15a0127f0c3ebce9727b5
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Assembly Files/paste_sec.art	13935	a53fdd905dda57e457ff0cc601243a16c0e8c8289f53de464bb12d4b9539af94
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Bill of Materials.csv	6981	5764375434c2cfa9d9013079484cb471fdb38c0a42cd15114f51879ca49a168a
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/08_037515a-ipc356.ipc	154078	3bad1239ec0cfedf60675618a34b5fad34b42aeeca297748dcaa4ff3f56ab4be
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/READ_ME.1	3096	0d97d28acd3e378847eab08a76c101a5e730637ac12a3d7366e1e51fa626f5cb
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/art_param.txt	291	e298f5f6962bcd32ad805385c56ca494ea593e368ad6fb3a38a5681b8c6cfd72
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/assy1.art	300699	5730fe26076c61170b27ae5c7c1acc2b7b344bf58ec571c7ffe31ef2d49ca29c
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/assy2.art	133106	3755aca8392df6ebb0750b7a6ee51472a903640746027eb29e88dc4a90a84e2e
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/fab1.art	620818	2dceb870e536081a5b60ce8091fb71400fe5d4ec61f9f41908402c08610c9642
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l10_secondary.art	71910	168d465655e5b3134bba8d6ba7061eb63a846156435571b36363e812656ebb47
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l1_primary.art	95586	f142bfad436e286885cde4d68055713b08fd5aba87818afa4ab6b0d8cbd9bf87
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l2_gnd.art	27587	a952d7a74d5818904b8b4b3b485b018d11ff5a36444eb7c6bca8c50eb18aedc0
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l3_pwr.art	42270	35f3e2751b32d217b3e18f77a3d993c7ec08e033667774fb0117d0389fb83f94
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l4_gnd.art	27837	c919ef08ac7e1c77608e4774c3bd89892635106c2c6e2b8a501dff802fb76e3f
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l5_sig.art	46560	7a661244d203fb0e18dfe0126dc419a98a5101c4ee744eb5315dd72485936a6a
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l6_sig.art	42645	6dd1faa98ec3e0a1a27754e0002c1b197ff3fbbe489cf8ff6d5ab916c0e39ec6
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l7_gnd.art	26905	4398b948efd74fd6d46c660d6b2ee455a8028ebc1863d38df477763f0ba78168
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l8_pwr.art	41451	473e5376bdf5bd71da39f4b7fa502e333661c2c9c33b26b5f7e722a75b0bdeba
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/l9_gnd.art	27086	7ab95ebe0977f16b135161fe6a525c72f8317dfb919af2bb38190037ca180e6d
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/mask_prm.art	19286	cdd3d7b00fe94db54db986cefc06b58502c0778d49363ac8a341bf42f7012d4e
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/mask_sec.art	21055	7929663ebf52bce98ba960ff5f15ecf64233b9a53494a359a3ae13ce51158854
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/nc_param.txt	757	67ada4108c1c167ee740de0cb02747eba20752e71acc6dab0c73acefb0110a6c
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/nc_tools_auto.txt	484	b090e3675bf40887d3c8eca115964737f80220c093d19e99f71608134aa938a6
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/ncdrill-1-10.drl	15665	30feb4dd22546d01a9323c72b0a07f6fa6f073b865b1a83a816adcc2632f43d8
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/ncdrill.log	3495	c6b9d1d5fbda0b8ec4d02c4a7775da97a7af6d1abfec37787bbee83b803fa601
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/paste_prm.art	16668	bf1a9faa47c3e146a353035ecda5887f322d5fd7f1d15a0127f0c3ebce9727b5
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/paste_sec.art	13935	a53fdd905dda57e457ff0cc601243a16c0e8c8289f53de464bb12d4b9539af94
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/photo.log	37999	9d623f87e0e1225ae038144e21c7ddc6edf7123394f80399e04c1c6e6ecd4dfd
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/silk_prm.art	190762	3a1c33af0e38f144b3b8205eab892ee5f4494b0028ee66983bf70466d77d1291
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Fabrication Files/silk_sec.art	153640	fbefc12560815e6f41a00269bbaece7e264a54557160162cd36f9be00fd2b70b
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Layout.brd	2927972	03f1785b9db5f0b30992544476b66a32f7de34d96261a1a9abb35f0a354c81f5
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ Schematic.pdf	496861	91acea2d6302c6d517c3e1dd6ef531abb215d47dc81e55f13a1c317c8a3fbf57
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ User Guide.url	156	4c0dd9843bb1e6d5726fbaf3e9243f8cb88909be8bf266e0c1541642ecef98bf
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/AD-FMCOMMS3-EBZ.url	126	e8ad218aeddad103c4f52ed474a89ba22f47f731ccee81c388261e21cba1b4a0
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Component Product Pages/AD7291.url	117	aa8fa7cc196e030e38ae9011bebda7e5d57d21e7fd7b96110e44e722bf667477
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Component Product Pages/AD9361.url	117	fb9c599383db4690fb2c66083717008c04ff3923daa7a93a9a8c7d7ee1732e01
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Component Product Pages/ADP1755.url	118	11e6f98c49b5c8666b2a62356510a69680cb5b84a96164b2d272581eb3d2b204
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Component Product Pages/ADP2164.url	118	81cab5bd86530cf5377b2e3f70e4d592ed6633d5f2033744e379bfb468ebc97d
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/AD-FMCOMMS3-EBZ Layout.LOG	7663	a15acd8d2683487f9c5aaeda2d5a2b63e3a48e68955e72566c886b1769b40c3e
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/AD-FMCOMMS3-EBZ Layout.PcbDoc	5830656	a0bc9c958e8567477c61e466995d14cd6cd95c3850672b86477fc863c80f528f
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/AD-FMCOMMS3-EBZ Layout.PrjPcb	36771	77a55362f12c7943c209de6efff1bf5087e2d020c2b3a927942402ebeb03367e
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/History/AD-FMCOMMS3-EBZ Layout.~(1).PcbDoc.Zip	168	a700eae93c733dccb470d0d6bc73426292b9756e696dcad6918bd61588eec1f4
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/History/AD-FMCOMMS3-EBZ Layout.~(1).PrjPcb.Zip	168	4bce079a16b03556c91ffe4724fb6d7c724fd95e851167869fa1025854f21f58
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/History/AD-FMCOMMS3-EBZ Layout.~(2).PcbDoc.Zip	25490	b27236c758c87d481a474b28e1876e0940c455474a68d25a583782db7bebba7f
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/History/AD-FMCOMMS3-EBZ Layout.~(2).PrjPcb.Zip	4777	ba452322fd433243828442a384e9ea83e839badef433cd524fb87e9e5bedf34a
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/History/AD-FMCOMMS3-EBZ Layout.~(3).PcbDoc.Zip	321922	577a53f41e8821f6483ccad91238bb1544a93936886162663015c63828b89119
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/Imported AD-FMCOMMS3-EBZ Layout.PrjPcb/History/AD-FMCOMMS3-EBZ Layout.~(3).PrjPcb.Zip	4777	afe126f55ada35d29fc931f2f287f4e1883915e14265936727d73c99adc51fa5
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/allegro.jrl	7697	18aa3fa73d6bc6814ccd10684972570428c305270456703edf0fb826071484b9
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport/AD-FMCOMMS3-EBZ Design Support Package/allegro.jrl,1	2348	08e138ca1db78e13f8acea9298973f28bbb11868ac7ccbcf12d95d487be86717
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms3-ebz-designsupport.zip.DEDUPE.md	269	02ae98bf1f49dbf2491692c6904242121b4e3fec4036e7f1e2b008b49e90e935
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Assembly Files/01-038176-01-c.pdf	333092	753b5419041de322e4ee7b19658aae18ddf5b52ae4f29c9dded854cc3fb04914
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Assembly Files/01_038176c.placement	44082	bc786ac5391fccb2953b785c49e8aaf30ccd5dd6b4b4cfefc7fbfd10fb62fbc9
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Assembly Files/art_param.txt	291	4d696c5e2aa062bfa4f61c7295b7dae4ce9d100952bb3a52c06b05ccbed0fae0
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Assembly Files/cds2f_08_038176c.cad	6950413	80744e6fee4111d15c64c124cea687db42526d76c9cdd1b2947b2406ddd00fdb
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Assembly Files/paste_prm.art	32474	c0d149ca6a701df21bab1638383271249bc2834eda866e173a271843a7e82aec
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Assembly Files/paste_sec.art	23039	72c22a4a464c9df4adcbaf4ec627d2ea704efe88762043fc0fb95f99c01dee53
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Bill of Materials.csv	12869	7bc8e04427ddf309cf5432cab6fa8c1af76fab7cd057ad3b35e6277c8cbba732
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/08_038176c-ipc356.ipc	320784	45e78c59c8f1f346b4c417f019fb2e6d1cda0d566357b4c206fd864eb250d246
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/09-038176-01-c.pdf	292213	919c7a2169c68e0d51ca438513ce3b2e78991003d70e60cdeda9ef93ee4fdc15
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/Read_Me.1	2170	5e1b85ad6b2d65f0adc44b249b44943451153573aebe4f260b552cb4101eaa33
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/art_param.txt	291	4d696c5e2aa062bfa4f61c7295b7dae4ce9d100952bb3a52c06b05ccbed0fae0
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/assy1.art	619554	001d9e981ee84bc847dc9fdf14f46a3cb680bd6ef5093ad9351f57f1040a7117
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/assy2.art	279675	a4c4f901307d36d413cc2320f68795b510c6918ff8736c0ca29a925890847192
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/fab1.art	240097	93a4230dea3b70268b3e7354f061fb1d0feda3ee120b4a1393319b4ef6a44f3d
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/fab2.art	488152	90ed77a1be3ed2c5858026f114de9dd2b11e463f23e142d488a327a26d09312e
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l10_secondary.art	200036	a210649b5dd563e95a6ccb4df91d8528952cb712c3dd3056142f9c36708391db
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l1_primary.art	239001	f25e8f37f4fbdb7cb07e3411e47fb6d41ef55af5922cc307e8cd04d3f157b355
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l2_gnd.art	52262	56f7f9d21d20f6091ddb27bbaa909785d0ba7357198bfe78ebecd57ab2357d1d
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l3_pwr.art	91044	856b22dc90256b8fff149290cbf843d0ae3d39430e6e071843cf422ac0204707
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l4_gnd.art	52160	00c98c909206fa9eb1ca03ef5285716cf899edb03de73fe92520eece49defa79
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l5_sig.art	96861	ffeba520c51bbd448f2270c0b79ca1cf3d8d7fc1d54bd24e58f44ec266bd5839
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l6_sig.art	95425	2dd955a4a828e6f2d5a3ca295f888b1e4aea2dcc133be2b3bb49bd194749e556
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l7_gnd.art	51777	6efd5b6aceb5b3a0de5d12fe850728f7c48490e684351de4aa7c587402e11649
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l8_pwr.art	86712	bed405c424eb06011248d5c92ae154a4f291c54d9a747c68d60d41062cbd6178
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/l9_gnd.art	52245	5ff23b3d040be5ad6371d2e217abbbb48f6a6f877ba721117308b13479ddbfb4
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/mask_prm.art	34721	51bb95938de9d2c1332e9d5ef625b996742ddb73da401f6e145584f1d6925169
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/mask_sec.art	26094	773ef6e6731a18206a86561ca8cb9350c3c39c11864b134bc60f5c5b0e541e82
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/nc_param.txt	1054	edc0e4b3f76f1d0905f7180806eb4f5df9fd80760d9be385a66db6a914cb1fe6
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/ncdrill-1-10.drl	33307	fd1f57fc959331e9e33c673633b143b71784450d78b65a4929d3e3fe7b995511
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/ncdrill.log	3366	986a15bbe35344c8a28d1eb853d1bc13781084eeae8a94eda476469a62eab194
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/paste_prm.art	32474	c0d149ca6a701df21bab1638383271249bc2834eda866e173a271843a7e82aec
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/paste_sec.art	23039	72c22a4a464c9df4adcbaf4ec627d2ea704efe88762043fc0fb95f99c01dee53
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/photo.log	47358	4dd3bff1b1ba3405d7ff7c51d3d868526ea20dc5eafba702dcdc1aca1989babd
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/silk_prm.art	544456	dd86d3b520eda1680050b74ac361b947be127c991458eaa0084e5cd10fbec575
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Fabrication Files/silk_sec.art	408458	4613fa1a6f73102fad13a1c33d07c217660ba623d659d33b50640637caa6cb7f
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Layout.brd	8555420	bb48483441d62b4bb15d2f2cb23b0b4f6725407892a55e6890bb8e532bf3e442
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ Schematic.pdf	1391863	cad915acefd5e76bbb5662de96410cd8bdf50ce2a32a0003e09bcc5990fb49a7
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ User Guide.url	156	4c3990dec486ccdfc831aecb0e0ab81323280d5c3fb241ef48ff502ef06e9925
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/AD-FMCOMMS5-EBZ.url	126	bb2008ad0e1fab49b1dc17aa535c5ae90084ab2671e08fd54a402cca806cd5ea
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/AD7291.url	117	aa8fa7cc196e030e38ae9011bebda7e5d57d21e7fd7b96110e44e722bf667477
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/AD9361.url	117	fb9c599383db4690fb2c66083717008c04ff3923daa7a93a9a8c7d7ee1732e01
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/ADCLK846.url	119	4a67ff823450f316ee99c4d89813c7210cbdaf640ca4637aa0476bd98f3750cb
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/ADF5355.url	118	e6e9b51a7d670dc718a28a90b835b52d14522f94f9e7fb753be386ab0b0af9b4
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/ADM7150.url	118	0dc4f8633206142e49296cdeb4fa1e1795166e21e6cafc78f49b5473c2707ad0
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/ADM7160.url	118	422c9abf2651ea61f7968ef3d4a161dc0232069ac4c61d646127b3f70202be47
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/ADP2370.url	118	8fda03a85b58ab8a5f5a22ef32e4c005f40b9a31db74069aa5bc3e3f055b86fc
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Component Product Pages/HMC744.url	117	8ebed7dc41ec9d58689eec232f6b9bf2a16352205e153620df9a21196b36c15d
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/AD-FMCOMMS5-EBZ Layout.LOG	12954	28d9e35c779ccc855bb6040b767b15f1edc199d51ec785d386d65968be857973
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/AD-FMCOMMS5-EBZ Layout.PcbDoc	12005888	736e3264c879609d0f87f63031479601625c4cc4c546080d225e709bf1497826
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/AD-FMCOMMS5-EBZ Layout.PrjPcb	36771	87e68854ff1063bbe22c4eeff3539d24d2d098e50d11c51be9e313b822c11033
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/History/AD-FMCOMMS5-EBZ Layout.~(1).PcbDoc.Zip	168	75fcee160f5ba5738300ab70181a71525ceb96ca9211a43d8a42679f4e92eefe
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/History/AD-FMCOMMS5-EBZ Layout.~(1).PrjPcb.Zip	168	705106c390c8c8773eafd30b4267885f3932835d3f5c3022d660f7ed97784dd6
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/History/AD-FMCOMMS5-EBZ Layout.~(2).PcbDoc.Zip	25510	bbec23eb0cd849689fa396f57a8bcb87eb76b27d64cb1c3d2d5b4a9b078c1691
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/History/AD-FMCOMMS5-EBZ Layout.~(2).PrjPcb.Zip	4777	4988d54b5d927cd393f2a5de1d8c273ac6103f8d75ee866c9954dbe818464fec
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/History/AD-FMCOMMS5-EBZ Layout.~(3).PcbDoc.Zip	686662	c5569057151af2cb978faa83b7c4078be9ee3276a407c1874ff5e60cacfadefa
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport/AD-FMCOMMS5-EBZ Design Support Package/Imported AD-FMCOMMS5-EBZ Layout.PrjPcb/History/AD-FMCOMMS5-EBZ Layout.~(3).PrjPcb.Zip	4777	093d8b5b9cb9ee4f047e2379fe60371f0903ff7509bf86822ffd9676c7c8d10b
+Open Source/3.FMC-AD9361/Reference/ad-fmcomms5-ebz-designsupport.zip.DEDUPE.md	269	0e092de9b3b85f9ccc63d164d036bdb76ee4afe33f54ca143a5391fe47e6e92b
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/README-FrontEnds.xml.txt	228	4e6a910a6a3f00b33c29a9c88527431ed7dac4bacb253ca804a7e347ba58ee9c
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/SDRSharp.PlutoSDR.dll	34304	f2c8be863c70d79983facd2854a65673e5786562df06b6bb92ec778978f75740
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/libad9361.dll	212480	1aaccc059927ad0326c0e240545df9b6083ac7b996099d04b85ce4d6cc27367a
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/libiio-sharp.dll	15872	0fba4817d2a04607d278d7bd79e3769a0c2c81b4553fe04851ad880a3a98b9af
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/libiio.dll	64000	014dbbbf35ee57cb2a8cdb06841a362bd32381411c89d4bc78c48e00290499a3
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/libserialport-0.dll	220646	be00db16d04fe0ecfaeef970a83ba51a48eb6d3cc7ccfa7feab624f0b811ed1a
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/libusb-1.0.dll	97280	23e95c12c0bb6d63a84c600298dcde9ca9ca959c5e397bff7ece0ed94a83c2ea
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/libxml2.dll	1101312	2c09bb412349de99d423b2848ce392473ca985a7c043fb66f8b5d920d6164196
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4/msvcr120.dll	970912	86e39b5995af0e042fcdaa85fe2aefd7c9ddc7ad65e6327bd5e7058bc3ab615f
+Open Source/3.FMC-AD9361/Reference/sdrsharp-plutosdr-0.5.4.NOTES.md	2128	5e91b18e405430a933f9e4cd950c43cd07b1abdae4a69fd817ecab75656b5b10
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/ADSBSpy.exe	89088	5e20ed8d1c9fc7f462aeb95e7c2c4f97c3d69d6160a6c29c189696a3bd29b088
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/AirspyCalibrate.exe	124416	bee8d1359fa8ac0dabe8554bce34bfe04c8169e60b0f2762252dee03bd744128
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/AstroSpy.exe	69632	16c4ed2125a445ebc991e986c37276d6fefa34b39dcbbc4701b53bcd4545e89d
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/AstroSpy.exe.config	675	c626f089f5eba08367a30556daf59343bcfcd0f61e06e4a2c51d33deaca1ac8d
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/BandPlan.xml	10585	e10ecf319c357b48536a42d78538202bc339354d1f7fa34cc08f52943b129afd
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/FrontEnds.xml	1023	17d912948eb5c0847080c6b67e2927fe8dc0da4f74e4efba1d25ed8c82e1a498
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/LICENSE.txt	2405	b576cfd3c0958850578116935bef35bbfcdc904c748bfad2e6a624fcdc23ff95
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/Plugins.xml	972	a2d09a019b5c26d08c6bf755d0f6778fa9a487330c8072f6fa61f0d238bff8d2
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/PortAudio.dll	81920	60e3990017dd011f14fb8df87da276a0014a35a2f8b2ac086db69254eaf64d40
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/README-FrontEnds.xml.txt	228	4e6a910a6a3f00b33c29a9c88527431ed7dac4bacb253ca804a7e347ba58ee9c
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.AfedriSDRNet.dll	19456	18727dfab18545572c84f198821723f60e19f420677ebecf747c2b609c021329
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.BandPlan.dll	18432	88df1d78b896897f61a44dfba1a21be10362d2e48bf59210b7c0e571262bc1bd
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.CollapsiblePanel.dll	18432	2b7e8b4284df1347be96c62caa42f111394782a1c2111d7d7120bf3501b2934e
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.Common.dll	12800	6358cac643a40b019ab6d9817c1a232a4e230e8a67fdbbabc422a01262714eee
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.DNR.dll	27136	2e38824fe9f2c2f340cff722a378a0b6e0b21200c37b8eae60c28f02dac7b0a0
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.Diagnostics.dll	14336	fb56b53776c89a84beefecb8e185f0ad271c836ecc284317c0781c22dded8ba6
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.FUNcube.dll	79360	4245481eac94037e6b22b9b75a081e3def7569b7ee694ecef957a48c33c35aad
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.FUNcubeProPlus.dll	31744	0c59fcc55d0a2fa02936aecee7a34f02b28a1c3f8393ad0e5768cbd49b9d57ad
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.FrequencyEdit.dll	23040	1c69d127d68f3ab7d6faee2ca5e033ad396a882135313f8cfa890a5f33d6e5ad
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.FrequencyManager.dll	38912	3918604d00556722989014cdfaeaf1ec3a67af6b1cef348b14cb8490ed4fcc3f
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.HackRF.dll	22528	6d9a7de06c91aa68e53d532631a9136eecfdfd845086b32dc08f64c88adf2db1
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.NoiseBlanker.dll	14336	8ac30adb5a5e33195fd8b2e73f0e39b56b897462d3b1c10fa0c4410b6ca46f53
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.PanView.dll	54784	6cd9e6c1c843aaea741022866d455774f80a4509315879f4f60fd69e72a44ae8
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.PlutoSDR.dll	34304	f2c8be863c70d79983facd2854a65673e5786562df06b6bb92ec778978f75740
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.RTLSDR.dll	28672	a9d511eef4f0e69fa93d1d17eecd4cc506b58d6c68f3fe7acbae227f8afceed1
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.RTLTCP.dll	16896	761c77d8074509e662fb0b0abf6f8e32f4b15f377b068ac6b5fe091cbb4cd24f
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.Radio.dll	100864	c0b5b27afc7485ad077dbe49090be92f0028e0dc3ace2931ddff3e7e86abe96f
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.SDRIP.dll	18944	7a34bf9af9ab70402f8b846d837c40150c15d29966e9c92349b5318d8c2d06b7
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.SDRIQ.dll	18432	a9a09376f7ab23d19acad07abb6271080682dd8cdb019ae1ea1c7cbad5fc948a
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.SoftRock.dll	6144	b609c0bbad70d356e8e91414bf83e7791f33921edd0af7f24f942f6e0a278d2d
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.WavRecorder.dll	24064	6cc4fb8415da453a049a79ab15a83de0d8cfeaaf5db38f82a37baee39bd55fce
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.ZoomFFT.dll	26624	508879c83542c26e52c466c6ad851f523a1530aa1c0ac2cf044c524716f92efe
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.exe	303104	2d3080b55bb996fc816370e541dec4dbc9b482107daba77eed12b2056c94dbe8
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SDRSharp.exe.Config	8785	5ed52b2e6540cc3749e008817939c30124eb92ab230b985249465079ad20c400
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SRDLL.dll	67584	07a58d969a096825549eb577444624de32b1451217c11fdb78e7fff11bfd670b
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SpectrumSpy.exe	73728	6d308b749ee82302ac59caf92afefd662b254b5a5926a55747f5f7c1ea2fb4e2
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/SpectrumSpy.exe.config	616	6c0b0095d61f67a8f4126530a48be9b2a9c7e18a9fcf8eb2c74f0db6f72bea8b
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/airspy.dll	86528	dfd607441c3cc97054df4d8ea25965096b861fa10da757fffb891f91da600b79
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/airspyhf.dll	141824	53d4c169d87d171469154f8be78f7698acf01bb7b3cb566aad36c41720e3c513
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/hackrf.dll	79360	7240867d1413a9be7a188e42ab48b728e3ddbca9f1d1b576f51b6731a4cbc4ce
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/httpget.exe	192512	480b6b1c0f39b6376406e3f6d0d4f96f7d1636132e11c453246db9f715245d3b
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/install-rtlsdr.bat	499	0ec7d5227926efad2988e16ced2c0a442d3d018dab91d130bea81319f1edb2d6
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/libad9361.dll	212480	1aaccc059927ad0326c0e240545df9b6083ac7b996099d04b85ce4d6cc27367a
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/libiio-sharp.dll	15872	0fba4817d2a04607d278d7bd79e3769a0c2c81b4553fe04851ad880a3a98b9af
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/libiio.dll	64000	014dbbbf35ee57cb2a8cdb06841a362bd32381411c89d4bc78c48e00290499a3
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/libserialport-0.dll	220646	be00db16d04fe0ecfaeef970a83ba51a48eb6d3cc7ccfa7feab624f0b811ed1a
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/libusb-1.0.dll	97280	23e95c12c0bb6d63a84c600298dcde9ca9ca959c5e397bff7ece0ed94a83c2ea
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/libxml2.dll	1101312	2c09bb412349de99d423b2848ce392473ca985a7c043fb66f8b5d920d6164196
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/modesparser.dll	75264	2d6e8042e3992c24386db115ee96b4b7a5c49f7b5825dd094e705555920986a8
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/msvcr100.dll	773968	8793353461826fbd48f25ea8b835be204b758ce7510db2af631b28850355bd18
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/msvcr120.dll	970912	86e39b5995af0e042fcdaa85fe2aefd7c9ddc7ad65e6327bd5e7058bc3ab615f
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/pthreadVCE2.dll	61952	497c7b66725ef64b3b590fd331fbdedf255691479ffb50598d54def9c61da551
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/sdriq.dll	13824	6ee409b5ef4375110eed81aa2161779524f78362dc1b85ab0746ec233d4d625a
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/shark.dll	173056	2ad5addd34d589a919cef7d93cb63b89e14122b5b61f143c4114bce0e4e665ec
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/spyserver.config	2616	9478d5f7316377e413f118b5e7e151c866ee76560f1520182f4360d1debabbb6
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/spyserver.exe	444416	8675662c53a0b41cc15efe3d6d3d9383961d3d2c3495d3d645eb5f06aeb2c305
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/spyserver_ping.exe	82432	b672189fb45f935a85b3148f06aec2236c78dcfb720851d5fe5801a6dc19445b
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin/unzip.exe	167936	05e78b7968d7de28386651cadd2d924898e92f1f98073d08687c91da609b8367
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin.NOTES.md	1967	c48daa0efa360906fd3560bfcfb8f014efec7c097a429d821bc0f0155740ca5b
+Open Source/3.FMC-AD9361/Reference/sdrsharp-x86-noskin.zip.DEDUPE.md	249	8fc4fefc4e12458a0e324e331c3d793cd051357173fd0aa3dc933fcad9008088
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/PAGE01-AD9361.SchDoc	589312	300ca8bc53349d778c5965cc83fd7df1f17438a6519099aff0968b3e5407b4eb
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/PAGE02-FMC.SchDoc	537600	33c0f838312887ce2aeb9426caf9dbb7b38b6f86a14989407b3cfffa3a6d6474
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/PAGE03-POW.SchDoc	262656	5843fedda52a2672cc3c52935bbdcadf0b4679805898390a428c9d02ebe1e34f
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/PnPout/RK-FMC-AD9361 V0.html	194603	04b89481a2903630a7cf102f80c9dc3e56e2b471b3788dac28d15f6e6c0c5eaf
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/RK-FMC-AD9361 V0.2.PcbDoc	11897856	984adc61a5d1c8dc8bb640380f7ff306d9636534b67e8ac330fcd735a89c39e5
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/RK-FMC-AD9361 V0.2.PcbLib	8271872	4ce3e6195378db13e3561fbc7f33d2ffe8e91f3fa06c865ea7cf8ad8172019c9
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/RK-FMC-AD9361 V0.2.PrjPCB	63647	9be0e8c1059caa88d7733d0dd1738594b0e60bcac86969c3ba1da5ce8e168688
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/RK-FMC-AD9361 V0.2.PrjPCB.NOTES.md	7210	a786293edd8b81e9416a7d3d5dbc3b633b624635b058ee4f6a92c1eb0c98ace3
+Open Source/3.FMC-AD9361/SCH&PCB/V0.2/gerber_RK-FMC-AD9361 V0.2.zip	266177	d0032c2ad2bc8ed2ff175da953c50d7291e7cd1f902bc68df192ed3e63e100a3
+Open Source/3.FMC-AD9361/Specs not tested, basic functions work, prototyped by JLC.txt	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Open Source/4.RK-FMC-SFP+/Process Information.orig.png	51205	3b526483fc39d22e97d7742d13a5d199c6d56761912ee6e7994cd0c34ab000f3
+Open Source/4.RK-FMC-SFP+/Process Information.png	81670	8a3eba35b8ef2a95b81f590abf6fa726adc56fcb851512674a5ad5499c10fd62
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/PAGE01-SFP+.SchDoc	498176	00a7e7ab2c983fd9938661796241dd433d99d91953aae618cb8e8378589aa883
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/PAGE02-FMC1.SchDoc	453632	6a848be45455ed78cae745076549507aad4245f5393fa18c99d9c2fecbdfc2b1
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/PAGE03-FMC2.SchDoc	482816	e63c0021def63f056f087b5d3411882b24570cefc8aff716daa1dec3ebd80388
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/RK-FMC-SFP+ V1.0.PcbDoc	5934592	8c76691a90e9f67cbb530e43c3e1ffb0c63c41d671890259e804a979d2ef737f
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/RK-FMC-SFP+ V1.0.PrjPCB	63200	2e6616275f7159a70cc61e99c24276304ced79064cf92e7f250625a0c00588fb
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/RK-FMC-SFP+ V1.0.PrjPCB.NOTES.md	4503	46c0b371aadafc671f98e23e39218f2621bb4298a576b43e94ddb26ce3f636de
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/RK-FMC-SFP+ V1.0.PrjPCBStructure	273	c092d93896dba8b53a5b68517878fbf00df30c94301df6559eec0c20247a8e51
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V1.0/RK-FMC-SFP+.PcbLib	3079168	f7e52ebc0ccadf91c39a12ae361c03fcaca56237e4e30298a60c1153a4adb94d
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/PAGE01-SFP+.SchDoc	498176	87e195eb9b2aa2ca2f0fa9c1f87524b87da0cb5020b5b9218483e72a260d0968
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/PAGE02-FMC1.SchDoc	402944	897c0793c686579f0c7d54e79ddd0562f1be6a63c8222d445dd5e693733aeb07
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/PAGE03-FMC2.SchDoc	598528	1418a4dd822e5b55e37c5e1f9bb4406a559f3d8111cc3a1c984f2837ede29e9a
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/RK-FMC-SFP+ V2.0.PcbDoc	5962240	286c1999a777db315143bba6b469b96ef3f8ed649f9bb7563e9b9b2085fe2524
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/RK-FMC-SFP+ V2.0.PrjPCB	63573	607102a633f957c7a04455cfa16e55d867040b50c10792d48382976d8426e798
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/RK-FMC-SFP+ V2.0.PrjPCB.NOTES.md	4565	9be866a40e2631a10a22f9362f3fbbc41d8802497b5ddaa4a3ecd31461a1fb5a
+Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/RK-FMC-SFP+.PcbLib	3079168	f7e52ebc0ccadf91c39a12ae361c03fcaca56237e4e30298a60c1153a4adb94d
+Open Source/4.RK-FMC-SFP+/The two versions use FMC DP0-3 and DP4-7 respectively, not a version upgrade.txt	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Open Source/REFINED_NOTES.md	3035	735a47dd1cb5829b97ed3801b48f3e3c8f00942e887a3507dac3ebe603014964
 # root block added 2026-12-04
 BAIDU.txt	99	e99a93380fe54d553eb48e08ee4da8d786449746e1a1a289b056bda4cc8bb829
-README.md	3715	b9a6cd7a1e70d4aacace344bc002e57b98f71e8b81ddfd2fb946388a67adac74
+README.md	3859	eaf068964a0889b8bd9c68fbb75844bcc8182e5ce9fee11c49aa15abe2e6749c
 IMPORTANT - MX25U51245GZ4I00 flash boards - do not use Vivado 2023.2 or later.txt	223	3b3e9f9e41a3b69f24ba75a5c120f592c36b1b578ff7397e5b33dcf53241ba6f
