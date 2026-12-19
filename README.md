@@ -23,8 +23,9 @@ Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Viva
 | `9.RK-XCKU5P-F Dev Board Materials` | RK-XCKU5P-F (Kintex UltraScale+ XCKU5P) development board: user manual, hardware docs, demo sources, tutorials, factory image |
 | `10.FL3014` | RK-FL3014 FMC module (Cypress CYUSB3014 / FX3 USB 3.0): hardware docs, product spec, development guide, sources |
 | `11.FH1159` | RK-FH1159 FMC module: hardware docs, development guide, sources |
+| `15.JH-FH9009` | JH-FH9009 FMC module (ADRV9009 transceiver): hardware docs, FPGA and no-OS projects, PetaLinux BSPs and firmware for three boards. Stock ADI sources are replaced by links and patches. |
 
-Other boards of the vendor share (XCZU15EG, XCZU19EG, other modules, open-source boards)
+Other boards of the vendor share (XCZU15EG, XCZU19EG, open-source boards)
 are not localized yet.
 
 ## Conventions
