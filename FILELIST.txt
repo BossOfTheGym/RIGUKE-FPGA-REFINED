@@ -1,4 +1,4 @@
-# FPGA-REFINED file list (path, bytes, sha256); section blocks; generated 2026-11-24, zip and REFINED_NOTES.md lines updated 2026-12-04
+# FPGA-REFINED file list (path, bytes, sha256); section blocks; generated 2026-12-21
 # 1.RK-XCZU15EG block added 2026-12-21
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p10_img1.png	92538	9be385353aadab5ba02c16e5098fd6921b22910d2a416f0e6f2f6cc701ae2ebf
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img1.png	86966	b13f396a30c6ede53ee7b1617976c46801a22f71dc6072f2db3fab3729b2f1bf
@@ -5025,7 +5025,56 @@ Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/RK-FMC-SFP+ V2.0.PrjPCB.NOTES.md	4565
 Open Source/4.RK-FMC-SFP+/RK-FMC-SFP+ V2.0/RK-FMC-SFP+.PcbLib	3079168	f7e52ebc0ccadf91c39a12ae361c03fcaca56237e4e30298a60c1153a4adb94d
 Open Source/4.RK-FMC-SFP+/The two versions use FMC DP0-3 and DP4-7 respectively, not a version upgrade.txt	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
 Open Source/REFINED_NOTES.md	3035	735a47dd1cb5829b97ed3801b48f3e3c8f00942e887a3507dac3ebe603014964
+# Software Installers block generated 2026-12-21
+Software Installers/CH341SER.EXE	658240	74d12019023390d27739625773005ecccf1bc6c4547e0c46088e86665e519524
+Software Installers/CH341SER.EXE.NOTE.md	195	45d25d6bfa38b82d7d866bab5114664065455b1cac530ed00ce9bacc3663f1b3
+Software Installers/JTAG FT2232HQ Driver/CDM212364_Setup.exe	2264632	835dd64b199190d20dc37c0cadeb064b7eaaaef271703781b2b259b7085437a4
+Software Installers/JTAG FT2232HQ Driver/CDM212364_Setup.exe.NOTE.md	149	642489d21a6749c859dd4492910bfb1c2ec2e0818efe7732a1baaf5f6cd5f641
+Software Installers/MobaXterm_Installer_v24.0.zip	42162609	f9de0ab4edc1048169186dbef6b7a74714f9ab23291cd9e0555af530d964ef07
+Software Installers/NetAssist.exe	540160	63fe391f07eaf011e2ddbd7b1f6fc846185ee3bf9ef03504856e5755913a927e
+Software Installers/NetAssist.exe.NOTE.md	253	57b14bf94ebc438be103c75d7a704ca8f9ee020472988a56da958e0ad1a38bef
+Software Installers/README.md	1655	cd9ea2a93be4e99d8c45301040fb0d2a292dd9f71494fe74077f48e2ee529c58
+Software Installers/UartAssist.exe	631808	2633c3adf2d6344004d7d09623fe8484a5a859d313e696b8c8e082b465135902
+Software Installers/UartAssist.exe.NOTE.md	218	ac2c32d81137e3d9d43c4ef4300d93fd253ae887908cf3fd94f7ebf5a6982fa8
+Software Installers/VMware Workstation 17.6/855354 VMware-workstation-full-17.0.0/NOTE.md	232	1b007edfa52fbb90981bf8cd9d2057a7fbb89cd74b8334aa31141a54384b81c8
+Software Installers/VMware Workstation 17.6/855354 VMware-workstation-full-17.0.0/VMware-workstation-full-17.0.2-21581411.exe.DOWNLOAD.md	842	760d1d38bdbe74826a6d386126362d6f04bea6735b21eaf39fb3b8671c18cdfc
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.0-24238078-Linux/VMware-Workstation-Full-17.6.0-24238078.x86_64.bundle.DOWNLOAD.md	848	d570cf4aaf750ab4bcdde5f4e318f9eb7fb73c8ed827773973cf2d05e7bed516
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.0-24238078-Linux/VMware-Workstation-Full-17.6.0-24238078.x86_64.bundle.sha256.txt	120	9991b93ee22719404b694a74c80041e33595212cc650c7c4eb5753ff18c06e3a
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.1-24319023-Linux/VMware-Workstation-Full-17.6.1-24319023.x86_64.bundle.DOWNLOAD.md	848	237ac894e07ab56b402a86b28c95ada473c387d1d2e0b499a5680882027ebafe
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.1-24319023-Linux/VMware-Workstation-Full-17.6.1-24319023.x86_64.bundle.sha256.txt	120	1a7617d0f9b7b32af0678c8c7778f503955687f46dd486365e055a54c6211379
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.2-24409262-Linux/VMware-Workstation-Full-17.6.2-24409262.x86_64.bundle.DOWNLOAD.md	848	0b0bb2c229f38d04ad703c8110a465bf6326245e64a436dd70a330fbcb944b1c
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.2-24409262-Linux/VMware-Workstation-Full-17.6.2-24409262.x86_64.bundle.sha256.txt	141	df632c5d233d0e6b2bd0febf82a9952f160de0977461e75fc4acefa4bc605696
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.3-24583834-Linux/VMware-Workstation-Full-17.6.3-24583834.x86_64.bundle.DOWNLOAD.md	848	3dbe3801fcfcbd618b3753814249a1bc78a9cf813201c9034951fac522e1d63d
+Software Installers/VMware Workstation 17.6/VMware-Workstation-Full-17.6.3-24583834-Linux/VMware-Workstation-Full-17.6.3-24583834.x86_64.bundle.sha256	120	4155029db996d413e7056a10157b2b93a1deb564258e9e0ff8591a8473f21e63
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.0-24238078-Windows/VMware-workstation-full-17.6.0-24238078.exe.DOWNLOAD.md	842	a4d43cb9187ca7c4e1026258303b0ffa7113ac251dd26219809131be5deda32d
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.0-24238078-Windows/VMware-workstation-full-17.6.0-24238078.exe.sha256.txt	110	f5d7407647aedefa4322f53386dc563ae8a12cae6454efbe37f850798a866d66
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.1-24319023-Windows/VMware-workstation-full-17.6.1-24319023.exe.DOWNLOAD.md	842	430a9ba7dec42fb70a27e75363a93d1b8cec73c71141746f86ff395fd326c550
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.1-24319023-Windows/VMware-workstation-full-17.6.1-24319023.exe.sha256.txt	110	f48dc47767e4422a630c7748750744c54ea364171e06cc3b1426a1a64483f9b1
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.2-24409262-Windows/VMware-workstation-full-17.6.2-24409262.exe.DOWNLOAD.md	842	008db9476a770a5927e351dd5d96fb80eeb30061b5d330b8222ab2a6d35fe3ec
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.2-24409262-Windows/VMware-workstation-full-17.6.2-24409262.exe.sha256.txt	131	ddc25c3dbcc0c3e698af38926146cc94402f6c8b87af0c01b10217172b3d5f99
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.3-24583834-Windows/VMware-workstation-full-17.6.3-24583834.exe.DOWNLOAD.md	842	e42e97ba8f5ca85c0cd62b76b1d4448fd418871a2d0c8f7fff1afcbdeb671754
+Software Installers/VMware Workstation 17.6/VMware-workstation-full-17.6.3-24583834-Windows/VMware-workstation-full-17.6.3-24583834.exe.sha256	110	60fd27664c93c1d0bea05d1653d9be723e42459555706925a7f58e864d5b492e
+Software Installers/WaveToMem.exe	95232	e8ccbbab558456c60e8d7db08511cc610d549c5ad715b121cac5b46f6540dba4
+Software Installers/WaveToMem.exe.NOTE.md	278	4b1eefde43b192830a20143ed89ad21da1a2b10527976784d27040c0664b175b
+Software Installers/Z7 ZU+ Development Environment Setup 2023.1.pdf.DEDUPE.md	449	b2628b5da7a16fb0667fea884484b05bd2d585bd4c8f053d88f80a2d37e14dfd
+Software Installers/imageUSB.exe	1179712	3c4730d06fa04738b20f282230a54f66810cead99e6b7bce41f312a06c615312
+Software Installers/imageUSB.exe.NOTE.md	211	2f509b737392c92acea3ef2c2315b7d80538e093f293ea84d539266c746f86ad
+Software Installers/iperf-3.1.3-win64.zip	1345051	76841927e0e09f3fe97a3d8138a4e933e2a38b7b7a0e1d96eb0282d97421c3c4
+Software Installers/petalinux-v2023.1-05012318-installer.run.DOWNLOAD.md	682	7a92cf9b1cdd7e59967a3b37b971d81fba98cd9ad55fe9c544af06b58da4a9ca
+Software Installers/plnx-env-setup.sh	6097	54e833997af9fb29404642af190b1737ba80024639d75d7c52f1d806f8cf9cd3
+Software Installers/qt-opensource-linux-x64-5.12.12.run.DOWNLOAD.md	699	211c0b88ff1ae4be9d209e0a8163b544acdadaf85c1abc16b420f95475f41bb3
+Software Installers/ubuntu-22.04.4-desktop-amd64.iso.DOWNLOAD.md	673	ef0498b38a4188eb281dfde21133fe036276866614d26dabba3a7ac46cd42312
+Software Installers/vivado/Except for the RK-XCZU15EG-F development board, which uses vivado 2020.2, all others use 2023.1.txt	0	e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+Software Installers/vivado/VERY-ILLEGAL.MD	80	3f85c00eb025004e70ad1711a461dafe3494671e9f9552025710284cc645bbf4
+Software Installers/vivado/Xilinx_Unified_2020.1_0602_1208.tar.gz.DOWNLOAD.md	999	d988c8b5b396cf8b18ad0dc927f8e5fc2197cf6d6fdcfc3539477d1933c230ba
+Software Installers/vivado/Xilinx_Unified_2020.2_1118_1232.tar.gz.DOWNLOAD.md	999	b66f565c0d9a0452abe05dcfdca6641fe2bca285f0d247a4aaaae7b30b138ce6
+Software Installers/vivado/Xilinx_Unified_2022.2_1014_8888.tar.gz.DOWNLOAD.md	999	95156bc7601edcd0a3d73d149002b121e580e3c2f2e5dd9edbafd3ef4372eae4
+Software Installers/vivado/Xilinx_Unified_2023.1_0507_1903.tar.gz.DOWNLOAD.md	1000	41eca07c02d8ded3449c025261db0c78afd2e0b9c029769bcdca5bf586678271
+Software Installers/vivado/Xilinx_Vitis_2019.2_1106_2127.tar.gz.DOWNLOAD.md	1000	8fe74382ed2f43b236bf57c4790eb9c4ea73b0c18f1b3363a8bc708cb568edbe
+Software Installers/vivado/Xilinx_Vivado_SDK_2018.3_1207_2324.tar.gz.DOWNLOAD.md	988	35b4da72eef1a3a9ffc58e48f9a32ee26dc3c9c69c0c478259177e1fd1ae3ef3
+Software Installers/vivado/very-illegal.lic	26429	b6524ede15f7896cd4198d2e89c7f782b733083d5c4d36071c5e7e2278a6e45c
+Software Installers/y2k22_patch-1.2.zip	3988	d81a9c6df103763247c4182509094d4e3155f101fb7d8475662a9fd6f789d2aa
 # root block added 2026-12-04
 BAIDU.txt	99	e99a93380fe54d553eb48e08ee4da8d786449746e1a1a289b056bda4cc8bb829
-README.md	4347	4f6929715ac66d7febb62d1bf92244fc2213516f98b0283b94f3194c2d424d43
+README.md	4533	2988f0b4bcfb0c0573e4f35fbbc77907f842168db92b458649438ecac499ea5e
 IMPORTANT - MX25U51245GZ4I00 flash boards - do not use Vivado 2023.2 or later.txt	223	3b3e9f9e41a3b69f24ba75a5c120f592c36b1b578ff7397e5b33dcf53241ba6f

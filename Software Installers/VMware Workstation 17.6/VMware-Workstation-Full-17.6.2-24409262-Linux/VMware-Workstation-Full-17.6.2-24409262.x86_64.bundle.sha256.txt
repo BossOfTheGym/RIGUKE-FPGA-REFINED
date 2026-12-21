@@ -1,0 +1,2 @@
+15536dfc5afbbcf42daec10b1d9d1d6da3ca27da478938defc9c558064ff09f7  VMware-Workstation-Full-17.6.2-24409262.x86_64.bundle
+# https://sysin.org/

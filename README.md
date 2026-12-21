@@ -26,6 +26,7 @@ Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Viva
 | `10.FL3014` | RK-FL3014 FMC module (Cypress CYUSB3014 / FX3 USB 3.0): hardware docs, product spec, development guide, sources |
 | `11.FH1159` | RK-FH1159 FMC module: hardware docs, development guide, sources |
 | `15.JH-FH9009` | JH-FH9009 FMC module (ADRV9009 transceiver): hardware docs, FPGA and no-OS projects, PetaLinux BSPs and firmware for three boards. Stock ADI sources are replaced by links and patches. |
+| `Software Installers` | Small Windows utilities, drivers and scripts of the vendor. The large installers (Vivado, PetaLinux, Ubuntu, Qt, VMware) are documented by DOWNLOAD.md notes. |
 | `Open Source` | Open-source boards: JTAG-HS3 adapter and the FMC modules AD9361, SFP+, FL1010 and FL4322, with Altium projects, gerber files and test projects. |
 
 ## Conventions

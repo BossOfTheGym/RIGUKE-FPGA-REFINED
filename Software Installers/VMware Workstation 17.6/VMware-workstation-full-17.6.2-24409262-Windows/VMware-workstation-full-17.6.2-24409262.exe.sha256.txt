@@ -1,0 +1,2 @@
+5e556b7fc1bd27775143eea930cac68760a1b5dc9b4c089d3fc664cd8439645b  VMware-workstation-full-17.6.2-24409262.exe
+# https://sysin.org/
