@@ -1,0 +1,11 @@
+This file is the official Chinese edition published by Analog Devices, Inc..
+Its content is not translated. The original Chinese PDF is kept unchanged.
+
+Title (English): AD9523 low jitter clock generator with 14 LVPECL/LVDS/HSTL/29 LVCMOS outputs (data sheet)
+Chinese document: AD9523, Rev. A (56 pages, PDF created 2011-03-30)
+
+Official English original: NOT VERIFIED (the server did not answer an automated request on 2026-12-20)
+  https://www.analog.com/media/en/technical-documentation/data-sheets/AD9523.pdf
+
+Note: the board uses the AD9523-1. This data sheet is for the AD9523 (VCO range 3.6 GHz to 4.0 GHz). The AD9523-1 has its own data sheet:
+  https://www.analog.com/media/en/technical-documentation/data-sheets/AD9523-1.pdf (not verified either)

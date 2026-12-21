@@ -1,0 +1,10 @@
+This file is the official Chinese edition published by Texas Instruments.
+Its content is not translated. The original Chinese PDF is kept unchanged.
+
+Title (English): TPS22920L ultra-low on-resistance, 4-A load switch with controlled turn-on (datasheet)
+Chinese document: ZHCSBF5A, August 2013 (22 pages). It covers the TPS22920L only.
+
+Official English original: VERIFIED
+  https://www.ti.com/lit/ds/symlink/tps22920.pdf
+  SLVSAY8D, June 2011, revised January 2016 (28 pages). This is the TPS22920 datasheet, a different document number from the one behind the Chinese edition (SLVSBT9).
+  Checked 2026-12-20: URL fetched over HTTPS (HTTP 200). Document number and revision read from the downloaded PDF.

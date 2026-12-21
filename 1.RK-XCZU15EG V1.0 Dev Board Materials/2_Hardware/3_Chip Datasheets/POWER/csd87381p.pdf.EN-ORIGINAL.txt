@@ -1,0 +1,10 @@
+This file is the official Chinese edition published by Texas Instruments.
+Its content is not translated. The original Chinese PDF is kept unchanged.
+
+Title (English): CSD87381P synchronous buck NexFET power block II (datasheet)
+Chinese document: ZHCSAY2F, March 2013, revised March 2015 (25 pages)
+
+Official English original: VERIFIED
+  https://www.ti.com/lit/ds/symlink/csd87381p.pdf
+  SLPS405F, March 2013, revised March 2015 (25 pages). Same revision letter (F) as the Chinese edition.
+  Checked 2026-12-20: URL fetched over HTTPS (HTTP 200). Document number and revision read from the downloaded PDF.

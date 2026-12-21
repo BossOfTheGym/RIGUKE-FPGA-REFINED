@@ -1,0 +1,10 @@
+This file is the official Chinese edition published by Texas Instruments.
+Its content is not translated. The original Chinese PDF is kept unchanged.
+
+Title (English): TPS748 1.5-A Low-Dropout Linear Regulator With Programmable Soft-Start (datasheet)
+Chinese document: ZHCSN49M, January 2007, revised April 2023 (47 pages)
+
+Official English original: VERIFIED
+  https://www.ti.com/lit/ds/symlink/tps74801.pdf
+  SBVS074N, January 2007, revised June 2024 (47 pages). One revision newer than the Chinese edition (M).
+  Checked 2026-12-20: URL fetched over HTTPS (HTTP 200). Document number and revision read from the downloaded PDF.

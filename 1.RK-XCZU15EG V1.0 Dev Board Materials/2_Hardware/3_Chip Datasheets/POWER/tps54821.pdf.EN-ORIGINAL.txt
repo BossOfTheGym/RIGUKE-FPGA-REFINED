@@ -1,0 +1,10 @@
+This file is the official Chinese edition published by Texas Instruments.
+Its content is not translated. The original Chinese PDF is kept unchanged.
+
+Title (English): TPS54821 synchronous step-down converter (datasheet)
+Chinese document: ZHCS485, October 2011 (36 pages)
+
+Official English original: VERIFIED
+  https://www.ti.com/lit/ds/symlink/tps54821.pdf
+  SLVSB14B, October 2011, revised February 2016 (42 pages). Newer than the source of the Chinese edition.
+  Checked 2026-12-20: URL fetched over HTTPS (HTTP 200). Document number and revision read from the downloaded PDF.

@@ -1,0 +1,10 @@
+This file is the official Chinese edition published by Texas Instruments.
+Its content is not translated. The original Chinese PDF is kept unchanged.
+
+Title (English): TPS650864 Configurable Multirail PMU for Xilinx MPSoCs and FPGAs (datasheet)
+Chinese document: ZHCSG44E, June 2017, revised December 2022 (129 pages)
+
+Official English original: VERIFIED
+  https://www.ti.com/lit/ds/symlink/tps650864.pdf
+  SWCS138G, June 2017, revised January 2025 (129 pages). Two revisions newer than the Chinese edition (E).
+  Checked 2026-12-20: URL fetched over HTTPS (HTTP 200). Document number and revision read from the downloaded PDF.
