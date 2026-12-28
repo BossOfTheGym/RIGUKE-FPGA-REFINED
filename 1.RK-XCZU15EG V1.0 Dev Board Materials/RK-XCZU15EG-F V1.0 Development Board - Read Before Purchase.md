@@ -48,29 +48,29 @@ Table: Document change log {#tbl-changelog}
 
 []{#p3}
 
-# I. Where to Buy {#ch-1}
+# 1 Where to Buy {#ch-1}
 
 [Taobao store link](https://do0wmb5hyeryeyw3ayvb8jm5nqfuz4b.taobao.com/search.htm?spm=a1z10.1-c.w5002-25238424481.1.36f85190jwvSHy&search=y)
 
-# II. After-Sales Service, Returns and Exchanges {#ch-2}
+# 2 After-Sales Service, Returns and Exchanges {#ch-2}
 
-1. Returns are accepted within 7 days without giving a reason (damage caused by the user excepted).
+1.  Returns are accepted within 7 days without giving a reason (damage caused by the user excepted).
 
-2. Warranty period: all components are covered by a two-year warranty, starting from the date the courier delivery
-   is signed for.
+2.  Warranty period: all components are covered by a two-year warranty, starting from the date the courier delivery
+    is signed for.
 
-3. The following cases are not covered by the warranty:
+3.  The following cases are not covered by the warranty:
 
-   A: Damage to the board caused by improper use, for example a short circuit on the board caused by excessive
-   voltage, or lifted pads and peeling copper traces caused by the user's own soldering.
+    a.  Damage to the board caused by improper use, for example a short circuit on the board caused by excessive
+        voltage, or lifted pads and peeling copper traces caused by the user's own soldering.
 
-   B: Damage to the board caused by improper day-to-day care, for example corrosion of the circuit board or cracks
-   in the substrate caused by improper storage.
+    b.  Damage to the board caused by improper day-to-day care, for example corrosion of the circuit board or cracks
+        in the substrate caused by improper storage.
 
-4. Paid repair is available for products outside the warranty period. Only the cost of component materials is
-   charged; shipping in both directions is paid entirely by the customer.
+4.  Paid repair is available for products outside the warranty period. Only the cost of component materials is
+    charged; shipping in both directions is paid entirely by the customer.
 
-# III. Salvaged Components Used on the Board {#ch-3}
+# 3 Salvaged Components Used on the Board {#ch-3}
 
 The salvaged components (removed from used equipment) are the XCZU15EG (FPGA) and the AD9523-1 (PLL). The metal lid
 of the XCZU15EG (FPGA) is in average cosmetic condition.

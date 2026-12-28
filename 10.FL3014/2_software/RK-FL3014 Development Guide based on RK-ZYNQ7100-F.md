@@ -2,21 +2,21 @@
 title: "RK-FL3014 Development Guide based on RK-ZYNQ7100-F"
 ---
 
-[]{#p1}
+```{=typst}
+#set figure(numbering: none)
+```
 
-**RK-FL3014 Development Guide based on RK-ZYNQ7100-F** (cover page)
+[]{#p1}
 
 
 []{#p2}
 
-```{=typst}
-#table(columns: 3,
-  table.cell(colspan: 3, align: center)[Document Change Log],
-  [Version], [Date], [Description],
-  [V0.1], [2024.11.30], [Initial release],
-  [V0.2], [2025.03.18], [Added a description of the `slfifosync` example project path in section 5.2],
-)
-```
+Table: Document Change Log {#tbl-changelog}
+
+| Version | Date | Description |
+|----|-----|------------------------|
+| V0.1 | 2024.11.30 | Initial release |
+| V0.2 | 2025.03.18 | Added a description of the `slfifosync` example project path in section 5.1 |
 
 
 []{#p3}
@@ -26,7 +26,7 @@ title: "RK-FL3014 Development Guide based on RK-ZYNQ7100-F"
 
 []{#p4}
 
-# I. Software Installation {#sec-software-install}
+# Chapter 1. Software Installation {#ch1}
 
 To develop with the Cypress 3014 we need to install the FX3_SDK software. Download the installer from the provided materials and unpack it; the result looks like this:
 
@@ -62,7 +62,7 @@ When the installation finishes, exit the installer:
 
 After the FX3_SDK platform is installed, two applications are automatically added to the desktop, as shown below:
 
-![Figure 9](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p6_img3.png>){#fig-9 width=37%}
+![Figure 1-1](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p6_img3.png>){#fig-1-1 width=37%}
 
 If only GPIF_II_Designer is present, find EZ_USB_Suite in the Start menu, open its file location, and create a shortcut:
 
@@ -114,13 +114,15 @@ This completes the software installation. Next we move on to the development and
 
 []{#p11}
 
-# II. Read/Write Loopback Test {#sec-loopback}
+# Chapter 2. Read/Write Loopback Test {#ch2}
 
-## 1. USB 3.0 Overview {#sec-usb3-overview}
+## 2.1 USB 3.0 Overview {#ch2-s1}
 
-### 1.1 History of USB {#sec-usb-history}
+### 2.1.1 History of USB {#ch2-s1-1}
 
-Background and development: USB 3.0 was officially released in November 2008 by the USB 3.0 Promoter Group, initiated by Intel and other companies, and consumer products started to appear on the market in 2010. It was created to meet the ever-growing demand for faster data transfer to and from external devices, driven by high-speed applications such as HD video and high-capacity storage devices. **Main features:**
+Background and development: USB 3.0 was officially released in November 2008 by the USB 3.0 Promoter Group, initiated by Intel and other companies, and consumer products started to appear on the market in 2010. It was created to meet the ever-growing demand for faster data transfer to and from external devices, driven by high-speed applications such as HD video and high-capacity storage devices.
+
+#### Main features {.unnumbered .unlisted}
 
 High-speed transfer: the maximum transfer bandwidth of USB 3.0 is 5.0 Gbps, i.e. 500 MB/s, and the actual transfer rate is about 3.2 Gbps. This is a significant improvement over the 480 Mbps of USB 2.0 -- theoretically about 10 times faster -- and greatly shortens data transfer times. For example, a USB 3.0 flash drive can transfer 1 GB of data to a host in 15 seconds, whereas USB 2.0 needs 43 seconds.
 
@@ -132,9 +134,9 @@ Better power management: standby, sleep and suspend states are supported, and an
 
 Improved device recognition: the host can recognize devices faster, and the USB 2.0 problem of not recognizing devices without a battery is solved; for example, a phone whose battery is dead can still be recognized by the host over USB 3.0 by slowly lowering the current.
 
-## 2. Cypress 3014 Overview {#sec-cypress3014-overview}
+## 2.2 Cypress 3014 Overview {#ch2-s2}
 
-### 2.1 Introduction {#sec-fx3-intro}
+### 2.2.1 Introduction {#ch2-s2-1}
 
 The Cypress EZ-USB FX3 is a next-generation USB 3.0 peripheral controller:
 
@@ -148,14 +150,9 @@ It has 512 KB of on-chip SRAM for storage.
 
 It has interfaces for connecting serial peripherals.
 
-Bundled tools and a software development kit help develop applications quickly. It is fully compliant with the USB 3.0 specification and backward compatible with USB 2.0,
+Bundled tools and a software development kit help develop applications quickly. It is fully compliant with the USB 3.0 specification and backward compatible with USB 2.0, []{#p12}and also complies with the Battery Charging specification and the USB 2.0 OTG specification.
 
-
-[]{#p12}
-
-and also complies with the Battery Charging specification and the USB 2.0 OTG specification.
-
-### 2.2 Internal Block Diagram {#sec-fx3-block-diagram}
+### 2.2.2 Internal Block Diagram {#ch2-s2-2}
 
 The FX3 mainly acts as a bridge between a controller (FPGA, MCU, CPU, etc.) and the USB interface. Specifically, parallel data produced by the CPU can be transferred to the FX3 over the GPIF II interface; inside the FX3 the data is packed into packets that follow the USB 3.0 protocol and sent out through the standard USB interface. This way developers can transfer data smoothly to a host with a USB 3.0 interface (such as a PC) using the UVC protocol, without having to study the low-level architecture of the USB 3.0 protocol.
 
@@ -163,7 +160,11 @@ Inside the FX3 there is an ARM9 core, together with 512 KB of on-chip SRAM for c
 
 ![](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p12_img1.png>){width=92%}
 
-### 2.3 Boot Configuration {#sec-boot-config}
+### 2.2.3 Boot Configuration {#ch2-s2-3}
+
+```{=typst}
+#block(breakable: false)[
+```
 
 Different boot modes can be selected with the DIP switch. Because the firmware is usually larger than 100 KB, and most EEPROMs are around 100-300 Kb, only the EEPROM boot mode is provided. The DIP switch settings for the boot modes are as follows:
 
@@ -172,16 +173,15 @@ Different boot modes can be selected with the DIP switch. Because the firmware i
 | USB | F | 1 | 1 |
 | SPI | 0 | F | 1 |
 
-### 2.4 GPIF_II Interface {#sec-gpif2}
+```{=typst}
+]
+```
 
-The GPIF_II interface is a high-performance general
+### 2.2.4 GPIF_II Interface {#ch2-s2-4}
 
+The GPIF_II interface is a high-performance general []{#p13}programmable interface integrated in the EZ-USB FX3 chip from Cypress. A detailed description follows.
 
-[]{#p13}
-
-programmable interface integrated in the EZ-USB FX3 chip from Cypress. A detailed description follows.
-
-Basic features
+#### Basic features {.unnumbered .unlisted}
 
 Programmable state machine: GPIF_II is a programmable state machine. It can be used to flexibly design many kinds of interfaces for connecting external devices, can act as master or slave in industry-standard or proprietary interfaces, and supports high-bandwidth parallel and serial interfaces.
 
@@ -191,26 +191,21 @@ High interface frequency: the interface frequency can reach up to 100 MHz, enabl
 
 Rich set of control pins: with a 32-bit data bus, 14 configurable control pins are supported, including strobe signals, enable signals and general-purpose I/O pins; with a 16-bit or 8-bit data bus, 16 configurable control pins are supported. All control pins can be configured as inputs, outputs or bidirectional pins, which increases the flexibility and versatility of the interface.
 
-Functions and applications
+#### Functions and applications {.unnumbered .unlisted}
 
 Data transfer: efficient data transfer between external devices and the FX3 chip. For example, an external processor or FPGA can perform single-cycle or burst accesses to the FIFO buffers inside the FX3 through the GPIF_II interface to read and write data.
 
-![Block diagram of FPGA-to-PC communication through the Cypress chip](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p13_img1.png>){#fig-fpga-pc width=92%}
+![Figure 2-1 Block diagram of FPGA-to-PC communication through the Cypress chip](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p13_img1.png>){#fig-2-1 width=92%}
 
 Connecting many kinds of external devices: various high-bandwidth external devices such as FPGAs, ASICs, image sensors and ADCs can be connected, which is widely used in data acquisition, industrial automation, medical imaging, video surveillance and other fields. For example, in a data acquisition system a sensor can quickly transfer the acquired data to the FX3 chip through the GPIF_II interface, and the FX3 chip then sends it to the PC over USB for processing.
 
 Implementing different interface protocols: by programming the configuration, many common interface protocols can be implemented, such as slave FIFO interfaces (both asynchronous and synchronous slave FIFO), SRAM interfaces and multiplexed address/data bus interfaces, meeting the interface requirements of different systems.
 
-Design and development
+#### Design and development {.unnumbered .unlisted}
 
 Graphical design tool: the FX3 SDK provides the GPIF_II Designer tool, which supports graphical development, makes interface design and state-machine programming easier for engineers, and reduces development difficulty and development time.
 
-Pin configuration and mapping: the interface pins must be configured and mapped properly to ensure that data, control and address signals are transferred correctly between the devices. For example, connect the GPIF_II control pins to the corresponding control
-
-
-[]{#p14}
-
-signals of the external device, and connect the data bus pins to the data lines.
+Pin configuration and mapping: the interface pins must be configured and mapped properly to ensure that data, control and address signals are transferred correctly between the devices. For example, connect the GPIF_II control pins to the corresponding control []{#p14}signals of the external device, and connect the data bus pins to the data lines.
 
 Timing design and control: precise timing design is the key to correct data transfer. Developers must design suitable read/write timing according to the specific application and the connected external device, so that data is transferred stably at specific moments such as the rising or falling clock edge, avoiding data conflicts and errors.
 
@@ -224,7 +219,7 @@ Next we go directly to the Slave_FIFO_Interface used by the 3014 module; the blo
 []{#p15}
 
 | Signal | Direction | Function |
-|---|---|---|
+|---|---|--------------|
 | SLCS# | Output | Cypress FIFO chip select; the 3014 FIFO can be read or written only while this signal is asserted; active low |
 | PKTEND# | Output | Enable for writing short packets and zero-length packets to the FIFO; active low |
 | FLAGA | Input | Empty/full flag of the FPGA-to-CYUSB3014 write FIFO |
@@ -238,26 +233,24 @@ Next we go directly to the Slave_FIFO_Interface used by the 3014 module; the blo
 | SLOE# | Output | Read/write enable: 0 = read FIFO, 1 = write FIFO |
 | PCLK | Output | FIFO clock |
 
-Synchronous FIFO read timing:
+#### Synchronous FIFO read timing {.unnumbered .unlisted}
 
 ![](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p15_img1.png>){width=92%}
 
-1. The FIFO address is stable and SLCS is asserted.
+1.  The FIFO address is stable and SLCS is asserted.
 
-2. SLOE is asserted. SLOE is only an output enable; its sole function is to drive the data bus.
+2.  SLOE is asserted. SLOE is only an output enable; its sole function is to drive the data bus.
 
-3. SLRD is asserted.
+3.  SLRD is asserted.
 
 
-[]{#p16}
-
-4. The FIFO pointer is updated on the rising edge of PCLK while SLRD is asserted. This starts the transfer of data from the newly addressed location to the data bus. After the tco propagation delay (measured from the rising edge of PCLK), the new data value is available. N is the first data value read from the FIFO. To keep the data on the FIFO data bus, SLOE must also be asserted at the same time.
+4.  []{#p16}The FIFO pointer is updated on the rising edge of PCLK while SLRD is asserted. This starts the transfer of data from the newly addressed location to the data bus. After the tco propagation delay (measured from the rising edge of PCLK), the new data value is available. N is the first data value read from the FIFO. To keep the data on the FIFO data bus, SLOE must also be asserted at the same time.
 
 The same sequence of events is shown for a burst read.
 
 Note: in burst mode, SLRD# and SLOE# remain asserted for the entire duration of the read. When SLOE# is asserted, the data bus is driven (with data from the previously addressed FIFO). On each subsequent rising edge of PCLK, while SLRD# is asserted, the FIFO pointer is incremented and the next data value is placed on the data bus.
 
-Synchronous FIFO write timing:
+#### Synchronous FIFO write timing {.unnumbered .unlisted}
 
 ![](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p16_img1.png>){width=92%}
 
@@ -266,17 +259,17 @@ Synchronous FIFO write timing:
 
 ![](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p17_img1.png>){width=56%}
 
-Synchronous slave FIFO write sequence description
+#### Synchronous slave FIFO write sequence description {.unnumbered .unlisted}
 
-1. The FIFO address is stable and the SLCS# signal is asserted.
+1.  The FIFO address is stable and the SLCS# signal is asserted.
 
-2. The external master / peripheral outputs the data onto the data bus.
+2.  The external master / peripheral outputs the data onto the data bus.
 
-3. SLWR# is asserted.
+3.  SLWR# is asserted.
 
-4. While SLWR# is asserted, data is written to the FIFO on the rising edge of PCLK and the FIFO pointer is incremented.
+4.  While SLWR# is asserted, data is written to the FIFO on the rising edge of PCLK and the FIFO pointer is incremented.
 
-5. The FIFO flag is updated after a delay of tWFLG from the rising clock edge.
+5.  The FIFO flag is updated after a delay of tWFLG from the rising clock edge.
 
 The same sequence of events is shown for a burst write.
 
@@ -288,7 +281,7 @@ Zero-length packets: by asserting only PKTEND# without asserting SLWR#, the exte
 
 Flag usage: the flag signals are monitored by the external processor for flow control. The flags are outputs of the EZ-USB FX3 and can be configured to show the empty / full / partial status of a dedicated thread or of the thread currently being addressed.
 
-Synchronous slave FIFO timing parameters:
+#### Synchronous slave FIFO timing parameters {.unnumbered .unlisted}
 
 
 []{#p18}
@@ -317,11 +310,11 @@ Synchronous slave FIFO timing parameters:
 
 Note: three-cycle latency from ADDR to DATA/FLAGS.
 
-## 3. Vivado Development {#sec-loopback-vivado}
+## 2.3 Vivado Development {#ch2-s3}
 
 In this section we implement the USB 3.0 read/write loopback speed test: first the data sent by the host PC application is written into a simple dual-port RAM, then the host application reads the data back out of the FIFO. Part of the code is shown below:
 
-**Top-level module:**
+### Top-level module {.unnumbered .unlisted}
 
 ```verilog
 assign pclk        = clk_100m_delay; //data-path (source-synchronous) clock, obtained by shifting the data clock by 180°
@@ -380,7 +373,7 @@ sync_signal #(
 );
 ```
 
-**Test data loopback module:**
+### Test data loopback module {.unnumbered .unlisted}
 
 Read data becomes valid (active low) on the second rising clock edge after the read request takes effect, so we define a read request counter `slrd_cnt`. Once valid data has been read, a write enable signal `wr_en` is generated, and data is written into the FIFO only while the buffer is not empty, so that the buffer is not read empty.
 
@@ -425,7 +418,7 @@ Read data becomes valid (active low) on the second rising clock edge after the r
  end
 ```
 
-**USB control module:**
+### USB control module {.unnumbered .unlisted}
 
 The slave FIFO is read and written by controlling the transitions of a state machine. From the transition conditions: when the read buffer is not empty, the machine enters the read-address state; once the read address has been set it goes to the read-data state, and when reading is finished it returns to the initial state. If the read buffer stays empty and the simple dual-port RAM inside the FPGA has received data sent by the host application, it goes to the write-slave-FIFO path: it first writes the address, waits for the address write to complete, and then enters the write-data state; when the slave FIFO is full or the data write is complete, it returns to the initial state.
 
@@ -612,7 +605,7 @@ begin
 end
 ```
 
-## 4. Board Test {#sec-loopback-board-test}
+## 2.4 Board Test {#ch2-s4}
 
 Send 8 bytes of data on bulk (0x01) for verification, then click receive on bulk (0x86); the looped-back data is correct. If the number of bytes written is not a multiple of 4, the returned data is padded with zeros to a multiple of 4.
 
@@ -626,9 +619,9 @@ Send 8 bytes of data on bulk (0x01) for verification, then click receive on bulk
 
 []{#p26}
 
-# III. USB 3.0 Download Speed Test {#sec-download-speed}
+# Chapter 3. USB 3.0 Download Speed Test {#ch3}
 
-## 1. Vivado Development {#sec-download-vivado}
+## 3.1 Vivado Development {#ch3-s1}
 
 This section implements the USB 3.0 download (host-to-FPGA) speed test. The code is fairly simple, so the comments are enough to follow it.
 
@@ -825,7 +818,7 @@ begin
 end
 ```
 
-## 2. Board Test {#sec-download-board-test}
+## 3.2 Board Test {#ch3-s2}
 
 After downloading the bitstream, open the Control Center and Streamer applications. Once the bitstream is loaded, select the receive buffer and click DATA IN; the received data is shown in the figure below.
 
@@ -846,9 +839,9 @@ Next, select the buffer and run the speed-test application: the receive rate is 
 
 []{#p32}
 
-# IV. USB 3.0 Upload Speed Test {#sec-upload-speed}
+# Chapter 4. USB 3.0 Upload Speed Test {#ch4}
 
-## 1. Vivado Development {#sec-upload-vivado}
+## 4.1 Vivado Development {#ch4-s1}
 
 ```verilog
 localparam P_IDLE    = 1 ,//initialization
@@ -1049,7 +1042,7 @@ begin
 end
 ```
 
-## 2. Board Test {#sec-upload-board-test}
+## 4.2 Board Test {#ch4-s2}
 
 In Control Center, select that buffer and send data. The ILA trigger condition is now met, and you can observe that the received data matches the data sent:
 
@@ -1067,13 +1060,13 @@ You can see that the data received by the host application is an incrementing se
 
 []{#p38}
 
-# V. USB 3.0 Firmware Design {#sec-firmware}
+# Chapter 5. USB 3.0 Firmware Design {#ch5}
 
-## 1. Configuring the GPIF\_II Interface {#sec-gpif-config}
+## 5.1 Configuring the GPIF\_II Interface {#ch5-s1}
 
 GPIF II Designer is a graphical tool from Cypress Semiconductor for configuring the GPIF II interface of the EZ-USB FX3 USB 3.0 device controller. A detailed introduction follows.
 
-**Main functions**
+### Main functions {.unnumbered .unlisted}
 
 Interface configuration: the GPIF II interface can be configured completely, including defining the I/O and control lines, selecting the bus width (e.g. 8, 16 or 32 bits), and setting the byte order, clocks and other parameters to meet different system requirements.
 
@@ -1081,7 +1074,7 @@ State machine design: an intuitive interface for designing the interface state m
 
 Timing simulation and verification: a timing simulation window lets users verify that the interface timing matches expectations, ensuring correct data transfer between devices and avoiding data errors or system failures caused by timing problems.
 
-**Features and advantages**
+### Features and advantages {.unnumbered .unlisted}
 
 Graphical interface: intuitive, simple to operate and easy to learn; even users without a deep professional background can master it quickly, which lowers the barrier to development.
 
@@ -1091,7 +1084,7 @@ Efficient development: a state-machine-based approach and a simple three-step de
 
 Code generation and integration: it generates C header files that integrate seamlessly with FX3 applications built on the FX3 API library, and it works with standard ARM tools, which makes further software development and system integration easier.
 
-**Application scenarios**
+### Application scenarios {.unnumbered .unlisted}
 
 Data acquisition and transfer: suitable for any system that needs high-speed data acquisition and transfer over USB 3.0, such as data acquisition equipment in industrial automation or signal acquisition modules in medical instruments; it enables fast, stable data transfer between processors such as FPGAs or ASICs and a PC.
 
@@ -1099,7 +1092,7 @@ Image processing and transfer: in machine vision, HD video capture and similar f
 
 Storage device control: it can be used to configure USB 3.0 storage controllers for efficient data exchange with storage media and application processors, in applications such as server virtualization and embedded storage.
 
-**Tutorial**
+### Tutorial {.unnumbered .unlisted}
 
 First, create a new folder in a fixed location to hold the configuration files.
 
@@ -1129,14 +1122,11 @@ The example window opens:
 
 The configuration parameters in detail:
 
-1. Select the peripherals supported by the FX3
-2. Byte order (endianness) of the transferred data
-3. Data bus width
-
-[]{#p41}
-
-4. FLAGA function configuration
-5. FLAGB function configuration
+1.  Select the peripherals supported by the FX3
+2.  Byte order (endianness) of the transferred data
+3.  Data bus width
+4.  []{#p41}FLAGA function configuration
+5.  FLAGB function configuration
 
 ![](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p41_img1.png>){width=35%}
 
@@ -1144,7 +1134,7 @@ Pins connecting the FX3 to the peripheral device:
 
 ![](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p41_img2.png>){width=92%}
 
-To configure more functions, the example has to be saved as an editable project, as follows: click File-\>Save Project As Editable:
+To configure more functions, the example has to be saved as an editable project, as follows: click File-&#8288;\>Save Project As Editable:
 
 
 []{#p42}
@@ -1227,7 +1217,7 @@ Next, find the official example slfifosync in the directory where the Cypress de
 
 ![](<RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p48_img1.png>){width=92%}
 
-## 2. Generating the Firmware Image {#sec-firmware-image}
+## 5.2 Generating the Firmware Image {#ch5-s2}
 
 Double-click the application and select our workspace:
 
@@ -1274,7 +1264,7 @@ When the build has finished, the generated firmware image can be found here:
 
 []{#p52}
 
-## 3. Flashing the Firmware {#sec-firmware-flash}
+## 5.3 Flashing the Firmware {#ch5-s3}
 
 We have now generated our image file. Next we need to program it into the flash, so that the firmware does not have to be loaded again at every power-up:
 

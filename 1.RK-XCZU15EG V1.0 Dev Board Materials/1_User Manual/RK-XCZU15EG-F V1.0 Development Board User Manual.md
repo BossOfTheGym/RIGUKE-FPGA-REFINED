@@ -55,7 +55,7 @@ this document (also available as PDF bookmarks).*
 
 []{#p5}
 
-# I. Development Board Overview {#ch-1}
+# Chapter 1. Development Board Overview {#ch-1}
 
 The RK-XCZU15EG-F V1.0 development board uses a Xilinx Zynq UltraScale+ MPSoC device, part number
 XCZU15EG-2FFVB1156I. Zynq UltraScale+ MPSoC is Xilinx's second-generation Zynq platform, integrating a powerful
@@ -71,7 +71,7 @@ RK-XCZU15EG-F V1.0 development board block diagram:
 
 []{#p6}
 
-## 1. Core Board {#s-1-1}
+## 1.1 Core Board {#s-1-1}
 
 The core board measures 85.09mm x 85.09mm (3350mil x 3350mil). Apart from BANK44 and the banks already used by the
 core board peripherals, all other banks are brought out. The traces between the chip and the connectors on the core
@@ -85,7 +85,7 @@ Core board block diagram:
 
 []{#p7}
 
-### 1.1 MPSOC {#s-1-1-1}
+### 1.1.1 MPSOC {#s-1-1-1}
 
 XCZU15EG resource overview:
 
@@ -93,7 +93,7 @@ XCZU15EG resource overview:
 
 **Note: the ZU15EG PL has no PCIE or SATA hard cores.**
 
-### 1.2 DDR4 {#s-1-1-2}
+### 1.1.2 DDR4 {#s-1-1-2}
 
 On the PS side, four DDR4 devices, part number **MT40A512M16LY-062E**, are attached via BANK504 at a data rate of
 2400Mbps, forming a 64-bit data bus with a capacity of 4GB.
@@ -101,7 +101,7 @@ On the PS side, four DDR4 devices, part number **MT40A512M16LY-062E**, are attac
 On the PL side, two DDR4 devices of the same type are attached via BANK64 and 65 at a data rate of 2400Mbps,
 forming a 32-bit data bus with a capacity of 2GB.
 
-### 1.3 QSPI {#s-1-1-3}
+### 1.1.3 QSPI {#s-1-1-3}
 
 The core board carries two QSPI FLASH devices, part number **MX25U51245GZ4I00**, 512Mb each, 1Gb in total. They
 are used in dual-device parallel mode, extended to 8 bits, at the 1.8V CMOS voltage standard.
@@ -113,7 +113,7 @@ images mainly include the FPGA bit file, the ARM application code and other user
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p8_img1.png>){width=80%}
 
-### 1.4 EMMC {#s-1-1-4}
+### 1.1.4 EMMC {#s-1-1-4}
 
 The core board carries one EMMC device connected to PS BANK500, part number **KLM8G1GETF-B041**, 8GB in total.
 It supports the HS-MMC interface of the JEDEC e-MMC V5.0 standard, with 1.8V or 3.3V I/O levels. The data width
@@ -122,7 +122,7 @@ between the eMMC FLASH and the XCZU15EG is 8 bits.
 Because eMMC FLASH has a large capacity and is non-volatile, in a ZYNQ system it can serve as the system's
 mass-storage device, for example to store ARM applications, system files and other user data files.
 
-### 1.5 I2C {#s-1-1-5}
+### 1.1.5 I2C {#s-1-1-5}
 
 The PS side brings out an I2C interface through MIO24 and 25 of BANK500 (1.8V). The core board carries a level
 translator chip that converts it to 3.3V levels; the interface is connected to the PMIC chip and brought out.
@@ -131,26 +131,26 @@ translator chip that converts it to 3.3V levels; the interface is connected to t
 
 []{#p9}
 
-### 1.6 Clocks {#s-1-1-6}
+### 1.1.6 Clocks {#s-1-1-6}
 
 The core board provides reference clocks for the PS system and for the PL logic, as well as the RTC real-time
 clock, so that the PS system and the PL logic can work independently.
 
-(1) A 32.768KHZ passive crystal serves as the clock input of the XCZU15EG RTC;
+1.  A 32.768KHZ passive crystal serves as the clock input of the XCZU15EG RTC;
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img1.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img1.png>){width=92%}
 
-(2) A 33.333MHZ active oscillator serves as the clock input of the XCZU15EG PS system;
+2.  A 33.333MHZ active oscillator serves as the clock input of the XCZU15EG PS system;
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img2.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img2.png>){width=92%}
 
-(3) The board provides a differential 200MHz PL system clock source, used as the reference clock of the DDR4
-controller. The oscillator output is connected to a global clock pin (MRCC) of PL BANK64; this global clock can
-drive the DDR4 controller and user logic inside the FPGA.
+3.  The board provides a differential 200MHz PL system clock source, used as the reference clock of the DDR4
+    controller. The oscillator output is connected to a global clock pin (MRCC) of PL BANK64; this global clock can
+    drive the DDR4 controller and user logic inside the FPGA.
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img3.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img3.png>){width=92%}
 
-### 1.7 Connectors {#s-1-1-7}
+### 1.1.7 Connectors {#s-1-1-7}
 
 The core board provides five high-speed expansion ports, connected to the carrier board through five 120-pin
 board-to-board connectors. The connectors are Panasonic **AXK5A2137YG**; the mating connector on the carrier board
@@ -160,7 +160,7 @@ brought out. For the connector pin definitions, refer to the schematic; for leng
 
 []{#p10}
 
-### 1.8 Power Supply {#s-1-1-8}
+### 1.1.8 Power Supply {#s-1-1-8}
 
 The core board is powered from +12V, supplied through the carrier board. On the core board, a **TPS543C20ARVFR**
 power regulator delivers 40A and provides the 0.85V core supply for the XCZU15EG PL VCCINT, and two LDOs
@@ -171,38 +171,36 @@ supplies required by the XCZU15EG. The block diagram of the TPS6508640 design is
 
 []{#p11}
 
-### 1.9 Other {#s-1-1-9}
+### 1.1.9 Other {#s-1-1-9}
 
-(1) LED: the core board has three PL-side LEDs (red, green and yellow) and one FPGA DONE indicator (white);
+1.  LED: the core board has three PL-side LEDs (red, green and yellow) and one FPGA DONE indicator (white);
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img1.png>){width=66%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img1.png>){width=66%}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img2.png>){width=62%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img2.png>){width=62%}
 
-(2) DIP switch: the core board has a DIP switch used to select the boot mode (only the boot modes in the red boxes
-below can be selected). **The ON side of the DIP switch is 0**;
+2.  DIP switch: the core board has a DIP switch used to select the boot mode (only the boot modes in the red boxes
+    below can be selected). **The ON side of the DIP switch is 0**;
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img3.jpg>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img3.jpg>){width=92%}
 
-[]{#p12}
+3.  []{#p12}JTAG: the core board has a reserved 1 x 6P, 2.54mm JTAG header at 3.3V levels;
 
-(3) JTAG: the core board has a reserved 1 x 6P, 2.54mm JTAG header at 3.3V levels;
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p12_img1.png>){width=56%}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p12_img1.png>){width=56%}
+4.  HD BANK voltage selection: the voltage of BANK47, 48, 49 and 50 can be set to 1.8V or 3.3V (default) by changing
+    where the ferrite beads are soldered on the core board. **When used with the RK-XCZU15EG-F V1.0 carrier board, only
+    the voltage of BANK47 and 48 may be changed; the other banks all stay at 3.3V to match the carrier board.**
 
-(4) HD BANK voltage selection: the voltage of BANK47, 48, 49 and 50 can be set to 1.8V or 3.3V (default) by changing
-where the ferrite beads are soldered on the core board. **When used with the RK-XCZU15EG-F V1.0 carrier board, only
-the voltage of BANK47 and 48 may be changed; the other banks all stay at 3.3V to match the carrier board.**
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p12_img2.jpg>){width=56%}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p12_img2.jpg>){width=56%}
+5.  Reset button: the core board has a reset button (K1) that resets the XCZU15EG chip.
 
-(5) Reset button: the core board has a reset button (K1) that resets the XCZU15EG chip.
-
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p12_img3.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p12_img3.png>){width=92%}
 
 []{#p13}
 
-### 1.10 Mechanical Drawing {#s-1-1-10}
+### 1.1.10 Mechanical Drawing {#s-1-1-10}
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p13_img1.png>){width=73%}
 
@@ -211,7 +209,7 @@ all 4 screw holes are 3.175mm (125mil) in diameter.
 
 []{#p14}
 
-## 2. Carrier Board {#s-1-2}
+## 1.2 Carrier Board {#s-1-2}
 
 The carrier board measures 178.562mm x 151.892mm (7030mil x 5980mil) and extends the core board with a rich set of
 peripheral interfaces, including USB3.0 x 4, SFP+ x 4, SATA x 4, M.2, DP, PS KEYx2&LEDx4, PS ETH, SDCARD, PS UART,
@@ -224,7 +222,7 @@ RK-XCZU15EG-F V1.0 development board block diagram:
 
 []{#p15}
 
-### 2.1 SFP+ {#s-1-2-1}
+### 1.2.1 SFP+ {#s-1-2-1}
 
 The carrier board has 4 optical ports; users can buy SFP optical modules (1.25G, 2.5G and 10G modules are available
 on the market) and plug them into these 4 ports for optical data communication. The 4 optical ports are connected to
@@ -238,7 +236,7 @@ clock of another frequency, such as 100MHZ or 125MHZ, configure the [AD9523-1](#
 
 []{#p16}
 
-### 2.2 SATA {#s-1-2-2}
+### 1.2.2 SATA {#s-1-2-2}
 
 The carrier board has 4 SATA ports, connected to the 4 RX/TX lanes of the GTH transceivers in XCZU15EG BANK128.
 **Because the XCZU15EG has no SATA hard core, no materials for the SATA interface are provided for now.**
@@ -247,7 +245,7 @@ The carrier board has 4 SATA ports, connected to the 4 RX/TX lanes of the GTH tr
 
 []{#p17}
 
-### 2.3 DP {#s-1-2-3}
+### 1.2.3 DP {#s-1-2-3}
 
 The carrier board has one DisplayPort output interface for video display. The interface supports the VESA
 DisplayPort V1.2a output standard, up to 4K x 2K\@30Fps output, and the Y-only, YCbCr444, YCbCr422, YCbCr420 and
@@ -264,7 +262,7 @@ cables on the market do not work with the XILINX DP interface.**
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p17_img2.png>){width=92%}
 
-### 2.4 LED {#s-1-2-4}
+### 1.2.4 LED {#s-1-2-4}
 
 2 PS-side LEDs (red/green, MIO31 and 41): can be used for system running and status indication;\
 2 PS-side LEDs (green, MIO26 and 35), 2 PL-side LEDs (green, B49\_L2);\
@@ -275,12 +273,12 @@ POW\_LED (green): carrier board 3.3V power status indicator.
 
 []{#p18}
 
-### 2.5 KEY {#s-1-2-5}
+### 1.2.5 KEY {#s-1-2-5}
 
 1 system reset button;\
 2 PS-side buttons (MIO34 and 40), 2 PL-side buttons (B49\_L1).
 
-### 2.6 USB3.0 {#s-1-2-6}
+### 1.2.6 USB3.0 {#s-1-2-6}
 
 The carrier board has 4 USB3.0 ports, supporting HOST mode, with data rates of up to 5.0Gb/s. USB3.0 is connected
 via the PIPE3 interface, and USB2.0 via the ULPI interface to an external USB3320 chip; **the clock is the 100M
@@ -290,7 +288,7 @@ USB2.0 data communication.
 The ports are flat USB connectors (USB Type A), so that users can connect several USB Slave peripherals at the same
 time (such as a USB mouse, keyboard or flash drive).
 
-### 2.7 Gigabit Ethernet {#s-1-2-7}
+### 1.2.7 Gigabit Ethernet {#s-1-2-7}
 
 The carrier board has 2 Gigabit Ethernet ports: one connected to the PS side and the other to the PL side. The
 REALTEK RTL8211F-CG Ethernet PHY chip provides network communication. The RTL8211F-CG supports 10/100/1000 Mbps
@@ -302,7 +300,7 @@ transfer rates and communicates with the MAC layer (GEM3) of the XCZU15EG system
 
 []{#p19}
 
-### 2.8 SDCARD {#s-1-2-8}
+### 1.2.8 SDCARD {#s-1-2-8}
 
 The carrier board has a Micro SD card slot giving the user access to SD card storage, used to store the XCZU15EG
 BOOT program, the Linux kernel, the file system and other user data files.
@@ -311,7 +309,7 @@ The SDIO signals are connected to XCZU15EG PS BANK501 through a TXS02612 level t
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p19_img1.jpg>){width=92%}
 
-### 2.9 DIP Switch {#s-1-2-9}
+### 1.2.9 DIP Switch {#s-1-2-9}
 
 The DIP switch on the carrier board has the same function as the one on the core board: it is used to select the
 boot mode (only the boot modes in the red boxes below can be selected). **The ON side of the DIP switch is 0.**
@@ -320,24 +318,24 @@ boot mode (only the boot modes in the red boxes below can be selected). **The ON
 
 []{#p20}
 
-### 2.10 CAN {#s-1-2-10}
+### 1.2.10 CAN {#s-1-2-10}
 
 The carrier board has 2 CAN interfaces, connected to BANK501. The CAN transceiver chip is the **SN65HVD230DR**,
 which provides CAN communication.
 
-### 2.11 RS485 {#s-1-2-11}
+### 1.2.11 RS485 {#s-1-2-11}
 
 The carrier board has 2 RS485 interfaces, connected to BANK49. The RS485 transceiver chip is the
 **SP3485EN-L/TR**, which provides RS485 communication.
 
-### 2.12 RTC Real-Time Clock {#s-1-2-12}
+### 1.2.12 RTC Real-Time Clock {#s-1-2-12}
 
 BAT1 on the carrier board is a 1.5V button cell (type LR44, 1.5V). When the system is powered off, the button
 cell keeps powering the RTC, so continuous time information is available.
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p20_img1.jpg>){width=70%}
 
-### 2.13 EEPROM {#s-1-2-13}
+### 1.2.13 EEPROM {#s-1-2-13}
 
 The carrier board carries one EEPROM, part number **AT24C256C-SSHL-T**, with a capacity of 256Kbit at address
 0x50, connected to the PS side over the I2C1 bus.
@@ -346,14 +344,14 @@ The carrier board carries one EEPROM, part number **AT24C256C-SSHL-T**, with a c
 
 []{#p21}
 
-### 2.14 JTAG {#s-1-2-14}
+### 1.2.14 JTAG {#s-1-2-14}
 
 The carrier board has a standard 2 x 5P JTAG header, used to download XCZU15EG programs or to program them into
 FLASH.
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p21_img1.png>){width=62%}
 
-### 2.15 UART {#s-1-2-15}
+### 1.2.15 UART {#s-1-2-15}
 
 The carrier board has 2 UART-to-USB interfaces, one connected to the PS side and one to the PL side. The converter
 chip is a **CH340K**, and the USB connector is TYPE-C; it can be connected to a PC USB port with a USB cable for
@@ -361,7 +359,7 @@ serial data communication.
 
 []{#p22}
 
-### 2.16 MIPI {#s-1-2-16}
+### 1.2.16 MIPI {#s-1-2-16}
 
 The carrier board has one MIPI camera interface, which can be used to connect a MIPI OV5640 camera module. The MIPI
 interface is a 15-pin FPC connector carrying 2 data LANEs and 1 clock pair, connected to differential IO pins of
@@ -369,7 +367,7 @@ BANK67; the other control signals are connected to the IO of BANK50.
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p22_img1.png>){width=92%}
 
-### 2.17 FMC HPC {#s-1-2-17}
+### 1.2.17 FMC HPC {#s-1-2-17}
 
 The carrier board has one standard FMC HPC expansion port, to which various FMC modules can be connected. The FMC
 port carries 36 differential IO pairs **(all length-matched)** and 8 GTH transceiver pairs **(intra-pair
@@ -381,7 +379,7 @@ pairs are connected to BANK228 and BANK229.
 
 []{#p23}
 
-### 2.18 M.2 {#s-1-2-18}
+### 1.2.18 M.2 {#s-1-2-18}
 
 The carrier board has one M.2 interface (PCIE 2.0 x1) for an M.2 SSD, with communication speeds of up to 6Gbps
 (sic: PCIe 2.0 x1 runs at 5 GT/s). The M.2 interface uses an M-key slot and supports only PCI-E, not SATA, so users
@@ -397,7 +395,7 @@ the PS in Vivado.*
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p23_img1.png>){width=92%}
 
-### 2.19 40PIN IO {#s-1-2-19}
+### 1.2.19 40PIN IO {#s-1-2-19}
 
 The carrier board has one reserved 40-pin expansion header with 2.54mm pitch **(ALINX-compatible)**, used to connect
 ALINX modules or the user's own peripheral circuits. The header carries 40 signals: one 5V supply, two 3.3V supplies,
@@ -410,7 +408,7 @@ selected by changing the ferrite beads on the core board)**.
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p24_img1.png>){width=92%}
 
-### 2.20 Fan {#s-1-2-20}
+### 1.2.20 Fan {#s-1-2-20}
 
 The custom heatsink of the core board has a fan with a 2P 2.54mm connector, controlled by an IO of BANK50; a high
 level turns it on **(this fan does not support PWM speed control; using PWM may damage the fan)**.
@@ -419,7 +417,7 @@ level turns it on **(this fan does not support PWM speed control; using PWM may 
 
 []{#p25}
 
-### 2.21 AD9523-1 {#s-1-2-21}
+### 1.2.21 AD9523-1 {#s-1-2-21}
 
 The carrier board has an **AD9523-1BCPZ** low-jitter clock generator that can output 14 single-ended or
 differential clocks, with an output frequency range of \<1 MHz to 1 GHz. The J7 jumper cap is used when configuring
@@ -453,7 +451,7 @@ For how to configure it, see the tutorial.
 
 []{#p26}
 
-### 2.22 Power Supply {#s-1-2-22}
+### 1.2.22 Power Supply {#s-1-2-22}
 
 The development board's input supply is 12V **(input range 10–14V)**, with a push button switch (SW1) to switch the
 power on and off. The carrier board has 2 power input ports in parallel **(do not connect both at the same time)**.
@@ -472,7 +470,7 @@ On the carrier board, TPS54821 regulators output 5V, 3.3V and 1.8V for the carri
 
 []{#p27}
 
-### 2.23 Mechanical Drawing {#s-1-2-23}
+### 1.2.23 Mechanical Drawing {#s-1-2-23}
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p27_img1.png>){width=86%}
 
@@ -481,11 +479,11 @@ all 8 screw holes are 3.175mm (125mil) in diameter.
 
 []{#p28}
 
-# II. Quick Start {#ch-2}
+# Chapter 2. Quick Start {#ch-2}
 
-## 1. Preparation {#s-2-1}
+## 2.1 Preparation {#s-2-1}
 
-### 1.1 Serial Port Tools {#s-2-1-1}
+### 2.1.1 Serial Port Tools {#s-2-1-1}
 
 MobaXterm download link:\
 [MobaXterm Xserver with SSH, telnet, RDP, VNC and X11 - Download (mobatek.net)](https://mobaxterm.mobatek.net/download.html)\
@@ -524,42 +522,40 @@ Table: Optional items {#tbl-optional}
 #pagebreak(weak: true)
 ```
 
-**Notes on purchasing accessories:**
+#### Notes on purchasing accessories {.unnumbered .unlisted}
 
-1. **NVMe SSD: Western Digital drives do not work at all. Brands known to work: Samsung, Great Wall (really
-   solid), Intel.**
+1.  **NVMe SSD: Western Digital drives do not work at all. Brands known to work: Samsung, Great Wall (really
+    solid), Intel.**
 
-2. **DP-to-HDMI cable: the cable below is known to work (but not in the VDMA MIPI camera display experiment).**
+2.  **DP-to-HDMI cable: the cable below is known to work (but not in the VDMA MIPI camera display experiment).**
 
-[]{#p29}
+    []{#p29}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p29_img1.jpg>){width=70%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p29_img1.jpg>){width=70%}
 
-### 1.2 Connecting the Board and Accessories {#s-2-1-2}
+### 2.1.2 Connecting the Board and Accessories {#s-2-1-2}
 
-1. Set the DIP switch for SD card boot **(DIP switch 4321 → 0101, i.e. down-up-down-up; the ON side is 0)**.
+1.  Set the DIP switch for SD card boot **(DIP switch 4321 → 0101, i.e. down-up-down-up; the ON side is 0)**.
 
-   ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p29_img2.jpg>){width=71%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p29_img2.jpg>){width=71%}
 
-[]{#p30}
+2.  []{#p30}Short the RS485 terminals as shown below, using Dupont wires or the supplied male connector; likewise for CAN.
 
-2. Short the RS485 terminals as shown below, using Dupont wires or the supplied male connector; likewise for CAN.
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p30_img1.jpg>){width=70%}
 
-   ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p30_img1.jpg>){width=70%}
+3.  Connect the other accessories as shown in the figure below **(note that the MIPI connector is top-contact)**.
 
-3. Connect the other accessories as shown in the figure below **(note that the MIPI connector is top-contact)**.
-
-   ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p30_img2.jpg>){width=70%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p30_img2.jpg>){width=70%}
 
 []{#p31}
 
-## 2. Flashing the Factory Image to the SD Card {#s-2-2}
+## 2.2 Flashing the Factory Image to the SD Card {#s-2-2}
 
-1. Connect the SD card to the PC with a card reader and format it as **FAT32**;
+1.  Connect the SD card to the PC with a card reader and format it as **FAT32**;
 
-2. Download and open the imageUSB.exe tool from the software installation package on the cloud drive;
+2.  Download and open the imageUSB.exe tool from the software installation package on the cloud drive;
 
-   ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p31_img1.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p31_img1.png>){width=92%}
 
 Flash the SD card image with the following steps:
 
@@ -574,82 +570,80 @@ check which device yours is:
 dd if=image_rk15eg.img of=/dev/sdb
 ```
 
-## 3. Booting the Factory Image {#s-2-3}
+## 2.3 Booting the Factory Image {#s-2-3}
 
-1. On the PC, open the MobaXterm serial tool for the PS UART, and open the serial assistant for the PL UART.
+1.  On the PC, open the MobaXterm serial tool for the PS UART, and open the serial assistant for the PL UART.
 
-2. Insert the flashed SD card, press the power switch, and boot the factory image.
+2.  Insert the flashed SD card, press the power switch, and boot the factory image.
 
-3. When the command line appears and the DP display shows the test program, booting is complete.
+3.  When the command line appears and the DP display shows the test program, booting is complete.
 
-   ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p32_img1.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p32_img1.png>){width=92%}
 
-   ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p32_img2.jpg>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p32_img2.jpg>){width=92%}
 
-4. Press Enter on the keyboard connected to the board under test, or click Start with the mouse, to begin
-   testing.
+4.  Press Enter on the keyboard connected to the board under test, or click Start with the mouse, to begin
+    testing.
 
-Pass criteria for each item:
+    Pass criteria for each item:
 
-1) USB3.0: all ports must be populated with USB devices.
+    a.  USB3.0: all ports must be populated with USB devices.
 
-2) PS-ETH: link negotiation succeeds; if connected to a DHCP host, the IP address is displayed. Likewise for
-   PL-ETH.
+    b.  PS-ETH: link negotiation succeeds; if connected to a DHCP host, the IP address is displayed. Likewise for
+        PL-ETH.
 
-3) SDCARD: already inserted at boot; the test result shows its capacity. Likewise for EMMC and M.2.
+    c.  SDCARD: already inserted at boot; the test result shows its capacity. Likewise for EMMC and M.2.
 
-4) CAN×2: loopback test; it passes once the two ports are shorted together. Likewise for RS485×2.
+    d.  CAN×2: loopback test; it passes once the two ports are shorted together. Likewise for RS485×2.
 
-5) DP: the test result lists the resolutions supported by the monitor.
+    e.  DP: the test result lists the resolutions supported by the monitor.
 
-6) PSDDR: read/write test with the memtester tool. Likewise for PLDDR.
+    f.  PSDDR: read/write test with the memtester tool. Likewise for PLDDR.
 
-7) EEPROM: first reads the previous test time, writes the current test time, then reads it back.
+    g.  EEPROM: first reads the previous test time, writes the current test time, then reads it back.
 
-8) SFP: to be determined.
+    h.  SFP: to be determined.
 
-9) SYSMON: monitors the system temperature. If the RTC battery is missing or there is another power supply fault,
-   an error is reported. The fan turns on when the average of the PS and PL temperatures is above 45° and turns
-   off when it is below 40° (**PWM speed control is not supported**).
+    i.  SYSMON: monitors the system temperature. If the RTC battery is missing or there is another power supply fault,
+        an error is reported. The fan turns on when the average of the PS and PL temperatures is above 45° and turns
+        off when it is below 40° (**PWM speed control is not supported**).
 
-10) QSPI: a string is written, then read back and compared.
+    j.  QSPI: a string is written, then read back and compared.
 
-11) LED×4 KEY×4: pressing a key toggles the corresponding LED; passes once each of the four keys has been pressed
-    once.
+    k.  LED×4 KEY×4: pressing a key toggles the corresponding LED; passes once each of the four keys has been pressed
+        once.
 
-[]{#p33}
+    l.  []{#p33}PL-UART: after the serial assistant receives "THIS IS RS485-1" (sic: the serial assistant screenshot below shows "THIS IS PL_UART"),
+        send "riguke" from the serial assistant; the test then passes.
 
-12) PL-UART: after the serial assistant receives "THIS IS RS485-1" (sic: the serial assistant screenshot below shows "THIS IS PL_UART"),
-    send "riguke" from the serial assistant; the test then passes.
+        ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img1.png>){width=81%}
 
-    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img1.png>){width=81%}
+    m.  40PIN & FMC-HPC: these are production-fixture tests; ignore them.
 
-13) 40PIN & FMC-HPC: these are production-fixture tests; ignore them.
+        ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img2.jpg>){width=92%}
 
-    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img2.jpg>){width=92%}
+    n.  **MIPI: not yet included in the factory image.**
 
-14) **MIPI: not yet included in the factory image.**
+        Copy the following firmware to an SD card formatted as FAT32 and test with it; the details are not repeated
+        here.
 
-    Copy the following firmware to an SD card formatted as FAT32 and test with it; the details are not repeated
-    here.
+        ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img3.png>){width=92%}
 
-    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img3.png>){width=92%}
+        The printed log is as follows:
 
-The printed log is as follows:
+        ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img4.png>){width=92%}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p33_img4.png>){width=92%}
+        []{#p34}
 
-[]{#p34}
-
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p34_img1.jpg>){width=70%}
+        ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p34_img1.jpg>){width=70%}
 
 **Note: SFP+ is tested in the FPGA GTH ibert loopback tutorial.**
 
 []{#p35}
 
-## 4. Testing from the Serial Terminal {#s-2-4}
+## 2.4 Testing from the Serial Terminal {#s-2-4}
 
-### 4.1 LED Test {#s-2-4-1}
+### 2.4.1 LED Test {#s-2-4-1}
 
 The board under test has three PL LEDs on the core board, and four PS LEDs and two PL LEDs on the carrier board.
 
@@ -689,7 +683,7 @@ echo timer > /sys/class/leds/pl_led1/trigger
 
 []{#p36}
 
-### 4.2 Key Test {#s-2-4-2}
+### 2.4.2 Key Test {#s-2-4-2}
 
 The carrier board has four keys, two on the PS side and two on the PL side.
 
@@ -707,7 +701,7 @@ When a key is pressed, binary data is printed in the terminal. Press Ctrl+C to s
 
 []{#p37}
 
-### 4.3 RTC Test {#s-2-4-3}
+### 2.4.3 RTC Test {#s-2-4-3}
 
 View the system clock (sic: the original text prints the command as `data`; the screenshot shows the correct `date`):
 
@@ -741,7 +735,7 @@ Synchronize the time over NTP (an NTP service must be installed on the host):
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p37_img3.png>){width=92%}
 
-### 4.4 Serial Port Test {#s-2-4-4}
+### 2.4.4 Serial Port Test {#s-2-4-4}
 
 The development board has two USB serial ports: PS_UART, connected to PS pins, and PL_UART, connected to PL pins.
 Here we only test PL_UART, which is connected to the PL pins.
@@ -771,7 +765,7 @@ likewise for RS485.**
 
 []{#p39}
 
-### 4.5 EEPROM Test {#s-2-4-5}
+### 2.4.5 EEPROM Test {#s-2-4-5}
 
 The carrier board carries one EEPROM, part number **AT24C256C-SSHL-T**, with a capacity of 256Kbit and address 0x50.
 It communicates with the PS over the I2C1 bus.
@@ -798,7 +792,7 @@ echo "AABBCCDDEEFF" >/sys/bus/i2c/devices/1-0050/eeprom
 
 []{#p40}
 
-### 4.6 DP Test {#s-2-4-6}
+### 2.4.6 DP Test {#s-2-4-6}
 
 Enter the following command to get the monitor information through the DP interface:
 
@@ -808,7 +802,7 @@ xrandr
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p40_img1.png>){width=92%}
 
-### 4.7 USB Test {#s-2-4-7}
+### 2.4.7 USB Test {#s-2-4-7}
 
 The development board has four USB3.0 HOST ports. The simplest way to test a USB HOST port is to plug in a USB
 device, such as a USB keyboard, USB mouse or USB storage device.
@@ -826,7 +820,7 @@ cat /sys/kernel/debug/usb/devices
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p41_img1.png>){width=60%}
 
-### 4.8 PS DDR Test {#s-2-4-8}
+### 2.4.8 PS DDR Test {#s-2-4-8}
 
 View memory information:
 
@@ -846,7 +840,7 @@ memtester 100M 1
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p42_img2.png>){width=92%}
 
-### 4.9 PL DDR Test {#s-2-4-9}
+### 2.4.9 PL DDR Test {#s-2-4-9}
 
 View the PL DDR physical address:
 
@@ -866,7 +860,7 @@ memtester -p 0x400000000 1M 1
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p43_img2.png>){width=92%}
 
-### 4.10 EMMC, SD CARD and NVMe Tests {#s-2-4-10}
+### 2.4.10 EMMC, SD CARD and NVMe Tests {#s-2-4-10}
 
 The factory image is not flashed to the EMMC, so it must be partitioned, formatted and mounted before testing.
 
@@ -972,7 +966,7 @@ The speed is 199 MB/sec.
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p45_img3.png>){width=92%}
 
-### 4.11 ETH Test {#s-2-4-11}
+### 2.4.11 ETH Test {#s-2-4-11}
 
 The development board has one Ethernet port on the PS side and one on the PL side.
 
@@ -999,69 +993,69 @@ udhcpc -i eth1
 
 Next, iperf3 is used to test the Ethernet port speed.
 
-(1) Turn off the Windows firewall.
+1.  Turn off the Windows firewall.
 
-[]{#p47}
+    []{#p47}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img1.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img1.png>){width=92%}
 
-(2) Download the iperf3 tool from the cloud drive and extract it to a disk.
+2.  Download the iperf3 tool from the cloud drive and extract it to a disk.
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img2.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img2.png>){width=92%}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img3.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img3.png>){width=92%}
 
-(3) Test the speed from the PC down to the development board:
+3.  Test the speed from the PC down to the development board:
 
-The development board acts as the server and the PC as the client. Run the following command in the development
-board's serial terminal:
+    The development board acts as the server and the PC as the client. Run the following command in the development
+    board's serial terminal:
 
-```bash
-iperf3 -s
-```
+    ```bash
+    iperf3 -s
+    ```
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img4.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p47_img4.png>){width=92%}
 
-Run the following commands in the PC's cmd command prompt (sic: the second command is `iperf3` in the screenshot,
-and the extracted file is iperf3.exe):
+    Run the following commands in the PC's cmd command prompt (sic: the second command is `iperf3` in the screenshot,
+    and the extracted file is iperf3.exe):
 
-```text
-cd /d D:\iperf-3.1.3-win64
-iperf -c 192.168.0.100
-```
+    ```text
+    cd /d D:\iperf-3.1.3-win64
+    iperf -c 192.168.0.100
+    ```
 
-[]{#p48}
+    []{#p48}
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p48_img1.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p48_img1.png>){width=92%}
 
-The command above prints 10 bandwidth reports in total, one per second, taking 10 seconds. The average bandwidth is
-the mean of the 10 bandwidth reports and includes the upload bandwidth (sender) and the download bandwidth
-(receiver).
+    The command above prints 10 bandwidth reports in total, one per second, taking 10 seconds. The average bandwidth is
+    the mean of the 10 bandwidth reports and includes the upload bandwidth (sender) and the download bandwidth
+    (receiver).
 
-Note: the bandwidth value here depends on the PC and differs from one PC to another; generally, anything above
-500Mb/s is fine.
+    Note: the bandwidth value here depends on the PC and differs from one PC to another; generally, anything above
+    500Mb/s is fine.
 
-This shows that the PS Ethernet port on the development board is a Gigabit Ethernet interface (1000Mbits > bandwidth
-> 100Mbits). When the test is finished, press "Ctrl+C" in the serial terminal to stop iperf3.
+    This shows that the PS Ethernet port on the development board is a Gigabit Ethernet interface (1000Mbits > bandwidth
+    > 100Mbits). When the test is finished, press "Ctrl+C" in the serial terminal to stop iperf3.
 
-(4) Test the upload speed from the development board to the PC (sic: this step is numbered (1) in the original):
+4.  Test the upload speed from the development board to the PC:
 
-The PC acts as the server and the development board as the client. Run the following command in the PC's cmd command
-prompt:
+    The PC acts as the server and the development board as the client. Run the following command in the PC's cmd command
+    prompt:
 
-```text
-iperf3 -s
-```
+    ```text
+    iperf3 -s
+    ```
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p48_img2.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p48_img2.png>){width=92%}
 
-Then run the following command in the development board's serial terminal:
+    Then run the following command in the development board's serial terminal:
 
-```bash
-iperf3 -c 192.168.0.103
-```
+    ```bash
+    iperf3 -c 192.168.0.103
+    ```
 
-![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p48_img3.png>){width=92%}
+    ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p48_img3.png>){width=92%}
 
 PL ETH is tested in the same way:
 
@@ -1101,7 +1095,7 @@ iperf3 -c 192.168.1.111
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p49_img3.png>){width=92%}
 
-### 4.12 CAN Test {#s-2-4-12}
+### 2.4.12 CAN Test {#s-2-4-12}
 
 Short CAN1 and CAN2 together to run a loopback test.
 
@@ -1109,7 +1103,7 @@ Short CAN1 and CAN2 together to run a loopback test.
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p50_img1.jpg>){width=70%}
 
-(1) Test with the built-in script
+#### Test with the built-in script {.unnumbered .unlisted}
 
 First go to the root directory:
 
@@ -1127,7 +1121,7 @@ The printed information shows that the CAN test succeeded.
 
 ![](<RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p50_img2.png>){width=92%}
 
-(2) Test from the serial terminal command line
+#### Test from the serial terminal command line {.unnumbered .unlisted}
 
 Bring the CAN interfaces down:
 

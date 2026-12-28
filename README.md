@@ -33,6 +33,9 @@ Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Viva
 - Folder and file names are translated; the tree mirrors the vendor share.
 - Translated documents: `<name>.pdf` (rebuilt in English) and `<name>.md` with images in `<name>.assets/`.
   The original Chinese file is kept next to it as `<name>.orig.pdf` / `<name>.orig.xls`.
+- Manuals and tutorials also come as `<name>.pageless.pdf`, the version for reading on screen (see below).
+- Heading, figure and step numbers in the manuals and tutorials were made consistent (`8.1.2`, `Figure 8-3`),
+  so they can differ from the numbers in `<name>.orig.pdf`.
 - Each section has `REFINED_NOTES.md`: rules applied, what was removed and why, size before/after.
 - Removed files leave a note behind: `*.DOWNLOAD.md`, `REGENERATE.md` (inside zips, next to the removed tree),
   `*.REMOVED.md` (compiled vendor host programs), `*.DEDUPE.md` (duplicate kept elsewhere).
@@ -41,6 +44,23 @@ Boards with MX25U51245GZ4I00 flash (15EG, 19EG, KU5P) must not be used with Viva
 - Files kept as-is (binaries without source, drawings, etc.) carry a sidecar `*.NOTE.md` explaining what and why.
 - Filtered project archives preserve the retained files from the English edition. Recovery notes describe omissions.
 - `FILELIST.txt`: every file with its size and sha256 (tab-separated: path, bytes, sha256).
+
+## Which PDF to open
+| File | Use it for |
+|---|---|
+| `<name>.pageless.pdf` | Reading on screen. Each chapter is one long page, so pictures and code are not cut by page ends and there are no empty gaps. |
+| `<name>.pdf` | Printing, page numbers, and viewers that cannot show very tall pages. Ordinary A4 pages. |
+| `<name>.md` | Searching, copying code, reading on GitHub. |
+| `<name>.orig.pdf` | The Chinese original, for comparison. |
+
+Both English PDFs are built from the same `.md`, so the text and pictures are the same.
+
+In a pageless PDF the rows of the Contents page are links, and the bar above and below each chapter leads to
+`↑ Contents` and `Next chapter →`. The bookmarks panel lists all numbered sections. Very short documents have no Contents page.
+
+Some chapters are very tall, up to about 15 m. The tallest ones were checked in Firefox and display completely.
+Adobe Acrobat was not tested: its page limit is 14400 pt (about 5 m), so it may cut such chapters or refuse to show them.
+Use the A4 file there.
 
 ## Copyright
 All documents, schematics, drawings, sources and binaries here remain the property of their respective owners

@@ -18,7 +18,7 @@ Table: Document change log {#tbl-changelog}
 | Version | Date       | Description                                                        |
 |:--------------|:---------------|:-------------------------------------------------------|
 | V0.1    | 2024.10.24 | Initial release                                                    |
-| V0.2    | 2025.12.11 | 1\. Changed the IBERT reference clock from CLK0 of BANK112 to CLK1 |
+| V0.2    | 2025.12.11 | Changed the IBERT reference clock from CLK0 of BANK112 to CLK1 |
 
 []{#p3}
 
@@ -34,17 +34,17 @@ Table: Document change log {#tbl-changelog}
 
 []{#p6}
 
-# I. FPGA LED Flash Design {#ch-i-led-flash}
+# Chapter 1. FPGA LED Flash Design {#ch1}
 
 In every development board tutorial (whether for FPGA, ARM or microcontrollers), lighting an LED is an essential step. As the simplest peripheral on the board, an LED is not just for getting started; it can also be used for things such as debugging signals. Next, we will describe how an LED is lit.
 
-## 1. LED Hardware {#sec-i-1-led-hardware}
+## 1.1 LED Hardware {#ch1-s1}
 
 The PL part of the development board is connected to 4 LEDs, and these 4 LEDs can be driven from the PL side. The schematic of one of the LEDs is shown below. From the schematic and the switching behaviour of the transistor, you can see that the LED lights up when the pin assigned to it is driven high; the other 3 LEDs are driven in the same way.
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p6_img1.png>){width=69%}
 
-## 2. Creating the Project and Writing the Design Files {#sec-i-2-create-project}
+## 1.2 Creating the Project and Writing the Design Files {#ch1-s2}
 
 Before creating the project, we create folders with the following structure in the directory where we keep our project files. This is for our own convenience during development; readers may change it to suit their own habits:
 
@@ -139,21 +139,36 @@ endmodule
 
 This code is a simple LED flash module written in Verilog. Below is a line-by-line explanation of the code:
 
-1. `module LED(`: defines a module named LED and starts the module definition.
-2. `input i_clk,`: declares an input signal i\_clk; this is our on-board 50 MHz clock.
-3. `output [3:0] o_led`: declares a 4-bit-wide output port o\_led, used to control the four LEDs.
-4. `reg [3:0] ro_led=0;`: defines a 4-bit-wide register ro\_led, initialised to 0. This register stores the state of the LEDs.
-5. `reg [15:0] r_cnt =0;`: defines a 16-bit-wide register r\_cnt, initialised to 0. This register is used for counting, to generate a timing signal. (sic: a 16-bit counter can only reach 65535, not P\_MAX\_CNT - 1 = 24999999 of the on-board setting; at least 25 bits are needed there.)
-6. `localparam P_MAX_CNT = 50000000/2;`: defines a local parameter P\_MAX\_CNT whose value is 50000000 divided by 2. This parameter sets the maximum value of the counter and thereby controls the LED flash frequency. To save time in simulation we will set it to 5000/2; for the on-board test it is set to the value above.
-7. `assign o_led = ro_led;`: assigns the value of ro\_led to the output port o\_led.
-8. `always@(posedge i_clk)`: a clock-edge-triggered always block, triggered on the rising edge of the clock signal.
-9. `if(r_cnt == P_MAX_CNT - 1)`: checks whether the counter r\_cnt has reached the maximum value minus 1.
+1.  `module LED(`: defines a module named LED and starts the module definition.
+
+2.  `input i_clk,`: declares an input signal i\_clk; this is our on-board 50 MHz clock.
+
+3.  `output [3:0] o_led`: declares a 4-bit-wide output port o\_led, used to control the four LEDs.
+
+4.  `reg [3:0] ro_led=0;`: defines a 4-bit-wide register ro\_led, initialised to 0. This register stores the state of the LEDs.
+
+5.  `reg [15:0] r_cnt =0;`: defines a 16-bit-wide register r\_cnt, initialised to 0. This register is used for counting, to generate a timing signal. (sic: a 16-bit counter can only reach 65535, not P\_MAX\_CNT - 1 = 24999999 of the on-board setting; at least 25 bits are needed there.)
+
+6.  `localparam P_MAX_CNT = 50000000/2;`: defines a local parameter P\_MAX\_CNT whose value is 50000000 divided by 2. This parameter sets the maximum value of the counter and thereby controls the LED flash frequency. To save time in simulation we will set it to 5000/2; for the on-board test it is set to the value above.
+
+7.  `assign o_led = ro_led;`: assigns the value of ro\_led to the output port o\_led.
+
+8.  `always@(posedge i_clk)`: a clock-edge-triggered always block, triggered on the rising edge of the clock signal.
+
+9.  `if(r_cnt == P_MAX_CNT - 1)`: checks whether the counter r\_cnt has reached the maximum value minus 1.
+
 10. `r_cnt <= 0;`: if the counter has reached the maximum value minus 1, it is reset to 0.
+
 11. `else r_cnt <= r_cnt + 1;`: if the counter has not reached the maximum value, the counter is incremented by 1.
+
 12. The second `always@(posedge i_clk)`: another clock-edge-triggered always block.
+
 13. `if(r_cnt == P_MAX_CNT - 1)`: again checks whether the counter r\_cnt has reached the maximum value minus 1.
+
 14. `ro_led <= ~ro_led;`: if the counter has reached the maximum value minus 1, the value of ro\_led is inverted, which changes the state of the LEDs.
+
 15. `else ro_led <= ro_led;`: if the counter has not reached the maximum value, the value of ro\_led is kept unchanged.
+
 16. `endmodule`: ends the module definition.
 
 The purpose of this module is that every time the counter r\_cnt reaches the preset maximum value, the state of the LEDs toggles (from on to off, or from off to on).
@@ -162,7 +177,7 @@ The purpose of this module is that every time the counter r\_cnt reaches the pre
 
 By adjusting the value of P\_MAX\_CNT, the flash frequency of the LEDs can be changed. This module can be used for a simple LED flash test or as a component of a more complex system.
 
-## 3. Testbench and Simulation {#sec-i-3-testbench}
+## 1.3 Testbench and Simulation {#ch1-s3}
 
 After designing our RTL function, we need to verify it by functional simulation. Next we show how to set up a simulation test bench in Vivado.
 
@@ -231,7 +246,7 @@ From the figure below we can see that the time our led needs to go from 1 to 0 i
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p16_img1.png>){width=92%}
 
-## 4. Synthesis, Place & Route and Bitstream Generation {#sec-i-4-synthesis}
+## 1.4 Synthesis, Place & Route and Bitstream Generation {#ch1-s4}
 
 Synthesis is a key step in Vivado: it converts the register-transfer-level (RTL) code written by the designer in a hardware description language (such as Verilog or VHDL) into a gate-level netlist. This conversion includes logic optimisation, resource allocation and timing adjustment, with the aim of minimising the resource consumption on the FPGA while meeting the performance and timing requirements of the design. Based on the timing constraints and design requirements provided by the designer, the synthesis tool intelligently arranges the logic cells and connections to achieve the best clock frequency and logic paths. In addition, synthesis generates detailed reports, including resource utilisation, timing analysis results and so on; these reports are essential for the subsequent design verification and debugging. In the Vivado interface we click Run Synthesis to start synthesis:
 
@@ -279,59 +294,61 @@ The bitstream is now being generated:
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p19_img2.png>){width=51%}
 
-## 5. On-board Verification {#sec-i-5-on-board}
+## 1.5 On-board Verification {#ch1-s5}
 
-\(1) When the bitstream has been generated successfully, select Open Hardware Manager:
+1.  When the bitstream has been generated successfully, select Open Hardware Manager:
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p19_img3.png>){width=38%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p19_img3.png>){width=38%}
 
-\(2) Connect the hardware as shown in the figure below: connect the debug port to the computer via Type-C, plug the power cable into the power connector of the FPGA board and press the switch:
+2.  Connect the hardware as shown in the figure below: connect the debug port to the computer via Type-C, plug the power cable into the power connector of the FPGA board and press the switch:
 
-[]{#p20}
+    []{#p20}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img1.jpg>){width=92%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img1.jpg>){width=92%}
 
-\(3) Open Hardware Manager to enter this screen:
+3.  Open Hardware Manager to enter this screen:
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img2.png>){width=92%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img2.png>){width=92%}
 
-\(4) Click Open target -> Auto Connect:
+4.  Click Open target -> Auto Connect:
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img3.png>){width=70%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img3.png>){width=70%}
 
-\(5) Then click Program device to download the bitstream:
+5.  Then click Program device to download the bitstream:
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img4.png>){width=77%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p20_img4.png>){width=77%}
 
-[]{#p21}
+6.  []{#p21}Select our bit file, then choose to download (Program):
 
-\(6) Select our bit file, then choose to download (Program):
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p21_img1.png>){width=92%}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p21_img1.png>){width=92%}
+7.  When the program has finished downloading, you can see that the fan starts running and the 4 LEDs start flashing:
 
-\(7) When the program has finished downloading, you can see that the fan starts running and the 4 LEDs start flashing:
-
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p21_img2.jpg>){width=92%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p21_img2.jpg>){width=92%}
 
 []{#p22}
 
-# II. Running LED Test {#ch-ii-running-led}
+# Chapter 2. Running LED Test {#ch2}
 
-## 1. Running LED Principle {#sec-ii-1-principle}
+## 2.1 Running LED Principle {#ch2-s1}
 
 Running lights and breathing lights are two common LED lighting effects, widely used in electronics and decoration. Their working principles are described in detail below:
 
-**Running LED principle**
+### Running LED principle {.unnumbered .unlisted}
 
 A running light usually means a group of LEDs that light up one after another, creating a flowing effect. It works as follows:
 
-1. **Sequential lighting**: the running light lights each LED in turn through a control circuit. For example, with 8 LEDs, they light up one after another in the order 1-2-3-4-5-6-7-8.
-2. **Timing control**: the time for which each LED is lit can be controlled by a timer or counter. When the timer reaches the preset value, the currently lit LED goes out and the next LED lights up.
-3. **Looping**: after the last LED has lit, lighting can start again from the first LED, creating a looping effect.
-4. **Direction control**: the running light can flow in one direction or in both directions. When flowing in both directions, the LEDs can light in reverse order 8-7-6-5-4-3-2-1, or forward and reverse alternately.
-5. **Speed control**: the speed of the running light can be controlled by adjusting the period of the timer; the shorter the period, the higher the rate at which the LEDs light up and the faster the running light flows.
+1.  **Sequential lighting**: the running light lights each LED in turn through a control circuit. For example, with 8 LEDs, they light up one after another in the order 1-2-3-4-5-6-7-8.
 
-## 2. Creating the Project and Writing the Design Files {#sec-ii-2-create-project}
+2.  **Timing control**: the time for which each LED is lit can be controlled by a timer or counter. When the timer reaches the preset value, the currently lit LED goes out and the next LED lights up.
+
+3.  **Looping**: after the last LED has lit, lighting can start again from the first LED, creating a looping effect.
+
+4.  **Direction control**: the running light can flow in one direction or in both directions. When flowing in both directions, the LEDs can light in reverse order 8-7-6-5-4-3-2-1, or forward and reverse alternately.
+
+5.  **Speed control**: the speed of the running light can be controlled by adjusting the period of the timer; the shorter the period, the higher the rate at which the LEDs light up and the faster the running light flows.
+
+## 2.2 Creating the Project and Writing the Design Files {#ch2-s2}
 
 Following the earlier steps, open Vivado and create the project, then create our RTL design file. Click Add Source -> select the option the arrow points to, to add or create design sources, and click NEXT -> in the next screen select create file -> enter the module name in the second line and select the directory for the design file in the third line -> select the rtl folder under the corresponding project folder to store the design files; finally complete the creation of the design file.
 
@@ -376,12 +393,13 @@ endmodule
 
 The function of this Verilog module led\_run is to implement a simple running LED (marquee) effect. It uses two always blocks to light the four LEDs in sequence:
 
-1. The first always block does the counting: when the counter r\_cnt reaches the preset maximum value P\_MAX\_CNT (sic: the code compares with P\_MAX\_CNT - 1), the counter is reset to 0; otherwise the counter is incremented.
-2. The second always block controls the state of the LEDs. Each time the counter r\_cnt reaches the maximum value, the value of the ro\_led register is shifted left by one bit, so that the LEDs light up in sequence. After all LEDs have been lit once (i.e. when ro\_led is `4'b1000`), ro\_led is reset to `4'b0001` and a new round starts.
+1.  The first always block does the counting: when the counter r\_cnt reaches the preset maximum value P\_MAX\_CNT (sic: the code compares with P\_MAX\_CNT - 1), the counter is reset to 0; otherwise the counter is incremented.
+
+2.  The second always block controls the state of the LEDs. Each time the counter r\_cnt reaches the maximum value, the value of the ro\_led register is shifted left by one bit, so that the LEDs light up in sequence. After all LEDs have been lit once (i.e. when ro\_led is `4'b1000`), ro\_led is reset to `4'b0001` and a new round starts.
 
 In this way the four LEDs light up one after another, forming a looping running-light effect.
 
-## 3. Testbench Design and Simulation Results {#sec-ii-3-simulation}
+## 2.3 Testbench Design and Simulation Results {#ch2-s3}
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p23_img1.png>){width=92%}
 
@@ -389,23 +407,23 @@ Running the simulation as in the previous section, we can observe that led keeps
 
 []{#p24}
 
-## 4. Synthesis, Place & Route and Bitstream Generation {#sec-ii-4-synthesis}
+## 2.4 Synthesis, Place & Route and Bitstream Generation {#ch2-s4}
 
 Since the pins are exactly the same as in the previous section, simply follow the steps of the previous section.
 
-## 5. On-board Verification {#sec-ii-5-on-board}
+## 2.5 On-board Verification {#ch2-s5}
 
 Following the steps of the previous section, program the bitstream into the FPGA and observe the result: you can see the LEDs shifting right in a loop.
 
 []{#p25}
 
-# III. Key-Controlled LED Test {#ch-iii-key-led}
+# Chapter 3. Key-Controlled LED Test {#ch3}
 
-## 1. Creating the Project and Writing the Design Files {#sec-iii-1-create-project}
+## 3.1 Creating the Project and Writing the Design Files {#ch3-s1}
 
 Following the earlier steps, open vivado and create the project, then create our RTL design file. Click Add Source -\> select the option the arrow points to (add or create design sources) and click NEXT -\> in the next window choose create file -\> enter the module name in the second row and select the directory where the design file is stored in the third row -\> select the rtl folder under the corresponding project folder to store the design file, and finally complete the creation of the design file.
 
-**Code analysis:**
+### Code analysis {.unnumbered .unlisted}
 
 This is a module named button\_filter. It mainly filters the input button signal (i\_button) and outputs the filtered button signal (o\_button).
 
@@ -476,9 +494,7 @@ endgenerate
 endmodule
 ```
 
-## 3. Synthesis, Place & Route and Bitstream Generation {#sec-iii-3-synthesis}
-
-(sic: the source numbers the sections of this chapter 1, 3, 4; there is no section 2.)
+## 3.2 Synthesis, Place & Route and Bitstream Generation {#ch3-s2}
 
 As in the previous lesson, after synthesis assign the pins of the keys, the clock and the LEDs, as shown in the figure below:
 
@@ -488,95 +504,97 @@ As in the previous lesson, after synthesis assign the pins of the keys, the cloc
 
 When this is done, simply run place & route and generate the bitstream.
 
-## 4. On-board Verification {#sec-iii-4-on-board}
+## 3.3 On-board Verification {#ch3-s3}
 
 On the board you can observe that while a key is pressed the LED stays lit, and after the key is released the LED goes out.
 
 []{#p28}
 
-# IV. Clock\_Wizard Tutorial {#ch-iv-clock-wizard}
+# Chapter 4. Clock\_Wizard Tutorial {#ch4}
 
 Background: for an FPGA, the most obvious difference from a CPLD is that an FPGA mainly uses sequential logic, and the heart that drives sequential logic is our clock. For an FPGA, the clock can be a fixed clock output by an external crystal oscillator, such as the 50 MHz crystal on this board and the 156.25 MHz crystal used as the reference clock of the GT transceivers; or a clock chip can generate clocks of different frequencies for the FPGA. Whichever way is used, the clock has to enter through the dedicated clock pins of the FPGA, such as MRCC and SRCC. The incoming clock is only 50 MHz, but what should we do if we want our circuit to run at a higher or a lower frequency? Below we introduce the first IP core we need: CLOCK\_WIZARD, which can provide us with clocks of different frequencies.
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p28_img1.png>){width=92%}
 
-## 1. IP Core Introduction {#sec-iv-1-ip-intro}
+## 4.1 IP Core Introduction {#ch4-s1}
 
-\(1) First create our folders and our project as described in the previous lesson, then click here to open our IP selection interface. As you can see, this interface contains all kinds of IP. These are functional modules that XILINX provides to developers, similar to libraries in the C language: we only need to instantiate the corresponding IP core to get the corresponding function, without writing the RTL ourselves, which greatly improves our development efficiency:
+1.  First create our folders and our project as described in the previous lesson, then click here to open our IP selection interface. As you can see, this interface contains all kinds of IP. These are functional modules that XILINX provides to developers, similar to libraries in the C language: we only need to instantiate the corresponding IP core to get the corresponding function, without writing the RTL ourselves, which greatly improves our development efficiency:
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p28_img2.png>){width=45%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p28_img2.png>){width=45%}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p28_img3.png>){width=92%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p28_img3.png>){width=92%}
 
-\(2) Next, enter CLOCK\_WIZARD in the search box and double-click it to open the IP configuration interface:
+2.  Next, enter CLOCK\_WIZARD in the search box and double-click it to open the IP configuration interface:
 
-[]{#p29}
+    []{#p29}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p29_img1.png>){width=92%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p29_img1.png>){width=92%}
 
-Let us first look at the first row: the clock monitor is a tool for tracking and managing the clock signal inputs of the Clocking Wizard, and it can monitor up to four clock sources at the same time. It mainly targets the input signals of advanced clock generation blocks such as the MMCM (multi-purpose clock management module) or the PLL (phase-locked loop).
+    Let us first look at the first row: the clock monitor is a tool for tracking and managing the clock signal inputs of the Clocking Wizard, and it can monitor up to four clock sources at the same time. It mainly targets the input signals of advanced clock generation blocks such as the MMCM (multi-purpose clock management module) or the PLL (phase-locked loop).
 
-The monitor has several functions, including:
+    The monitor has several functions, including:
 
-1. Detecting any change in the clock frequency.
-2. Identifying jitter in the clock signal.
-3. Sensing an interruption or stop of the clock signal.
+    a.  Detecting any change in the clock frequency.
 
-In addition, the clock monitor lets the user set a specific tolerance value, so that a warning is issued when the clock frequency goes outside this set range. For example, if the user wants to receive an error indication when the clock frequency deviates by more than 1 MHz, 1 MHz must be set as the tolerance threshold.
+    b.  Identifying jitter in the clock signal.
 
-This tool is extremely useful for system debugging and for real-time monitoring of clock performance; especially in applications with very high clock-stability requirements, the clock monitor helps maintain the stability and reliability of the system. We do not need it here, so we leave it unchecked.
+    c.  Sensing an interruption or stop of the clock signal.
 
-Next we look at the second row: here we select the clocking component we need. The MMCM is a digital phase-locked loop with fractional division, while the PLL is an analog phase-locked loop without fractional division. In later use we use the MMCM as our frequency-division component by default.
+    In addition, the clock monitor lets the user set a specific tolerance value, so that a warning is issued when the clock frequency goes outside this set range. For example, if the user wants to receive an error indication when the clock frequency deviates by more than 1 MHz, 1 MHz must be set as the tolerance threshold.
 
-The third row selects the functions we need from our IP core:
+    This tool is extremely useful for system debugging and for real-time monitoring of clock performance; especially in applications with very high clock-stability requirements, the clock monitor helps maintain the stability and reliability of the system. We do not need it here, so we leave it unchecked.
 
-1. **Frequency Synthesis:**
+    Next we look at the second row: here we select the clocking component we need. The MMCM is a digital phase-locked loop with fractional division, while the PLL is an analog phase-locked loop without fractional division. In later use we use the MMCM as our frequency-division component by default.
 
-   Allows output clocks with different frequencies to be generated. This is the function we use, so it must be checked.
+    The third row selects the functions we need from our IP core:
 
-2. **Phase Alignment:**
+    a.  **Frequency Synthesis:**
 
-   Allows the phase of the output clock to be locked to a reference, such as an input clock pin of the device. Phase alignment ensures synchronisation between different clock domains. We need to check this one as well.
+        Allows output clocks with different frequencies to be generated. This is the function we use, so it must be checked.
 
-3. **Dynamic Reconfiguration:**
+    b.  **Phase Alignment:**
 
-   Allows the programming of the primitives to be changed after the device has been configured. When this option is selected, the AXI4-Lite interface is used by default to reconfigure the clocking primitives.
+        Allows the phase of the output clock to be locked to a reference, such as an input clock pin of the device. Phase alignment ensures synchronisation between different clock domains. We need to check this one as well.
 
-   This provides greater flexibility and maintainability, allowing the system to adapt to different operating conditions or to recover from faults at run time. We do not need it here, so we leave it unchecked.
+    c.  **Dynamic Reconfiguration:**
 
-4. **Balanced**
+        Allows the programming of the primitives to be changed after the device has been configured. When this option is selected, the AXI4-Lite interface is used by default to reconfigure the clocking primitives.
 
-   By selecting the balanced mode, the software automatically selects the correct bandwidth to optimise jitter performance.
+        This provides greater flexibility and maintainability, allowing the system to adapt to different operating conditions or to recover from faults at run time. We do not need it here, so we leave it unchecked.
 
-   This helps reduce jitter in the clock signal while keeping the system stable, improving system performance. Here we select the balanced mode by default. For the other functions, refer to the official XILINX manual PG-065.
+    d.  **Balanced**
 
-[]{#p30}
+        By selecting the balanced mode, the software automatically selects the correct bandwidth to optimise jitter performance.
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p30_img1.png>){width=77%}
+        This helps reduce jitter in the clock signal while keeping the system stable, improving system performance. Here we select the balanced mode by default. For the other functions, refer to the official XILINX manual PG-065.
 
-\(3) Below is the input clock of our IP core; enter the frequency of the clock we want to divide at the arrow:
+    []{#p30}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p30_img2.png>){width=92%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p30_img1.png>){width=77%}
 
-**Important: if our clock pin is single-ended, select Single ended clock capable pin as the Source; if our clock pin is differential, select Differential clock clock capable pin (sic: Differential clock capable pin).**
+3.  Below is the input clock of our IP core; enter the frequency of the clock we want to divide at the arrow:
 
-\(4) Next we set the divided output clocks. Here we choose to generate 4 different clock frequencies and observe the IP outputs by simulation. Phase(degress) (sic: Phase (degrees)) adjusts the phase of the output clock and can be used to delay the clock; Duty Cycle sets output clocks with different duty cycles. We keep both at their defaults.
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p30_img2.png>){width=92%}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p30_img3.png>){width=77%}
+    **Important: if our clock pin is single-ended, select Single ended clock capable pin as the Source; if our clock pin is differential, select Differential clock clock capable pin (sic: Differential clock capable pin).**
 
-\(5) Clocking Feedback
+4.  Next we set the divided output clocks. Here we choose to generate 4 different clock frequencies and observe the IP outputs by simulation. Phase(degress) (sic: Phase (degrees)) adjusts the phase of the output clock and can be used to delay the clock; Duty Cycle sets output clocks with different duty cycles. We keep both at their defaults.
 
-The feedback options can only be selected when phase alignment is enabled. If phase alignment is not enabled, the output feedback is connected directly to the input feedback. For designs with phase alignment enabled, if you want the insertion delay of the feedback path to match CLK\_OUT1, select Automatic Control On-Chip. If the feedback path is external, you can select user-controlled feedback: if the whole feedback path is inside the FPGA, select On-Chip; if part of the path is outside the FPGA, select Off-Chip. For designs that need external feedback and the associated I/O logic, select Automatic Control Off-Chip; in this mode, single-ended or differential feedback can be selected. The clocking wizard generates the clocking IP core logic as well as the logic needed to route the feedback signal to the I/O. Here we keep the default.
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p30_img3.png>){width=77%}
 
-**Note: when you select the UltraScale PLL, the clock feedback options cannot be selected.**
+5.  Clocking Feedback
 
-[]{#p31}
+    The feedback options can only be selected when phase alignment is enabled. If phase alignment is not enabled, the output feedback is connected directly to the input feedback. For designs with phase alignment enabled, if you want the insertion delay of the feedback path to match CLK\_OUT1, select Automatic Control On-Chip. If the feedback path is external, you can select user-controlled feedback: if the whole feedback path is inside the FPGA, select On-Chip; if part of the path is outside the FPGA, select Off-Chip. For designs that need external feedback and the associated I/O logic, select Automatic Control Off-Chip; in this mode, single-ended or differential feedback can be selected. The clocking wizard generates the clocking IP core logic as well as the logic needed to route the feedback signal to the I/O. Here we keep the default.
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p31_img1.png>){width=33%}
+    **Note: when you select the UltraScale PLL, the clock feedback options cannot be selected.**
 
-\(6) Here we leave reset unchecked, but the locked signal must be checked: the locked signal goes high only after the phase-locked loop has locked, and it is usually used for the global reset of our circuit. Keep everything else at the defaults.
+    []{#p31}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p31_img2.png>){width=54%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p31_img1.png>){width=33%}
+
+6.  Here we leave reset unchecked, but the locked signal must be checked: the locked signal goes high only after the phase-locked loop has locked, and it is usually used for the global reset of our circuit. Keep everything else at the defaults.
+
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p31_img2.png>){width=54%}
 
 At this point our IP core is configured. Next we generate our IP: click OK.
 
@@ -592,7 +610,7 @@ There are two options for generating the IP. In Global mode every synthesis run 
 
 After generation, find our instantiation template file under the IP Sources tab, in preparation for the simulation that follows.
 
-## 2. Testbench and Simulation {#sec-iv-2-testbench}
+## 4.2 Testbench and Simulation {#ch4-s2}
 
 The following is our test code:
 
@@ -620,7 +638,7 @@ endmodule
 
 As with the earlier simulation template, we define a clk register to generate the clock stimulus. The clock period here is 20 ns, i.e. 50 MHz, which matches the input of our pll. Then we define the outputs as wire type to bring the signals out of the ip core so that we can observe them. The locked signal is the pll lock signal: only after this signal goes high are the clocks we generate valid, and in projects we usually use this signal as part of the global reset.
 
-## 3. Results {#sec-iv-3-results}
+## 4.3 Results {#ch4-s3}
 
 Next, run the simulation, add the signal waveforms and observe our signal waveforms.
 
@@ -648,25 +666,25 @@ Likewise, one period of the 200M clock lasts 2195.000-2190.000 = 5ns, which is c
 
 []{#p34}
 
-## 4. Summary {#sec-iv-4-summary}
+## 4.4 Summary {#ch4-s4}
 
 If you want to output waveforms of other frequencies, you can change the clock output to clk\_out2, clk\_out3 or clk\_out4 of clk\_wiz\_0. You can also change clk\_out4 of clk\_wiz\_0 to the frequency you want. Note here as well that, because the clock output is obtained from the PLL's multiplication and division factors applied to the input clock signal, not every clock frequency can be generated exactly by the PLL; however, the PLL automatically calculates the closest achievable output frequency for you. Also note that some users' oscilloscopes have too low a bandwidth and sampling rate, so when high-frequency clock signals are measured the high-frequency components are attenuated too much and the measured waveform amplitude becomes lower.
 
 []{#p35}
 
-# V. RAM Read/Write Test {#ch-v-ram}
+# Chapter 5. RAM Read/Write Test {#ch5}
 
-## 1. IP Introduction {#sec-v-1-ip-intro}
+## 5.1 IP Introduction {#ch5-s1}
 
 Before we look at the RAM IP core: memories are broadly divided into random-access memory (RAM) and read-only memory (ROM), and random-access memory includes static RAM and dynamic RAM. Static RAM does not lose its stored data as long as it is powered; dynamic RAM, while powered, must additionally refresh the stored data at the intervals it requires so that the stored data is not lost. The RAM inside an FPGA exists in the form of static memory and generally includes single-port RAM (Single Port RAM, abbreviated SP RAM), simple dual-port RAM (Simple Dual Port RAM, abbreviated SDP RAM, also called pseudo dual-port RAM) and true dual-port RAM (True Dual Port RAM, abbreviated TDP RAM). Static RAM is characterised by a relatively small storage capacity but very high read/write speed. It is a very important component in both FPGA and ASIC designs; one could say that look-up tables, registers, combinational logic and static RAM make up the whole digital-circuit system, which shows how important static RAM is. The RAM used in this experiment is static RAM. Let us look at the characteristics and differences of the several kinds of static RAM:
 
-Table: Table 7-1 Differences between the static RAM types
+Table: Table 5-1 Differences between the static RAM types {#tbl-5-1}
 
 | RAM type | Description | Number of read/write ports | Number of address ports |
 |------|----------------------|----|----|
-| Single-port RAM | 1. Allows read/write access to the memory through one port. 2. Has only one set of data bus, address bus, clock signal and read/write enable signals. | 1 | 1 |
-| Pseudo dual-port RAM | 1. Provides two ports, A and B; port A can only be used for write access and port B only for read access. 2. Has two sets of data buses, address buses, clock signals and read/write enable signals. | 1 | 2 |
-| True dual-port RAM | 1. Provides two ports, A and B; both ports can be used for read and write access to the memory. 2. Has two sets of data buses, address buses, clock signals and read/write enable signals. | 2 | 2 |
+| Single-port RAM | Allows read/write access to the memory through one port. Has only one set of data bus, address bus, clock signal and read/write enable signals. | 1 | 1 |
+| Pseudo dual-port RAM | Provides two ports, A and B; port A can only be used for write access and port B only for read access. Has two sets of data buses, address buses, clock signals and read/write enable signals. | 1 | 2 |
+| True dual-port RAM | Provides two ports, A and B; both ports can be used for read and write access to the memory. Has two sets of data buses, address buses, clock signals and read/write enable signals. | 2 | 2 |
 
 As the table shows, single-port RAM has only one port for reading and writing, i.e. reads and writes can only go through this one port. Pseudo dual-port RAM also has two ports that can be used for reading and writing, but one of them can only read and not write, and the other can only write and not read. True dual-port RAM has two ports that can be used for reading and writing, and both ports can either read or write.
 
@@ -676,7 +694,7 @@ The Block Memory Generator IP core that comes with the Vivado software (abbrevia
 
 []{#p36}
 
-## 2. Creating the Project and Writing the Design Files {#sec-v-2-create-project}
+## 5.2 Creating the Project and Writing the Design Files {#ch5-s2}
 
 Following the earlier steps, open vivado and create the project, then create our RTL design file. Click Add Source -\> select the option the arrow points to (add or create design sources) and click NEXT -\> in the next window choose create file -\> enter the module name in the second row and select the directory where the design file is stored in the third row -\> select the rtl folder under the corresponding project folder to store the design file, and finally complete the creation of the design file.
 
@@ -829,7 +847,7 @@ endmodule
 
 We then bind the pins after synthesis and complete place & route and bitstream generation.
 
-## 3. On-board Verification {#sec-v-3-on-board}
+## 5.3 On-board Verification {#ch5-s3}
 
 Program the code into the fpga; the ila window pops up automatically. We now need to select our trigger signal: click at the red box below.
 
@@ -859,19 +877,19 @@ Press key 2 to perform the bram read; you can see that the bram read address and
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p43_img6.png>){width=92%}
 
-## 4. Summary {#sec-v-4-summary}
+## 5.4 Summary {#ch5-s4}
 
 In this lesson we gained a first understanding of the bram resources, configured the IP of a true dual-port ram, implemented read/write control of a true dual-port bram and made first use of the ila. You can see that the ila is very convenient when we debug a program; readers who want to learn more can study the official manuals.
 
 []{#p44}
 
-# VI. ROM Read/Write Test {#ch-vi-rom}
+# Chapter 6. ROM Read/Write Test {#ch6}
 
-## 1. IP Introduction {#sec-vi-1-ip-intro}
+## 6.1 IP Introduction {#ch6-s1}
 
 The ROM IP is the same IP as the RAM IP of the previous chapter; only a different mode is selected, so it is not described again here.
 
-## 2. Creating the Project and Writing the Design Files {#sec-vi-2-create-project}
+## 6.2 Creating the Project and Writing the Design Files {#ch6-s2}
 
 Following the earlier steps, open vivado and create the project, then create our RTL design file. Click Add Source -\> select the option the arrow points to (add or create design sources) and click NEXT -\> in the next window choose create file -\> enter the module name in the second row and select the directory where the design file is stored in the third row -\> select the rtl folder under the corresponding project folder to store the design file, and finally complete the creation of the design file.
 
@@ -927,7 +945,7 @@ end
 endmodule
 ```
 
-## 3. Testbench Design and Simulation Results {#sec-vi-3-simulation}
+## 6.3 Testbench Design and Simulation Results {#ch6-s3}
 
 Following the method of the previous section, create a simulation file named sim\_sp\_rom\_wave and observe the waveform of w\_data while repeatedly changing the read enable. Its code is as follows:
 
@@ -962,11 +980,11 @@ Note that I added input and output ports for the simulation. This is because in 
 
 []{#p47}
 
-## 4. Synthesis, Place & Route and Bitstream Generation {#sec-vi-4-synthesis}
+## 6.4 Synthesis, Place & Route and Bitstream Generation {#ch6-s4}
 
 Following the previous section, complete synthesis step by step, constrain the voltage and location of the input pin of the clock signal, and then generate the bitstream directly; vivado then automatically performs place & route and bitstream generation for us.
 
-## 5. On-board Verification {#sec-vi-5-on-board}
+## 6.5 On-board Verification {#ch6-s5}
 
 After the program has been flashed, the debug window pops up automatically. Select our vio window; you can see that the read enable is 0 at this point.
 
@@ -986,15 +1004,15 @@ Set the waveform to an analog waveform of unsigned numbers and you can see that 
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p48_img1.png>){width=92%}
 
-## 6. Summary {#sec-vi-6-summary}
+## 6.6 Summary {#ch6-s6}
 
 In this experiment we briefly learned how to use a single-port ram (sic: single-port ROM) and successfully generated a sine signal. In fact, when we drive a dac, the dds module works in a similar way; readers who want to learn more can look up material online.
 
 []{#p49}
 
-# VII. FIFO Read/Write Test {#ch-vii-fifo}
+# Chapter 7. FIFO Read/Write Test {#ch7}
 
-## 1. IP Introduction {#sec-vii-1-ip-intro}
+## 7.1 IP Introduction {#ch7-s1}
 
 A FIFO is essentially a first-in, first-out data buffer built from RAM plus read/write control logic. It differs from an ordinary RAM memory in that a FIFO has no external read/write address lines, which makes it very simple to use. However, a FIFO can only write data sequentially and read data out in the same order; its data address is advanced by 1 automatically by the internal read/write pointers, and it cannot read or write a specific address selected by address lines as an ordinary memory can. Precisely because of this property, a FIFO does not suffer from the read/write conflicts that a RAM can have.
 
@@ -1002,71 +1020,71 @@ According to the clock domains a FIFO works in, FIFOs can be divided into synchr
 
 Since the FIFO is the most widely used IP, you should have a basic understanding of its common parameters:
 
-a. FIFO width: the data bit width N of one FIFO read or write operation.
+1.  FIFO width: the data bit width N of one FIFO read or write operation.
 
-b. FIFO depth: how many N-bit-wide data words the FIFO can store.
+2.  FIFO depth: how many N-bit-wide data words the FIFO can store.
 
-c. Almost-empty flag: almost_empty, the FIFO is about to be read empty.
+3.  Almost-empty flag: almost_empty, the FIFO is about to be read empty.
 
-d. Empty flag: empty, a signal sent by the FIFO status circuit when the FIFO is empty, to stop read operations from continuing to read data out of the FIFO and thus reading invalid data.
+4.  Empty flag: empty, a signal sent by the FIFO status circuit when the FIFO is empty, to stop read operations from continuing to read data out of the FIFO and thus reading invalid data.
 
-e. Almost-full flag: almost_full, the FIFO is about to be written full.
+5.  Almost-full flag: almost_full, the FIFO is about to be written full.
 
-f. Full flag: full, a signal sent by the FIFO status circuit when the FIFO is full, to stop write operations from continuing to write data into the FIFO and thus causing an overflow.
+6.  Full flag: full, a signal sent by the FIFO status circuit when the FIFO is full, to stop write operations from continuing to write data into the FIFO and thus causing an overflow.
 
-g. Write clock: the clock followed when writing to the FIFO; triggered on the rising edge of each clock.
+7.  Write clock: the clock followed when writing to the FIFO; triggered on the rising edge of each clock.
 
-h. Read clock: the clock followed when reading from the FIFO; triggered on the rising edge of each clock.
+8.  Read clock: the clock followed when reading from the FIFO; triggered on the rising edge of each clock.
 
-i. Programmable full threshold: determines when the programmable full signal becomes valid; its configurable range is generally 3 to (write depth - 3).
+9.  Programmable full threshold: determines when the programmable full signal becomes valid; its configurable range is generally 3 to (write depth - 3).
 
-j. Programmable full signal: prog_full, indicates that the amount of data stored in the FIFO has reached the value set as the programmable full threshold.
+10. Programmable full signal: prog_full, indicates that the amount of data stored in the FIFO has reached the value set as the programmable full threshold.
 
-k. Programmable empty threshold: determines when the programmable empty signal becomes valid; its configurable range is generally 2 to (read depth - 3).
+11. Programmable empty threshold: determines when the programmable empty signal becomes valid; its configurable range is generally 2 to (read depth - 3).
 
-l. Programmable empty signal: prog_empty, indicates that the amount of data remaining in the FIFO has decreased to the value set as the programmable empty threshold.
+12. Programmable empty signal: prog_empty, indicates that the amount of data remaining in the FIFO has decreased to the value set as the programmable empty threshold.
 
 Two more points need special attention here:
 
-1\. The two signals "almost_empty" and "almost_full" are regarded as warning signals for "empty" and "full" respectively; each of them goes high one clock cycle earlier than the real empty and full.
+1.  The two signals "almost_empty" and "almost_full" are regarded as warning signals for "empty" and "full" respectively; each of them goes high one clock cycle earlier than the real empty and full.
 
-2\. In a FIFO, data written first is placed in the high bits and data written later in the low bits; because of its first-in, first-out property, the data read out also comes high bits first, low bits last. This is particularly important when the read and write data widths differ. For example, with a write data width of 8 and a read data width of 2, when the data written is 11000111, the data read out is 11, 00, 01, 11 in turn, as shown below:
+2.  In a FIFO, data written first is placed in the high bits and data written later in the low bits; because of its first-in, first-out property, the data read out also comes high bits first, low bits last. This is particularly important when the read and write data widths differ. For example, with a write data width of 8 and a read data width of 2, when the data written is 11000111, the data read out is 11, 00, 01, 11 in turn, as shown below:
 
-[]{#p50}
+    []{#p50}
 
-![Figure 9-1 Data ordering when the write width is greater than the read width](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p50_img1.png>){#fig-vii-9-1 width=92%}
+    ![Figure 7-1 Data ordering when the write width is greater than the read width](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p50_img1.png>){#fig-7-1 width=92%}
 
-When the read width is greater than the write width, the principle is the same; the diagram is as follows:
+    When the read width is greater than the write width, the principle is the same; the diagram is as follows:
 
-![Figure 9-2 Data ordering when the read width is greater than the write width](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p50_img2.png>){#fig-vii-9-2 width=92%}
+    ![Figure 7-2 Data ordering when the read width is greater than the write width](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p50_img2.png>){#fig-7-2 width=92%}
 
 That is enough basic FIFO knowledge for now. In logic design, and especially in FPGA design, what ways are there to implement a FIFO?
 
-a. Design and write the FIFO control logic yourself according to your requirements; this method can be used when there are special functional requirements on the FIFO.
+1.  Design and write the FIFO control logic yourself according to your requirements; this method can be used when there are special functional requirements on the FIFO.
 
-b. Use an open-source IP core provided by a third party, generally supplied as source code, which can be applied quickly in the user's system; when there are special requirements on the FIFO, you can modify this source code yourself to suit your own design requirements.
+2.  Use an open-source IP core provided by a third party, generally supplied as source code, which can be applied quickly in the user's system; when there are special requirements on the FIFO, you can modify this source code yourself to suit your own design requirements.
 
-c. Call the FIFO IP core provided free of charge in the vendor's development software. We can configure the FIFO's parameters and structure through the graphical interface in the software, the generated FIFO IP core can also be structurally optimized for the vendor's different device families, and its configurable functions are sufficient for most design requirements. Therefore, in practical applications we recommend using the IP core to implement FIFO designs.
+3.  Call the FIFO IP core provided free of charge in the vendor's development software. We can configure the FIFO's parameters and structure through the graphical interface in the software, the generated FIFO IP core can also be structurally optimized for the vendor's different device families, and its configurable functions are sufficient for most design requirements. Therefore, in practical applications we recommend using the IP core to implement FIFO designs.
 
 In the Vivado software, the IP core used to implement FIFO designs is the FIFO Generato (sic: FIFO Generator) IP core; its signal block diagram is shown below:
 
 []{#p51}
 
-![Figure 9-3 FIFO signal block diagram of the native interface](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p51_img1.png>){#fig-vii-9-3 width=87%}
+![Figure 7-3 FIFO signal block diagram of the native interface](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p51_img1.png>){#fig-7-3 width=87%}
 
 First, note that in the figure above a black arrow marks a mandatory signal, a blue arrow an optional signal, and a grey arrow an optional sideband signal.
 
-As [Figure 9-3](#fig-vii-9-3) shows, when the core is configured as a synchronous FIFO, only wr_clk is used, and all input and output signals are synchronous to the wr_clk signal. When it is configured as an asynchronous FIFO, the write port and the read port each have their own independent clock: all write-related signals are synchronous to the write clock wr_clk, and all read-related signals are synchronous to the read clock rd_clk.
+As [Figure 7-3](#fig-7-3) shows, when the core is configured as a synchronous FIFO, only wr_clk is used, and all input and output signals are synchronous to the wr_clk signal. When it is configured as an asynchronous FIFO, the write port and the read port each have their own independent clock: all write-related signals are synchronous to the write clock wr_clk, and all read-related signals are synchronous to the read clock rd_clk.
 
 What needs special attention when using an asynchronous FIFO: the full and empty signals are each based on their own clock domain, so take special care with clock-domain crossing when using them; otherwise clock-crossing problems occur very easily. Keep the read and write clock domains isolated as far as possible: do not use write-clock-domain signals to control read signals, or read-clock-domain signals to control write signals.
 
-## 2. Creating the Project and Writing the Design Files {#sec-vii-2-create-project}
+## 7.2 Creating the Project and Writing the Design Files {#ch7-s2}
 
 Following the earlier steps, open vivado and create the project, then create our RTL design file. Click Add Source -\> select the option the arrow points to (add or create design sources) and click NEXT -\> in the next window choose create file -\> enter the module name in the second row and select the directory where the design file is stored in the third row -\> select the rtl folder under the corresponding project folder to store the design file, and finally complete the creation of the design file.
 
 []{#p52}
 
-### 2.1 Stand (sic: Standard) Mode FIFO {#sec-vii-2-1-std-fifo}
+### 7.2.1 Stand (sic: Standard) Mode FIFO {#ch7-s2-1}
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p52_img1.png>){width=89%}
 
@@ -1074,7 +1092,7 @@ Following the earlier steps, open vivado and create the project, then create our
 
 []{#p53}
 
-### 2.2 FWFT Mode FIFO {#sec-vii-2-2-fwft-fifo}
+### 7.2.2 FWFT Mode FIFO {#ch7-s2-2}
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p53_img1.png>){width=92%}
 
@@ -1082,11 +1100,11 @@ Following the earlier steps, open vivado and create the project, then create our
 
 []{#p54}
 
-## 3. Testbench Design and Simulation Results {#sec-vii-3-simulation}
+## 7.3 Testbench Design and Simulation Results {#ch7-s3}
 
 Next, let us look at the simulation code:
 
-### 3.1 Standard Mode FIFO {#sec-vii-3-1-std-sim}
+### 7.3.1 Standard Mode FIFO {#ch7-s3-1}
 
 This code reads when the fifo is not empty and writes when it is not full.
 
@@ -1149,7 +1167,7 @@ endmodule
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p55_img1.png>){width=92%}
 
-### 3.2 FWFT Mode FIFO {#sec-vii-3-2-fwft-sim}
+### 7.3.2 FWFT Mode FIFO {#ch7-s3-2}
 
 This code reads when the fifo is not empty and writes when it is not full.
 
@@ -1212,19 +1230,19 @@ endmodule
 
 It can be seen that in fwft mode the fifo empty signal is pulled low later than in standard mode; this is because the fifo has to perform a pre-read internally. Interested readers can study the official documentation.
 
-## 4. Summary {#sec-vii-4-summary}
+## 7.4 Summary {#ch7-s4}
 
 In fact, the fifo is very powerful: it can be used not only for width conversion and data buffering, but it also plays an important role in clock-domain crossing. For deeper study, refer to other materials.
 
 []{#p57}
 
-# VIII. I2C-based EEPROM Read/Write Test {#ch-viii-i2c-eeprom}
+# Chapter 8. I2C-based EEPROM Read/Write Test {#ch8}
 
-## 1. Principle and Operation Timing of Reading/Writing an EEPROM over the IIC Bus {#sec-viii-1-iic-principle}
+## 8.1 Principle and Operation Timing of Reading/Writing an EEPROM over the IIC Bus {#ch8-s1}
 
 EEPROM is a non-volatile memory used in computer systems. It is also often used as a data storage device in the embedded field, and is widely used in scenarios that need to store small amounts of data, such as the Internet of Things and wearable devices. In this chapter we learn to design an IIC read/write controller and carry out an experiment in which the FPGA controls reads and writes of an EEPROM memory.
 
-**EEPROM and IIC Introduction**
+### EEPROM and IIC Introduction {.unnumbered .unlisted}
 
 EEPROM (Electrically Erasable Progammable (sic: Programmable) Read Only Memory, E2PROM) is an electrically erasable programmable read-only memory, a commonly used non-volatile memory (data is not lost at power-off). There are many types of E2PROM products; the model chosen here is the AT24C256 of the AT24C series made by ATMEL. The AT24C256 is highly reliable: it can retain stored data for 100 years and can be erased and written many times, up to one million erase/write cycles.
 
@@ -1232,7 +1250,7 @@ Generally speaking, for a storage chip the storage capacity deserves attention. 
 
 Because the AT24C256 implements its read and write operations with a bidirectional data transfer protocol over a two-wire serial interface, the I2C protocol, it is necessary to understand the I2C protocol.
 
-**IIC Physical Layer**
+### IIC Physical Layer {.unnumbered .unlisted}
 
 I2C, Inter-Integrated Circuit (integrated circuit bus), is a simple, bidirectional, two-wire bus standard designed by Philips Semiconductors (now NXP Semiconductors) in the early 1980s. It is mostly used for master-slave communication between a master and slaves where the data volume is small and the transmission distance short. The master starts the bus and generates the clock used to transfer data; at that time any device receiving data is regarded as a slave.
 
@@ -1240,7 +1258,7 @@ The I2C bus forms its communication line from the data line SDA and the clock li
 
 []{#p58}
 
-![Figure 14-1 I2C bus physical topology](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p58_img1.png>){#fig-viii-14-1 width=92%}
+![Figure 8-1 I2C bus physical topology](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p58_img1.png>){#fig-8-1 width=92%}
 
 In the figure, I2C_SCL is the serial clock line and I2C_SDA is the serial data line. Because I2C devices are generally connected to the bus with an open-drain structure, both I2C_SCL and I2C_SDA need pull-up resistors. For the same reason, both lines are high when the bus is idle, and any device on the bus that outputs a low level pulls the bus low; that is, the SDA and SCL of all devices are in a "wired-AND" relationship.
 
@@ -1248,13 +1266,13 @@ The I2C bus supports two operating modes, multi-master and master-slave; it usua
 
 Although the I2C bus structure is simple and uses two-wire transmission, communication between devices requires controlling the timing of SCL and SDA so that it satisfies the I2C bus transfer protocol; only then can data be transferred between devices. So what does the I2C protocol timing look like?
 
-**Protocol Layer**
+### Protocol Layer {.unnumbered .unlisted}
 
 The overall timing diagram of the IIC protocol is shown below:
 
-![Figure 14-2 I2C overall timing diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p58_img2.png>){#fig-viii-14-2 width=92%}
+![Figure 8-2 I2C overall timing diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p58_img2.png>){#fig-8-2 width=92%}
 
-A careful look at [Figure 14-2](#fig-viii-14-2) shows that the overall timing of the IIC protocol consists of four parts, distinguished in the figure above by ①, ②, ③ and ④.
+A careful look at [Figure 8-2](#fig-8-2) shows that the overall timing of the IIC protocol consists of four parts, distinguished in the figure above by ①, ②, ③ and ④.
 
 ① in the figure: bus idle state. Before the I2C devices start communicating (transferring data), the serial clock line SCL and the serial data line SDA are high because of the pull-ups; the I2C bus is then idle.
 
@@ -1268,33 +1286,33 @@ A careful look at [Figure 14-2](#fig-viii-14-2) shows that the overall timing of
 
 Since only one data line transfers the data, information would certainly be garbled without well-defined transfer rules, just as driving on a single road with no traffic rules leads to congestion or worse, however good the road. Although I2C with its two-wire structure has only one data line, it also has a clock line that lets the data line transfer data in order under its lead, just as vehicles on a single road move in an orderly way under the direction of traffic police or signal lights. So what rules does I2C follow?
 
-![Figure 14-3 I2C detailed timing diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p59_img1.png>){#fig-viii-14-3 width=92%}
+![Figure 8-3 I2C detailed timing diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p59_img1.png>){#fig-8-3 width=92%}
 
-As [Figure 14-3](#fig-viii-14-3) shows, after the I2C start signal has been sent, the master begins sending the data to be transferred. While the serial clock line SCL is low, SDA is allowed to change the data bit being transferred (1 is high, 0 is low); while SCL is high, SDA must stay stable. This amounts to transferring 1 bit of data per clock cycle; after 8 clock cycles, 8 bits of data, i.e. one byte, have been transferred. At the end of the 8th clock cycle the master releases SDA so that the slave can acknowledge; in the 9th clock cycle the slave pulls SDA low to acknowledge. If in the 9th clock cycle SDA is not detected low while SCL is high, this counts as not acknowledged and indicates that this data transfer failed. At the end of the 9th clock cycle the slave releases SDA so that the master can continue transferring data; if the master sends a stop signal, this transfer ends. Note that data is sent serially in units of 8 bits, i.e. one byte, and the most significant bit of the byte is sent first.
+As [Figure 8-3](#fig-8-3) shows, after the I2C start signal has been sent, the master begins sending the data to be transferred. While the serial clock line SCL is low, SDA is allowed to change the data bit being transferred (1 is high, 0 is low); while SCL is high, SDA must stay stable. This amounts to transferring 1 bit of data per clock cycle; after 8 clock cycles, 8 bits of data, i.e. one byte, have been transferred. At the end of the 8th clock cycle the master releases SDA so that the slave can acknowledge; in the 9th clock cycle the slave pulls SDA low to acknowledge. If in the 9th clock cycle SDA is not detected low while SCL is high, this counts as not acknowledged and indicates that this data transfer failed. At the end of the 9th clock cycle the slave releases SDA so that the master can continue transferring data; if the master sends a stop signal, this transfer ends. Note that data is sent serially in units of 8 bits, i.e. one byte, and the most significant bit of the byte is sent first.
 
 The I2C timing has now basically been covered, but one small question remains: when several I2C devices hang on the bus, how do we communicate with the device we want to transfer data with? This brings in the device address (also called the slave address, SLAVE ADDRESS).
 
-**IIC Device Address**
+### IIC Device Address {.unnumbered .unlisted}
 
 Every I2C device has a device address. Some I2C devices have a fixed device address, while for others the device address consists of a fixed part and a programmable part. This is because a system may well contain several identical devices, and the programmable part of the device address allows the maximum number of such devices to be connected to the I2C bus. For example, with E2PROM devices, several E2PROMs may be needed to increase the system's E2PROM capacity. The number of programmable address bits of a device is determined by the pins it has available; for example, E2PROM devices usually provide 3 pins for programmable address bits. Some I2C devices, however, have their device address set at the factory and the user cannot change it (for example, the device address of the real-time clock PCF8563 is fixed at `7'h51`). So, when the master wants to send data to a particular device, it only has to send the device address of the receiving device onto the bus.
 
-For the AT24C256, the device address is 1010 plus a 3-bit programmable address. The 3-bit programmable address is determined by the hardware connection of the 3 pins A2, A1 and A0 on the device (see Figure 33.2.2 (sic: no such figure in this document)). By connecting each of these three pins to GND or VCC in the hardware circuit, different programmable addresses can be set. The slave address can be confirmed from the levels of the A2, A1 and A0 pins on the module: if all three pins are connected to ground, the device address of this E2PROM is `7'h50`.
+For the AT24C256, the device address is 1010 plus a 3-bit programmable address. The 3-bit programmable address is determined by the hardware connection of the 3 pins A2, A1 and A0 on the device (see [Figure 8-15](#fig-8-15)). By connecting each of these three pins to GND or VCC in the hardware circuit, different programmable addresses can be set. The slave address can be confirmed from the levels of the A2, A1 and A0 pins on the module: if all three pins are connected to ground, the device address of this E2PROM is `7'h50`.
 
 []{#p60}
 
 During a data transfer, the master first issues a start signal on the bus, corresponding to the start bit S, then sends the device address in bit order from high to low, generally 7 bits. The 8th bit is the read/write control bit R/W: when it is 0, the master performs a write to the slave; when it is 1, the master performs a read from the slave. The master then receives the slave's response. For the AT24C256, the format of the transferred device address is shown in the figure below.
 
-![Figure 14-4 I2C device address format](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p60_img1.png>){#fig-viii-14-4 width=92%}
+![Figure 8-4 I2C device address format](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p60_img1.png>){#fig-8-4 width=92%}
 
-**Memory Address**
+### Memory Address {.unnumbered .unlisted}
 
-After sending the first byte (7-bit device address and one read/write control bit) and receiving a correct acknowledge from the slave, the master starts sending the word address. Generally speaking, every device compatible with the I2C protocol always contains registers or memory that can be read and written; the E2PROM memory used in this experiment contains a series of sequentially addressed memory cells. So, when we read or write a memory cell (including a register) in a device, we must first specify the address of the cell, i.e. the word address, and then write the content to that address. This address is one or two bytes long; the exact length is determined by the number of memory cells inside the device. When the number of memory cells does not exceed the largest number one byte can represent (2\^8=256), one byte is used; when it exceeds that, two bytes are needed. For example, among E2PROM memories, the AT24C02 has a capacity of 2Kbit=256Byte (bit is generally abbreviated b, Byte abbreviated B), and a one-byte address can address all of its cells, whereas the AT24C256 has a capacity of 64Kb=8KB (sic: 256 Kbit = 32 KB), which needs 13 address bits (2\^13=8KB) (sic: 15-bit word address, 2\^15 = 32 KB). Since I2C transfers in units of bytes, two address bytes are needed to address the whole memory. [Figure 14-5](#fig-viii-14-5) and [Figure 14-6](#fig-viii-14-5b) show the address layouts of devices with a one-byte word address and with a two-byte word address respectively. The one-byte word address device is exemplified by the AT24C02, a 2 Kb E2PROM memory, and the two-byte word address device by the AT24C256, a 256 Kb E2PROM memory. WA7 is bit 7 of the Word Address, and so on; WA is used to distinguish it from the A in the device address above.
+After sending the first byte (7-bit device address and one read/write control bit) and receiving a correct acknowledge from the slave, the master starts sending the word address. Generally speaking, every device compatible with the I2C protocol always contains registers or memory that can be read and written; the E2PROM memory used in this experiment contains a series of sequentially addressed memory cells. So, when we read or write a memory cell (including a register) in a device, we must first specify the address of the cell, i.e. the word address, and then write the content to that address. This address is one or two bytes long; the exact length is determined by the number of memory cells inside the device. When the number of memory cells does not exceed the largest number one byte can represent (2\^8=256), one byte is used; when it exceeds that, two bytes are needed. For example, among E2PROM memories, the AT24C02 has a capacity of 2Kbit=256Byte (bit is generally abbreviated b, Byte abbreviated B), and a one-byte address can address all of its cells, whereas the AT24C256 has a capacity of 64Kb=8KB (sic: 256 Kbit = 32 KB), which needs 13 address bits (2\^13=8KB) (sic: 15-bit word address, 2\^15 = 32 KB). Since I2C transfers in units of bytes, two address bytes are needed to address the whole memory. [Figure 8-5](#fig-8-5) and [Figure 8-6](#fig-8-6) show the address layouts of devices with a one-byte word address and with a two-byte word address respectively. The one-byte word address device is exemplified by the AT24C02, a 2 Kb E2PROM memory, and the two-byte word address device by the AT24C256, a 256 Kb E2PROM memory. WA7 is bit 7 of the Word Address, and so on; WA is used to distinguish it from the A in the device address above.
 
-![Figure 14-5 One-byte word address layout](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p60_img2.png>){#fig-viii-14-5 width=92%}
+![Figure 8-5 One-byte word address layout](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p60_img2.png>){#fig-8-5 width=92%}
 
-![Figure 14-5 (sic: 14-6) Two-byte word address layout](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p60_img3.png>){#fig-viii-14-5b width=92%}
+![Figure 8-6 Two-byte word address layout](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p60_img3.png>){#fig-8-6 width=92%}
 
-**IIC Read/Write Timing**
+### IIC Read/Write Timing {.unnumbered .unlisted}
 
 []{#p61}
 
@@ -1302,135 +1320,129 @@ After the master has sent the word address and the slave has acknowledged it cor
 
 The timing of an E2PROM single write (byte write) is shown in the figure below:
 
-![Figure 14-6 Single write (byte write) timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p61_img1.png>){#fig-viii-14-6 width=79%}
+![Figure 8-7 Single write (byte write) timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p61_img1.png>){#fig-8-7 width=79%}
 
-Following the timing diagram, the single write (byte write) operation flow is as follows (sic: the steps are not lettered in the source; "step c", "step d" etc. in this and the following procedures mean the 3rd, 4th, ... step):
+Following the timing diagram, the single write (byte write) operation flow is as follows:
 
-The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
+1.  The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
 
-After receiving the write control command, the slave returns an acknowledge (ACK) signal. If the slave does not acknowledge, an I2C communication error signal is output; if the master receives the ACK signal, writing of the word address starts. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step d is executed; for a one-byte address, jump to step c.
+2.  After receiving the write control command, the slave returns an acknowledge (ACK) signal. If the slave does not acknowledge, an I2C communication error signal is output; if the master receives the ACK signal, writing of the word address starts. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step 4 is executed; for a one-byte address, jump to step 3.
 
-Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step d;
+3.  Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step 4;
 
-The word address has been written; after the master receives the ACK signal returned by the slave, writing of the single data byte starts;
+4.  The word address has been written; after the master receives the ACK signal returned by the slave, writing of the single data byte starts;
 
-The single data byte has been written; after the master receives the ACK signal, it sends a stop signal to the slave, and the single write (byte write) is complete.
+5.  The single data byte has been written; after the master receives the ACK signal, it sends a stop signal to the slave, and the single write (byte write) is complete.
 
 That completes the introduction of the E2PROM single write (byte write) timing; next we introduce the E2PROM continuous write (page write) timing.
 
 The timing of an E2PROM continuous write (page write) is shown in the figure below:
 
-![Figure 14-7 Continuous write (page write) timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p61_img2.png>){#fig-viii-14-7 width=91%}
+![Figure 8-8 Continuous write (page write) timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p61_img2.png>){#fig-8-8 width=91%}
 
 Following the timing diagram, the continuous write (page write) operation flow is as follows:
 
-[]{#p62}
+1.  []{#p62}The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
 
-The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
+2.  After receiving the write control command, the slave returns an ACK signal. If the slave does not acknowledge (NACK), an I2C communication error signal is output; if the master receives the slave's ACK signal, writing of the word address starts. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step 4 is executed; for a one-byte address, jump to step 3;
 
-After receiving the write control command, the slave returns an ACK signal. If the slave does not acknowledge (NACK), an I2C communication error signal is output; if the master receives the slave's ACK signal, writing of the word address starts. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step d is executed; for a one-byte address, jump to step c;
+3.  Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step 4;
 
-Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step d;
+4.  The address has been written; after the master receives the ACK signal returned by the slave, writing of the first single data byte starts;
 
-The address has been written; after the master receives the ACK signal returned by the slave, writing of the first single data byte starts;
+5.  The data byte has been written; after the master receives the ACK signal returned by the slave, writing of the next single data byte starts;
 
-The data byte has been written; after the master receives the ACK signal returned by the slave, writing of the next single data byte starts;
+6.  Once all data has been written and the master has received the ACK signal returned by the slave, step 7 is executed. If the data has not all been written yet, jump back to step 5;
 
-Once all data has been written and the master has received the ACK signal returned by the slave, step g is executed. If the data has not all been written yet, jump back to step e;
-
-The master sends a stop signal to the slave, and the continuous write (page write) operation is complete.
+7.  The master sends a stop signal to the slave, and the continuous write (page write) operation is complete.
 
 That also completes the introduction of the E2PROM continuous write (page write) timing; next we summarise the difference between the E2PROM single write (byte write) and the E2PROM continuous write (page write):
 
-Comparing [Figure 14-6](#fig-viii-14-6) and [Figure 14-7](#fig-viii-14-7) shows that the difference lies in whether, after one data byte has been sent, the end (stop) signal is sent or the next data byte is sent. If the stop signal is sent, it is called a single write; if the next data byte is sent, it is called a continuous write. [Figure 14-6](#fig-viii-14-6) is the single write (byte write) timing of the AT24C256; for an I2C device with a one-byte word address, the 8-bit data can be sent serially right after the word address has been sent (corresponding to the word address high byte in [Figure 14-6](#fig-viii-14-6)) and the slave has acknowledged. [Figure 14-7](#fig-viii-14-7) is the continuous write (page write) timing of the AT24C256. Note that all I2C devices support single-byte data writes, but only some I2C devices support page writes. For an AT24C256 page write, no more data than the cell capacity of one page may be sent; the cell capacity of one AT24C256 page is 32 bytes (sic: AT24C256 page = 64 bytes). When the last cell of a page has been written, the address pointer points to the start of that page, and if more data is written, it overwrites the data at the start of the page.
+Comparing [Figure 8-7](#fig-8-7) and [Figure 8-8](#fig-8-8) shows that the difference lies in whether, after one data byte has been sent, the end (stop) signal is sent or the next data byte is sent. If the stop signal is sent, it is called a single write; if the next data byte is sent, it is called a continuous write. [Figure 8-7](#fig-8-7) is the single write (byte write) timing of the AT24C256; for an I2C device with a one-byte word address, the 8-bit data can be sent serially right after the word address has been sent (corresponding to the word address high byte in [Figure 8-7](#fig-8-7)) and the slave has acknowledged. [Figure 8-8](#fig-8-8) is the continuous write (page write) timing of the AT24C256. Note that all I2C devices support single-byte data writes, but only some I2C devices support page writes. For an AT24C256 page write, no more data than the cell capacity of one page may be sent; the cell capacity of one AT24C256 page is 32 bytes (sic: AT24C256 page = 64 bytes). When the last cell of a page has been written, the address pointer points to the start of that page, and if more data is written, it overwrites the data at the start of the page.
 
 With the I2C write timing covered, we next introduce the I2C read timing. Depending on how much data one read operation reads, read operations can be divided into random read operations and sequential read operations, explained in detail below.
 
-When the control command is sent, if the read/write control bit R/W is "1", i.e. a read command, the master is in the data-receiving state and the slave outputs data from that address cell. There are three ways to read data: current address read, random read and continuous read. A current address read is a read operation issued after a read or write operation. Because the internal address pointer of an I2C device is automatically incremented by one after a read or write operation, a current address read reads the data at the next word address. In other words, if the cell address of the previous read or write operation was 02, a current address read returns the cell data at address 03; the timing diagram is shown in [Figure 14-8](#fig-viii-14-8).
+When the control command is sent, if the read/write control bit R/W is "1", i.e. a read command, the master is in the data-receiving state and the slave outputs data from that address cell. There are three ways to read data: current address read, random read and continuous read. A current address read is a read operation issued after a read or write operation. Because the internal address pointer of an I2C device is automatically incremented by one after a read or write operation, a current address read reads the data at the next word address. In other words, if the cell address of the previous read or write operation was 02, a current address read returns the cell data at address 03; the timing diagram is shown in [Figure 8-9](#fig-8-9).
 
-![Figure 14-8 Current address read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p62_img1.png>){#fig-viii-14-8 width=92%}
+![Figure 8-9 Current address read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p62_img1.png>){#fig-8-9 width=92%}
 
 Following the timing diagram, the current address read operation flow is as follows:
 
-The master generates a start signal and sends it to the slave, and sends the read control command to the slave device, with the read/write control bit set high, meaning a data read from the slave. Note that the read control command is sent most significant bit first, least significant bit last;
+1.  The master generates a start signal and sends it to the slave, and sends the read control command to the slave device, with the read/write control bit set high, meaning a data read from the slave. Note that the read control command is sent most significant bit first, least significant bit last;
 
-After the slave receives the read control command, if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, then after receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
+2.  After the slave receives the read control command, if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, then after receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
 
-[]{#p63}
+3.  []{#p63}After the data has been received, the master generates a no-acknowledge signal (high for one clock);
 
-After the data has been received, the master generates a no-acknowledge signal (high for one clock);
+4.  The master sends a stop signal to the slave, and the current address read operation is complete.
 
-The master sends a stop signal to the slave, and the current address read operation is complete.
+Because a current address read makes it very inconvenient to read the data of an arbitrary address cell, there is the random read. The random read timing is a little strange; see [Figure 8-10](#fig-8-10).
 
-Because a current address read makes it very inconvenient to read the data of an arbitrary address cell, there is the random read. The random read timing is a little strange; see [Figure 14-9](#fig-viii-14-9).
-
-![Figure 14-9 Random address read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p63_img1.png>){#fig-viii-14-9 width=92%}
+![Figure 8-10 Random address read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p63_img1.png>){#fig-8-10 width=92%}
 
 Following the timing diagram, the current address read (sic: random address read) operation flow is as follows:
 
-The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
+1.  The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
 
-After the slave receives the read control command (sic: write control command, see the previous step), if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, the master starts writing the word address after receiving the ACK signal. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step d is executed; for a one-byte address, jump to step c;
+2.  After the slave receives the read control command (sic: write control command, see the previous step), if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, the master starts writing the word address after receiving the ACK signal. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step 4 is executed; for a one-byte address, jump to step 3;
 
-Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step d;
+3.  Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step 4;
 
-The word address has been written; after receiving the ACK signal returned by the slave, the master sends a start signal to the slave once more;
+4.  The word address has been written; after receiving the ACK signal returned by the slave, the master sends a start signal to the slave once more;
 
-The master sends the read control command to the slave, with the read/write control bit set high, meaning a data read from the slave;
+5.  The master sends the read control command to the slave, with the read/write control bit set high, meaning a data read from the slave;
 
-After receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
+6.  After receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
 
-After the data has been received, the master generates a no-acknowledge signal (high for one clock);
+7.  After the data has been received, the master generates a no-acknowledge signal (high for one clock);
 
-The master sends a stop signal to the slave, and the single-byte read operation is complete.
+8.  The master sends a stop signal to the slave, and the single-byte read operation is complete.
 
-That completes the steps of the random address read timing. What needs to be understood is that, after sending the device address and the word address, the random address read surprisingly sends a start signal and the device address again; moreover, the read/write control bit after the device address is "0" the first time, i.e. a write command, and "1" the second time, i.e. a read. Why such a strange operation? Because we need to make the memory-cell address pointer inside the slave point at the memory-cell address we want to read, a Dummy Write is sent first. It is called a dummy write because we do not really want to write data; this dummy write only makes the address pointer point at the word address given in the dummy write, and after the slave acknowledges, the data can be read in the current-address-read manner. As [Figure 14-9](#fig-viii-14-9) shows, the random address read is the combination of a single write operation without the data byte and a current address read operation.
+That completes the steps of the random address read timing. What needs to be understood is that, after sending the device address and the word address, the random address read surprisingly sends a start signal and the device address again; moreover, the read/write control bit after the device address is "0" the first time, i.e. a write command, and "1" the second time, i.e. a read. Why such a strange operation? Because we need to make the memory-cell address pointer inside the slave point at the memory-cell address we want to read, a Dummy Write is sent first. It is called a dummy write because we do not really want to write data; this dummy write only makes the address pointer point at the word address given in the dummy write, and after the slave acknowledges, the data can be read in the current-address-read manner. As [Figure 8-10](#fig-8-10) shows, the random address read is the combination of a single write operation without the data byte and a current address read operation.
 
-That completes the introduction of the random address read timing; next we introduce the continuous read. Current address reads and random reads both read one byte at a time; a continuous read changes the master's NACK of the current address read or random read into an ACK, meaning that reading continues. [Figure 14-10](#fig-viii-14-10) is a continuous read based on the current address read.
+That completes the introduction of the random address read timing; next we introduce the continuous read. Current address reads and random reads both read one byte at a time; a continuous read changes the master's NACK of the current address read or random read into an ACK, meaning that reading continues. [Figure 8-11](#fig-8-11) is a continuous read based on the current address read.
 
 []{#p64}
 
-![Figure 14-10 Current address continuous read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p64_img1.png>){#fig-viii-14-10 width=92%}
+![Figure 8-11 Current address continuous read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p64_img1.png>){#fig-8-11 width=92%}
 
-The master generates a start signal and sends it to the slave, and sends the read control command to the slave device, with the read/write control bit set high, meaning a data read from the slave. Note that the read control command is sent most significant bit first, least significant bit last;
+1.  The master generates a start signal and sends it to the slave, and sends the read control command to the slave device, with the read/write control bit set high, meaning a data read from the slave. Note that the read control command is sent most significant bit first, least significant bit last;
 
-After the slave receives the read control command, if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, then after receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
+2.  After the slave receives the read control command, if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, then after receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
 
-After the data has been received, the master generates an ACK signal and returns it to the slave; on receiving the ACK signal the slave starts transferring the next data byte. If the data transfer is complete, the master generates a NACK signal and returns it to the slave, and the next operation step is executed; if the data transfer is not complete, step c is executed again;
+3.  After the data has been received, the master generates an ACK signal and returns it to the slave; on receiving the ACK signal the slave starts transferring the next data byte. If the data transfer is complete, the master generates a NACK signal and returns it to the slave, and the next operation step is executed; if the data transfer is not complete, step 3 is executed again;
 
-The master sends a stop signal to the slave, and the current address continuous read operation is complete.
+4.  The master sends a stop signal to the slave, and the current address continuous read operation is complete.
 
-Where there is a current address continuous read, there is of course also a random address continuous read. The random address continuous read is based on the random address read timing of [Figure 14-9](#fig-viii-14-9), with the master's NACK changed into an ACK, meaning that reading continues; [Figure 14-11](#fig-viii-14-11) is the random address continuous read.
+Where there is a current address continuous read, there is of course also a random address continuous read. The random address continuous read is based on the random address read timing of [Figure 8-10](#fig-8-10), with the master's NACK changed into an ACK, meaning that reading continues; [Figure 8-12](#fig-8-12) is the random address continuous read.
 
-![Figure 14-11 Random address continuous read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p64_img2.png>){#fig-viii-14-11 width=92%}
+![Figure 8-12 Random address continuous read timing](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p64_img2.png>){#fig-8-12 width=92%}
 
 Following the timing diagram, the random address continuous read operation flow is as follows:
 
-The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
+1.  The master generates a start signal and sends it to the slave, and sends the write control command to the slave device, with the read/write control bit set low, meaning a data write to the slave. Note that the write control command is sent most significant bit first, least significant bit last;
 
-After the slave receives the read control command (sic: write control command), if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, the master starts writing the word address after receiving the ACK signal. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step d is executed; for a one-byte address, jump to step c;
+2.  After the slave receives the read control command (sic: write control command), if it returns a NACK signal, an I2C communication error signal is output; if it returns an ACK signal, the master starts writing the word address after receiving the ACK signal. Depending on the device type, we first have to determine whether the device uses a one-byte or a two-byte address. For a two-byte address, the high 8 address bits are first written to the slave, most significant bit first; after the ACK signal returned by the slave is received, the low 8 address bits are written, most significant bit first, and once the two-byte word address has been written, step 4 is executed; for a one-byte address, jump to step 3;
 
-[]{#p65}
+3.  []{#p65}Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step 4;
 
-Write the one-byte memory address, most significant bit first; once the one-byte word address has been written, execute step d;
+4.  The word address has been written; after receiving the ACK signal returned by the slave, the master sends a start signal to the slave once more;
 
-The word address has been written; after receiving the ACK signal returned by the slave, the master sends a start signal to the slave once more;
+5.  The master sends the read control command to the slave, with the read/write control bit set high, meaning a data read from the slave;
 
-The master sends the read control command to the slave, with the read/write control bit set high, meaning a data read from the slave;
+6.  After receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
 
-After receiving the ACK signal returned by the slave, the master starts receiving the single data byte returned by the slave;
+7.  After the data has been received, the master generates an ACK signal and returns it to the slave; on receiving the ACK signal the slave starts transferring the next data byte. If the data transfer is complete, the master generates a NACK signal and returns it to the slave, and the next operation step is executed; if the data transfer is not complete, step 7 is executed again;
 
-After the data has been received, the master generates an ACK signal and returns it to the slave; on receiving the ACK signal the slave starts transferring the next data byte. If the data transfer is complete, the master generates a NACK signal and returns it to the slave, and the next operation step is executed; if the data transfer is not complete, the step (sic: step letter missing) is executed again;
-
-The master sends a stop signal to the slave, and the random address continuous read operation is complete.
+8.  The master sends a stop signal to the slave, and the random address continuous read operation is complete.
 
 The IIC read/write methods above are briefly summarised in the figure below:
 
-![Figure 14-12 IIC read/write operation methods](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p65_img1.png>){#fig-viii-14-12 width=92%}
+![Figure 8-13 IIC read/write operation methods](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p65_img1.png>){#fig-8-13 width=92%}
 
 At this point the I2C protocol has basically been covered. In this chapter we mainly use single writes and random reads for the E2PROM read/write test.
 
-![Figure 14-14 (sic: there is no Figure 14-13) AT24C256 chip pinout](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p65_img2.png>){#fig-viii-14-14 width=35%}
+![Figure 8-14 AT24C256 chip pinout](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p65_img2.png>){#fig-8-14 width=35%}
 
 The AT24C256 pin functions are as follows:
 
@@ -1446,33 +1458,33 @@ WP (write protect): the AT24C256 has a write-protect pin that provides data prot
 
 []{#p66}
 
-![Figure 14-15 AT24C256 module schematic](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p66_img1.png>){#fig-viii-14-15 width=92%}
+![Figure 8-15 AT24C256 module schematic](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p66_img1.png>){#fig-8-15 width=92%}
 
 As the figure above shows, the programmable address pins A2, A1 and A0 of this E2PROM module are connected to ground, so the device address of the AT24C256 is 1010000, as shown in the figure below:
 
-![Figure 14-16 AT24C256 device address](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p66_img2.png>){#fig-viii-14-16 width=92%}
+![Figure 8-16 AT24C256 device address](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p66_img2.png>){#fig-8-16 width=92%}
 
-## 2. Creating the Project and Writing the Design Files {#sec-viii-2-create-project}
+## 8.2 Creating the Project and Writing the Design Files {#ch8-s2}
 
-**Experiment Task**
+### Experiment Task {.unnumbered .unlisted}
 
 The experiment task of this section is to first write the data 0 to 255 to the memory addresses 0 to 255 of the E2PROM (AT24C256) respectively; after writing, the data at memory addresses 0 to 255 is read back. If all values read are correct, the LED stays on; otherwise the LED blinks.
 
-**Program Design**
+### Program Design {.unnumbered .unlisted}
 
-From the experiment task, the function is a read/write test of the E2PROM module, with the result of the read/write test shown on the LED. For the read/write test of the E2PROM module, the FPGA is the master and the E2PROM module is the slave, and the FPGA controls reading and writing of the E2PROM module over the IIC protocol. So the module partitioning needs an IIC driver module and an E2PROM read/write module, named i2c_dri and e2prom_rw respectively. The result of the read/write test is shown on the LED, i.e. if all values read are correct the LED stays on, otherwise the LED blinks, so an E2PROM read/write test result display module is also needed; this module is named rw_result_led. Finally, a top-level module is needed that instantiates the sub-function modules and connects the corresponding signals of the function modules. This experiment needs the system clock, and a system reset is also indispensable in an FPGA system: when the program runs away or behaves abnormally in some other way, it restores the program to its default state. From the analysis above, this experiment needs 2 input ports, the system clock and the system reset; the outputs are the LED port, the IIC serial clock signal SCL and the IIC serial data signal SDA. In summary, the overall block diagram of the experiment project is shown in [Figure 4-17 (sic: 14-17)](#fig-viii-14-17).
+From the experiment task, the function is a read/write test of the E2PROM module, with the result of the read/write test shown on the LED. For the read/write test of the E2PROM module, the FPGA is the master and the E2PROM module is the slave, and the FPGA controls reading and writing of the E2PROM module over the IIC protocol. So the module partitioning needs an IIC driver module and an E2PROM read/write module, named i2c_dri and e2prom_rw respectively. The result of the read/write test is shown on the LED, i.e. if all values read are correct the LED stays on, otherwise the LED blinks, so an E2PROM read/write test result display module is also needed; this module is named rw_result_led. Finally, a top-level module is needed that instantiates the sub-function modules and connects the corresponding signals of the function modules. This experiment needs the system clock, and a system reset is also indispensable in an FPGA system: when the program runs away or behaves abnormally in some other way, it restores the program to its default state. From the analysis above, this experiment needs 2 input ports, the system clock and the system reset; the outputs are the LED port, the IIC serial clock signal SCL and the IIC serial data signal SDA. In summary, the overall block diagram of the experiment project is shown in [Figure 8-17](#fig-8-17).
 
 []{#p67}
 
-![Figure 14-17 E2PROM read/write test system block diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p67_img1.png>){#fig-viii-14-17 width=92%}
+![Figure 8-17 E2PROM read/write test system block diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p67_img1.png>){#fig-8-17 width=92%}
 
-**IIC Driver Module Design**
+#### IIC Driver Module Design {.unnumbered .unlisted}
 
-First we introduce the design of the IIC driver module. The main function of the I2C driver module is to perform data read and write operations on the E2PROM memory chip according to the I2C protocol. The block diagram of the I2C driver module is shown in [Figure 14-18](#fig-viii-14-18).
+First we introduce the design of the IIC driver module. The main function of the I2C driver module is to perform data read and write operations on the E2PROM memory chip according to the I2C protocol. The block diagram of the I2C driver module is shown in [Figure 8-18](#fig-8-18).
 
-![Figure 14-18 IIC driver module block diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p67_img2.png>){#fig-viii-14-18 width=81%}
+![Figure 8-18 IIC driver module block diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p67_img2.png>){#fig-8-18 width=81%}
 
-As [Figure 14-18](#fig-viii-14-18) shows, the I2C driver module has 13 input/output signals: 7 input signals, 5 output signals, and one more, sda, which can be used both as an output and as an input. Among the input signals, clk and rst_n are the system clock and reset signal passed from the top level into the instantiated I2C driver module; i2c_exec is the I2C trigger signal, generated by and passed in from the e2prom read/write module, active high; i2c_rh_wl is the I2C read/write control signal: i2c_rh_wl = 1 means a read operation, i2c_rh_wl = 0 means a write operation. Passed in together with the i2c_exec signal are the word address i2c_addr[15:0] and the byte to be written, i2c_data_w[7:0]. When the I2C trigger (execute) signal is active and the i2c_rh_wl signal is 0, the module performs a single write operation, writing the data i2c_data_w to the E2PROM at the I2C device word address i2c_addr; when i2c_rh_wl is 1, the module performs a random data read operation, reading the data from the E2PROM at the I2C device word address i2c_addr. As mentioned earlier, I2C device word addresses come as one-byte and two-byte addresses. To handle this, we feed a bit_ctrl signal into the module. bit_ctrl is the word address bit control signal, a parameter defined in the top-level module and passed into the I2C driver module through instantiation. bit_ctrl = 1 means a two-byte word address: in data read/write operations all 16 bits of the word address i2c_addr are written; bit_ctrl = 0 means a one-byte word address: in data read/write operations only the low 8 bits of the word address i2c_addr are written.
+As [Figure 8-18](#fig-8-18) shows, the I2C driver module has 13 input/output signals: 7 input signals, 5 output signals, and one more, sda, which can be used both as an output and as an input. Among the input signals, clk and rst_n are the system clock and reset signal passed from the top level into the instantiated I2C driver module; i2c_exec is the I2C trigger signal, generated by and passed in from the e2prom read/write module, active high; i2c_rh_wl is the I2C read/write control signal: i2c_rh_wl = 1 means a read operation, i2c_rh_wl = 0 means a write operation. Passed in together with the i2c_exec signal are the word address i2c_addr[15:0] and the byte to be written, i2c_data_w[7:0]. When the I2C trigger (execute) signal is active and the i2c_rh_wl signal is 0, the module performs a single write operation, writing the data i2c_data_w to the E2PROM at the I2C device word address i2c_addr; when i2c_rh_wl is 1, the module performs a random data read operation, reading the data from the E2PROM at the I2C device word address i2c_addr. As mentioned earlier, I2C device word addresses come as one-byte and two-byte addresses. To handle this, we feed a bit_ctrl signal into the module. bit_ctrl is the word address bit control signal, a parameter defined in the top-level module and passed into the I2C driver module through instantiation. bit_ctrl = 1 means a two-byte word address: in data read/write operations all 16 bits of the word address i2c_addr are written; bit_ctrl = 0 means a one-byte word address: in data read/write operations only the low 8 bits of the word address i2c_addr are written.
 
 Among the output signals, dri_clk is the working clock of this module, divided down from the system clock sys_clk; its clock frequency is 4 times the frequency of the serial clock scl.
 
@@ -1480,35 +1492,35 @@ Among the output signals, dri_clk is the working clock of this module, divided d
 
 The I2C start signal is generated by pulling sda low while scl is high, and the I2C stop signal is generated by sda going from low to high while scl is high. The waveforms of detecting these start and stop signals with dri_clk are shown in the figure below:
 
-![Figure 14-19 dri_clk, the 4x-frequency clock of scl](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p68_img1.png>){#fig-viii-14-19 width=92%}
+![Figure 8-19 dri_clk, the 4x-frequency clock of scl](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p68_img1.png>){#fig-8-19 width=92%}
 
-[Figure 14-19](#fig-viii-14-19) shows that when the frequency of dri_clk is at least 4 times that of scl, the I2C start and stop signals can be generated correctly.
+[Figure 8-19](#fig-8-19) shows that when the frequency of dri_clk is at least 4 times that of scl, the I2C start and stop signals can be generated correctly.
 
 The clock signal dri_clk is passed to the e2prom read/write module (e2prom_rw) as that module's working clock. Output to the e2prom read/write module (e2prom_rw) is the I2C operation-done signal i2c_done, active high, which indicates that one I2C operation has completed; the i2c_data_r[7:0] signal is the single data byte read from the E2PROM, output to the e2prom read/write module (e2prom_rw); scl and sda are the serial clock signal and the serial data signal, generated by the module and passed to the E2PROM memory chip.
 
 Given the operation flows of the I2C device single write and random read, it is very convenient to implement the I2C device read/write operations with a state machine. Following the operation flows of the I2C device single write and random read, the I2C read/write state transition diagram is as follows.
 
-![Figure 14-20 I2C driver module state transition diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p68_img2.png>){#fig-viii-14-20 width=80%}
+![Figure 8-20 I2C driver module state transition diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p68_img2.png>){#fig-8-20 width=80%}
 
 []{#p69}
 
-The state transitions in [Figure 14-20](#fig-viii-14-20) are as follows (sic: the steps are not numbered in the source; "step (5)", "(6)", "(8)" below mean the 5th, 6th and 8th item):
+The state transitions in [Figure 8-20](#fig-8-20) are as follows:
 
-After the I2C driver module receives the I2C trigger (execute) signal (i2c_exec), the IIC control bus jumps from the idle state to the write control command state (st_sladdr), and the FPGA starts sending the write control command (slave address + write control) to the E2PROM;
+1.  After the I2C driver module receives the I2C trigger (execute) signal (i2c_exec), the IIC control bus jumps from the idle state to the write control command state (st_sladdr), and the FPGA starts sending the write control command (slave address + write control) to the E2PROM;
 
-After the write control command has been sent, the FPGA starts sending the word address (i2c_addr[15:0]) to the E2PROM. The I2C driver module decides according to the received word address bit control signal (bit_ctrl): if bit_ctrl is 0, a one-byte word address is written (st_addr8); if bit_ctrl is 1, a two-byte word address is written (st_addr16). The E2PROM used here is an AT24C256, so the word address bit control signal received by the I2C driver module is 1, and it jumps from the write control command state (st_sladdr) to the write two-byte word address state (st_addr16);
+2.  After the write control command has been sent, the FPGA starts sending the word address (i2c_addr[15:0]) to the E2PROM. The I2C driver module decides according to the received word address bit control signal (bit_ctrl): if bit_ctrl is 0, a one-byte word address is written (st_addr8); if bit_ctrl is 1, a two-byte word address is written (st_addr16). The E2PROM used here is an AT24C256, so the word address bit control signal received by the I2C driver module is 1, and it jumps from the write control command state (st_sladdr) to the write two-byte word address state (st_addr16);
 
-The defined write address state (st_addr16) is the state that writes the high eight bits of the two-byte word device address (sic: word address; likewise "device address" in the rest of this step and at the start of the next); because the state that writes the low eight bits of a two-byte word address is the same as the state that writes a one-byte word address, st_addr8 is both the state for the low eight bits of a two-byte word address and the state for a one-byte word address. After the high eight bits of the two-byte device address have been sent, the next state is the state that sends the low eight bits of the two-byte word address;
+3.  The defined write address state (st_addr16) is the state that writes the high eight bits of the two-byte word device address (sic: word address; likewise "device address" in the rest of this step and at the start of the next); because the state that writes the low eight bits of a two-byte word address is the same as the state that writes a one-byte word address, st_addr8 is both the state for the low eight bits of a two-byte word address and the state for a one-byte word address. After the high eight bits of the two-byte device address have been sent, the next state is the state that sends the low eight bits of the two-byte word address;
 
-After the device address has been sent, the I2C driver module uses the write flag signal (wr_flag, registered from i2c_rh_wl while i2c_exec is high) to decide whether the next step is a read or a write operation. If the i2c_rh_wl signal is 0, the write data state (st_data_wr) is entered next and step (5) is executed in order; if the i2c_rh_wl signal is 1, it jumps to step (6), the send read control command state st_addr_rd ((1), (2) and (3) are the dummy write before the random read);
+4.  After the device address has been sent, the I2C driver module uses the write flag signal (wr_flag, registered from i2c_rh_wl while i2c_exec is high) to decide whether the next step is a read or a write operation. If the i2c_rh_wl signal is 0, the write data state (st_data_wr) is entered next and step 5 is executed in order; if the i2c_rh_wl signal is 1, it jumps to step 6, the send read control command state st_addr_rd (steps 1, 2 and 3 are the dummy write before the random read);
 
-In the write data state (st_data_wr), the I2C driver module writes the received data to be written (i2c_data_w[7:0]) into the E2PROM memory chip; after the write operation is done it jumps directly to step (8) and enters the stop state;
+5.  In the write data state (st_data_wr), the I2C driver module writes the received data to be written (i2c_data_w[7:0]) into the E2PROM memory chip; after the write operation is done it jumps directly to step 8 and enters the stop state;
 
-st_addr_rd: the FPGA starts sending the read control command (repeated start + device address + read control) to the E2PROM; after the read control command has been sent, the next step, the read data operation (st_data_rd), starts;
+6.  st_addr_rd: the FPGA starts sending the read control command (repeated start + device address + read control) to the E2PROM; after the read control command has been sent, the next step, the read data operation (st_data_rd), starts;
 
-The read data operation (st_data_rd) is where the I2C driver module reads the data to be read (i2c_data_r[7:0]) out of the E2PROM memory chip; after the read operation is done, the next step follows in order;
+7.  The read data operation (st_data_rd) is where the I2C driver module reads the data to be read (i2c_data_r[7:0]) out of the E2PROM memory chip; after the read operation is done, the next step follows in order;
 
-After entering the stop state (st_stop), the FPGA sends the I2C operation-done signal (st_done) to the E2PROM, one I2C operation is complete, and the state machine then jumps back to st_idle (initial state) to wait for the next I2C trigger (execute) signal (i2c_exec).
+8.  After entering the stop state (st_stop), the FPGA sends the I2C operation-done signal (st_done) to the E2PROM, one I2C operation is complete, and the state machine then jumps back to st_idle (initial state) to wait for the next I2C trigger (execute) signal (i2c_exec).
 
 The output serial data sda is a bidirectional port through which the master sends control commands, addresses and data to the slave and receives the ACK signals returned by the slave as well as the read data. The ACK signal returned to the master is one of the conditions for checking whether the master's transmission succeeded.
 
@@ -1516,13 +1528,13 @@ The signal sda_in buffers the serial data sda, and the i2c_ack signal is the ACK
 
 The i2c_ack signal is assigned from the sda_in signal only while the state machine is in one of the acknowledge states, when sda_in carries the ACK signal returned by the slave; in all other states it stays low.
 
-While the I2C bus is idle, the I2C data direction control signal (sda_dir) is set high, setting the direction of the sda bus to data output by the master FPGA. Why define an I2C data direction control signal at all? Because the data line SDA is bidirectional, as shown in [Figure 14-23](#fig-viii-14-23) (sic: there are no Figures 14-21 and 14-22); to avoid the master and the slave driving the data line at the same time, a tri-state gate structure can be used inside the FPGA to prevent this. sda_dir is the I2C data direction: 1 means the master (FPGA) outputs the signal, 0 means the FPGA outputs high impedance, i.e. releases control. This is shown in [Figure 14-24](#fig-viii-14-24):
+While the I2C bus is idle, the I2C data direction control signal (sda_dir) is set high, setting the direction of the sda bus to data output by the master FPGA. Why define an I2C data direction control signal at all? Because the data line SDA is bidirectional, as shown in [Figure 8-21](#fig-8-21); to avoid the master and the slave driving the data line at the same time, a tri-state gate structure can be used inside the FPGA to prevent this. sda_dir is the I2C data direction: 1 means the master (FPGA) outputs the signal, 0 means the FPGA outputs high impedance, i.e. releases control. This is shown in [Figure 8-22](#fig-8-22):
 
 []{#p70}
 
-![Figure 14-23 SDA bidirectional data line](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p70_img1.png>){#fig-viii-14-23 width=46%}
+![Figure 8-21 SDA bidirectional data line](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p70_img1.png>){#fig-8-21 width=46%}
 
-![Figure 14-24 sda_dir controls the I2C data direction](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p70_img2.png>){#fig-viii-14-24 width=46%}
+![Figure 8-22 sda_dir controls the I2C data direction](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p70_img2.png>){#fig-8-22 width=46%}
 
 So in an I2C single write operation, i.e. every time the FPGA outputs data, sda_dir must first be pulled high before the data transfer, and pulled low again after the data transfer is complete, handing control of the SDA bus to the slave so that it can send its acknowledge.
 
@@ -1570,7 +1582,7 @@ always @(posedge clk or negedge rst_n) begin
 end
 ```
 
-State transitions of the three-process state machine: every state jumps as shown in [Figure 4-20 (sic: 14-20)](#fig-viii-14-20); the state transition code below converts [Figure 4-20](#fig-viii-14-20) into RTL code.
+State transitions of the three-process state machine: every state jumps as shown in [Figure 8-20](#fig-8-20); the state transition code below converts [Figure 8-20](#fig-8-20) into RTL code.
 
 ```verilog
 //combinational logic: evaluate the state transition conditions
@@ -1695,15 +1707,15 @@ end
 
 With this, the code of the I2C driver module is complete; next we start writing the code of the E2PROM module.
 
-**E2PROM Read/Write Module**
+#### E2PROM Read/Write Module {.unnumbered .unlisted}
 
 []{#p74}
 
 The E2PROM read/write module mainly controls the I2C read/write process, including providing the word address and the data to be written to that address, starting I2C read/write operations, and checking whether the data read and the data written match.
 
-The block diagram and input/output ports of the E2PROM read/write module are shown in [Figure 14-25](#fig-viii-14-25).
+The block diagram and input/output ports of the E2PROM read/write module are shown in [Figure 8-23](#fig-8-23).
 
-![Figure 14-25 E2PROM read/write module block diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p74_img1.png>){#fig-viii-14-25 width=92%}
+![Figure 8-23 E2PROM read/write module block diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p74_img1.png>){#fig-8-23 width=92%}
 
 The E2PROM read/write module has 11 input/output signals, 5 input signals and 6 output signals (sic: the figure shows 12 signals, 7 of them outputs incl. bit_ctrl). Among the inputs, clk and rst_n are the I2C drive clock dri_clk and the system reset signal, instantiated from the top level into the E2PROM read/write module; i2c_data_r is the data read from the E2PROM, i2c_done is the done signal of one I2C operation, and i2c_ack is the I2C acknowledge flag. These three signals all come in from the I2C driver module (i2c_dri.v). i2c_rh_wl is the I2C read/write control signal; its initial value is 0, meaning single writes are in progress; after 256 data have been written, this signal is pulled high and I2C starts random reads. i2c_exec is the I2C trigger-execute signal: pulling i2c_exe (sic: i2c_exec) high for one cycle triggers one I2C operation. i2c_addr is the I2C device word address and i2c_data_w is the data I2C is to write; both start at 0 and are incremented by 1 each time the single-write done signal i2c_done arrives. rw_done is the E2PROM read/write test done signal, pulled high for one cycle when the I2C reading and writing is finished; rw_result is the E2PROM read/write test result: the data read are compared with the data written, and if they match, the E2PROM read/write test has succeeded and rw_result is driven high. rw_done and rw_result are passed to the read/write test result display module (rw_result_led.v).
 
@@ -1740,7 +1752,7 @@ case(flow_cnt)
             end
 ```
 
-After all data have been written, a read operation is issued, i.e. i2c_exec is pulled high and i2c_rh_wl is pulled high (high means read); then data are read from E2PROM addresses 0 to 255 respectively, and each value read is checked against the value written. Only if the data match and every IIC operation produced an acknowledge (i2c_ack) is the E2PROM read/write test correct; otherwise the read/write test fails. This code is part of the same code as in (1) (sic: the write-flow code above), so only the key code is shown.
+After all data have been written, a read operation is issued, i.e. i2c_exec is pulled high and i2c_rh_wl is pulled high (high means read); then data are read from E2PROM addresses 0 to 255 respectively, and each value read is checked against the value written. Only if the data match and every IIC operation produced an acknowledge (i2c_ack) is the E2PROM read/write test correct; otherwise the read/write test fails. This code is part of the same code as the write-flow code above, so only the key code is shown.
 
 ```verilog
             2'd2 : begin
@@ -1768,7 +1780,7 @@ default : ;
 endcase
 ```
 
-**E2PROM Read/Write Test Result Display Module**
+#### E2PROM Read/Write Test Result Display Module {.unnumbered .unlisted}
 
 After the read/write test is complete, the rw_done and rw_result signals are output: rw_done is the E2PROM read/write test done signal and rw_result is the result of the read/write test, 0 meaning the read/write failed and 1 meaning it was correct. In the E2PROM read/write test result display module, we show the result of the E2PROM read/write test by the state of the LED: the LED staying on means the E2PROM read/write test succeeded, and the LED blinking at 0.25 s intervals means the E2PROM read/write test failed.
 
@@ -1813,121 +1825,115 @@ end
 
 Finally, simply instantiate the three modules together in the top level.
 
-## 3. Synthesis, Place & Route and Bitstream Generation {#sec-viii-3-synthesis}
+## 8.3 Synthesis, Place & Route and Bitstream Generation {#ch8-s3}
 
-**Adding the Integrated Logic Analyzer**
+### Adding the Integrated Logic Analyzer {.unnumbered .unlisted}
 
-[]{#p77}
+1.  []{#p77}As can be seen in the previous chapter, the i2c_rh_wl signal mainly controls the read/write state, and while it controls the read/write state the trigger signal i2c_exec is also needed. In other words, by observing the state of these two signals we can observe whether the address and the data are written. So the Debug signals are added as follows:
 
-As can be seen in the previous chapter, the i2c_rh_wl signal mainly controls the read/write state, and while it controls the read/write state the trigger signal i2c_exec is also needed. In other words, by observing the state of these two signals we can observe whether the address and the data are written. So the Debug signals are added as follows:
+    ![Figure 8-24 Adding the IIC Debug signals](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p77_img1.png>){#fig-8-24 width=75%}
 
-![Figure 14-31 Adding the IIC Debug signals (sic: there are no Figures 14-26 to 14-30)](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p77_img1.png>){#fig-viii-14-31 width=75%}
+2.  After the Debug signals have been added, the current project is synthesized and the depth of the signals to be captured is set.
 
-After the Debug signals have been added, the current project is synthesized and the depth of the signals to be captured is set.
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p77_img2.png>){width=92%}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p77_img2.png>){width=92%}
+    []{#p78}
 
-[]{#p78}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p78_img1.png>){width=92%}
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p78_img1.png>){width=92%}
+    ![Figure 8-25 Setting the depth of the Debug signals](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p78_img2.png>){#fig-8-25 width=92%}
 
-![Figure 14-32 Setting the depth of the Debug signals](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p78_img2.png>){#fig-viii-14-32 width=92%}
+3.  Check whether it has been written to the constraints file.
 
-Check whether it has been written to the constraints file.
+    []{#p79}
 
-[]{#p79}
-
-![Figure 14-33 Debug information written to the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p79_img1.jpg>){#fig-viii-14-33 width=92%}
+    ![Figure 8-26 Debug information written to the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p79_img1.jpg>){#fig-8-26 width=92%}
 
 With the Debug signals added, timing constraints can be applied next.
 
-**Adding Timing Constraints**
+### Adding Timing Constraints {.unnumbered .unlisted}
 
-After synthesis completes, open the timing constraints: after you click the "Edit Timing Constraints" button, Vivado opens the "Timing Constraints" view; clicking the "+" button in that view adds a clock constraint, as shown in the figure below:
+1.  After synthesis completes, open the timing constraints: after you click the "Edit Timing Constraints" button, Vivado opens the "Timing Constraints" view; clicking the "+" button in that view adds a clock constraint, as shown in the figure below:
 
-![Figure 14-34 Adding the primary clock timing constraint](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p79_img2.png>){#fig-viii-14-34 width=92%}
+    ![Figure 8-27 Adding the primary clock timing constraint](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p79_img2.png>){#fig-8-27 width=92%}
 
-After clicking "+", fill in the information of the clock to be constrained in the "Create Clock" dialog that pops up, as shown in the figure below:
+2.  After clicking "+", fill in the information of the clock to be constrained in the "Create Clock" dialog that pops up, as shown in the figure below:
 
-![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p79_img3.png>){width=46%}
+    ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p79_img3.png>){width=46%}
 
-[]{#p80}
+    []{#p80}
 
-![Figure 14-35 Constraining the primary clock](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img1.png>){#fig-viii-14-35 width=61%}
+    ![Figure 8-28 Constraining the primary clock](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img1.png>){#fig-8-28 width=61%}
 
-After saving, check whether the clock constraint has been written to the constraints file, as shown in the figure below:
+3.  After saving, check whether the clock constraint has been written to the constraints file, as shown in the figure below:
 
-![Figure 14-36 Primary clock constraint written](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img2.png>){#fig-viii-14-36 width=92%}
+    ![Figure 8-29 Primary clock constraint written](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img2.png>){#fig-8-29 width=92%}
 
 The constraints file shows that the clock constraint has now been written to it; next come the pin constraints.
 
-**Adding Pin Constraints**
+### Adding Pin Constraints {.unnumbered .unlisted}
 
 The steps above added timing constraints, but the pins to be used have not been constrained yet; next the pin constraints are added.
 
-After synthesis, open "Open Elaborated Design", as shown in the figure below:
+1.  After synthesis, open "Open Elaborated Design", as shown in the figure below:
 
-![Figure 14-37 Opening the pin constraints](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img3.png>){#fig-viii-14-37 width=34%}
+    ![Figure 8-30 Opening the pin constraints](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img3.png>){#fig-8-30 width=34%}
 
-The pin constraints, as shown in the figure below:
+2.  The pin constraints, as shown in the figure below:
 
-![Figure 14-38 Constraining the pins](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img4.png>){#fig-viii-14-38 width=92%}
+    ![Figure 8-31 Constraining the pins](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p80_img4.png>){#fig-8-31 width=92%}
 
-[]{#p81}
+3.  []{#p81}Once the pins have been assigned, save; after saving you can check whether the current pin constraints have been written to the constraints file, as shown in the figure below:
 
-Once the pins have been assigned, save; after saving you can check whether the current pin constraints have been written to the constraints file, as shown in the figure below:
+    ![Figure 8-32 Pin constraints written to the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p81_img1.png>){#fig-8-32 width=92%}
 
-![Figure 14-39 Pin constraints written to the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p81_img1.png>){#fig-viii-14-39 width=92%}
-
-**On-board Verification**
+### On-board Verification {.unnumbered .unlisted}
 
 Once the whole FPGA project has been constrained, the Bit file can be generated for on-board verification. After the Bit file has been generated, check whether there are timing errors; this design has no timing errors, as shown in the figure below:
 
-![Figure 14-40 Timing results](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p81_img2.png>){#fig-viii-14-40 width=92%}
+![Figure 8-33 Timing results](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p81_img2.png>){#fig-8-33 width=92%}
 
-## 4. On-board Verification {#sec-viii-4-onboard}
+## 8.4 On-board Verification {#ch8-s4}
 
-First connect the computer to the FPGA Debug interface with the data cable; see the hardware connection diagram, [Figure 14-41](#fig-viii-14-41).
+1.  First connect the computer to the FPGA Debug interface with the data cable; see the hardware connection diagram, [Figure 8-34](#fig-8-34).
 
-![Figure 14-41](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p81_img3.jpg>){#fig-viii-14-41 width=92%}
+    ![Figure 8-34 Hardware connection diagram](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p81_img3.jpg>){#fig-8-34 width=92%}
 
-[]{#p82}
+2.  []{#p82}Download the BIT file generated by this experiment to the development board. In the ILA, the trigger condition is i2c_rh_wl low and i2c_exec high, capturing the address and the data written.
 
-Download the BIT file generated by this experiment to the development board. In the ILA, the trigger condition is i2c_rh_wl low and i2c_exec high, capturing the address and the data written.
+    Because writing is fast, after setting the capture condition and starting the trigger, press reset and then release it to capture the write operation. Also, if the ILA is set to only one window, only the write of 0 to address 0 can be seen, so the number of windows must be set to 2. The window settings are shown in [Figure 8-35](#fig-8-35), and the write result captured by the Integrated Logic Analyzer in [Figure 8-36](#fig-8-36).
 
-Because writing is fast, after setting the capture condition and starting the trigger, press reset and then release it to capture the write operation. Also, if the ILA is set to only one window, only the write of 0 to address 0 can be seen, so the number of windows must be set to 2. The window settings are shown in [Figure 14-42](#fig-viii-14-42), and the write result captured by the Integrated Logic Analyzer in [Figure 14-43](#fig-viii-14-43).
+    ![Figure 8-35 Setting the ILA windows](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p82_img1.png>){#fig-8-35 width=67%}
 
-![Figure 14-42 Setting the ILA windows](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p82_img1.png>){#fig-viii-14-42 width=67%}
+    ![Figure 8-36 Write operation signal capture](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p82_img2.png>){#fig-8-36 width=92%}
 
-![Figure 14-43 Write operation signal capture](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p82_img2.png>){#fig-viii-14-43 width=92%}
+    [Figure 8-36](#fig-8-36) shows that when a write operation is performed and the IIC signal is triggered, data 0 is written to address 0, then data 1 to address 1, which matches the simulation design; so the write address and the write data are correct.
 
-[Figure 14-43](#fig-viii-14-43) shows that when a write operation is performed and the IIC signal is triggered, data 0 is written to address 0, then data 1 to address 1, which matches the simulation design; so the write address and the write data are correct.
+3.  The ILA capture for reading data is the same as for the write operation, except that the number of windows is set to 4, because with 2 the data read is 0 and one cannot see whether the data is correct. The window settings are shown in [Figure 8-37](#fig-8-37), and the read result captured by the Integrated Logic Analyzer in [Figure 8-38](#fig-8-38):
 
-The ILA capture for reading data is the same as for the write operation, except that the number of windows is set to 4, because with 2 the data read is 0 and one cannot see whether the data is correct. The window settings are shown in [Figure 14-44](#fig-viii-14-44), and the read result captured by the Integrated Logic Analyzer in [Figure 14-45](#fig-viii-14-45):
+    ![Figure 8-37 Setting the ILA windows](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p82_img3.png>){#fig-8-37 width=92%}
 
-![Figure 14-44 Setting the ILA windows](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p82_img3.png>){#fig-viii-14-44 width=92%}
+    []{#p83}
 
-[]{#p83}
+    ![Figure 8-38 Write operation signal capture (sic: read operation)](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p83_img1.png>){#fig-8-38 width=92%}
 
-![Figure 14-45 Write operation signal capture (sic: read operation)](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p83_img1.png>){#fig-viii-14-45 width=92%}
+    [Figure 8-38](#fig-8-38) shows that when a read operation is performed and the IIC signal is triggered, reading starts from address 0; when the done signal goes high, the data written to address 0 is output, and the results read from the other locations match the addresses and data written.
 
-[Figure 14-45](#fig-viii-14-45) shows that when a read operation is performed and the IIC signal is triggered, reading starts from address 0; when the done signal goes high, the data written to address 0 is output, and the results read from the other locations match the addresses and data written.
+4.  Finally, the EEPROM test result is captured: when it is high, writing and reading were correct. The captured result is shown in [Figure 8-39](#fig-8-39).
 
-Finally, the EEPROM test result is captured: when it is high, writing and reading were correct. The captured result is shown in [Figure 14-46](#fig-viii-14-46).
+    ![Figure 8-39 EEPROM read/write result](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p83_img2.png>){#fig-8-39 width=92%}
 
-![Figure 14-46 EEPROM read/write result](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p83_img2.png>){#fig-viii-14-46 width=92%}
-
-**Summary**
+### Summary {.unnumbered .unlisted}
 
 Because the FPGA is characterised by parallel execution, a state machine is needed to handle events that have a sequential order. Developing with a state machine breaks a complex control flow into several mutually independent states, which simplifies the design process and improves the reliability and performance of the system.
 
 []{#p84}
 
-# IX. DDR3 Read/Write Test Based on the AXI Bus {#ch-ix-ddr3-axi}
+# Chapter 9. DDR3 Read/Write Test Based on the AXI Bus {#ch9}
 
-## 1. AXI Bus Introduction {#sec-ix-1-axi-intro}
+## 9.1 AXI Bus Introduction {#ch9-s1}
 
-### 1.1 AXI Features {#sec-ix-1-1-axi-features}
+### 9.1.1 AXI Features {#ch9-s1-1}
 
 The AXI4 (Advanced eXtensible Interface 4) bus is a high-performance, high-bandwidth, low-latency on-chip bus protocol. Some of its main features and related information follow:
 
@@ -1953,9 +1959,9 @@ In addition, the protocol has the following features:
 
 The AXI protocol also contains the signal extensions needed for low-power operation, and it includes the AXI4-Lite protocol, a subset of AXI4 with a simpler control-register interface and components, used for example to configure the various IP cores provided by XILINX.
 
-### 1.2 AXI4 Channel Overview {#sec-ix-1-2-axi4-channels}
+### 9.1.2 AXI4 Channel Overview {#ch9-s1-2}
 
-#### 1.2.1 Write Address Channel {#sec-ix-1-2-1-write-address}
+#### 9.1.2.1 Write Address Channel {#ch9-s1-2-1}
 
 | Signal | Source | Description |
 |:-----------|:-------|:-------------------------------------------|
@@ -1978,7 +1984,7 @@ The AXI protocol also contains the signal extensions needed for low-power operat
 | AWVALID | Master | The address and associated control signals given by the master are valid |
 | AWREADY | Slave | The slave is ready to accept the address and associated control signals |
 
-#### 1.2.2 Write Data Channel {#sec-ix-1-2-2-write-data}
+#### 9.1.2.2 Write Data Channel {#ch9-s1-2-2}
 
 | Signal | Source | Description |
 |:-----------|:-------|:-------------------------------------------|
@@ -1990,7 +1996,7 @@ The AXI protocol also contains the signal extensions needed for low-power operat
 | WVALID | Master | The data and byte strobe signals given by the master are valid |
 | WREADY | Slave | The slave is ready to accept the data and strobe signals |
 
-#### 1.2.3 Write Response Channel {#sec-ix-1-2-3-write-response}
+#### 9.1.2.3 Write Response Channel {#ch9-s1-2-3}
 
 | Signal | Source | Description |
 |:-----------|:-------|:-------------------------------------------|
@@ -2000,7 +2006,7 @@ The AXI protocol also contains the signal extensions needed for low-power operat
 | BVALID | Slave | The write response signal given by the slave is valid |
 | BREADY | Master | The master is ready to accept the write response signal |
 
-#### 1.2.4 Read Address Channel {#sec-ix-1-2-4-read-address}
+#### 9.1.2.4 Read Address Channel {#ch9-s1-2-4}
 
 | Signal | Source | Description |
 |:-----------|:-------|:-------------------------------------------|
@@ -2023,7 +2029,7 @@ The AXI protocol also contains the signal extensions needed for low-power operat
 | ARVALID | Master | The address and associated control signals given by the master are valid |
 | ARREADY | Slave | The slave is ready to accept the address and associated control signals |
 
-#### 1.2.5 Read Data Channel {#sec-ix-1-2-5-read-data}
+#### 9.1.2.5 Read Data Channel {#ch9-s1-2-5}
 
 | Signal | Source | Description |
 |:-----------|:-------|:-------------------------------------------|
@@ -2035,23 +2041,23 @@ The AXI protocol also contains the signal extensions needed for low-power operat
 | RVALID | Slave | The data and response information given by the slave are valid |
 | RREADY | Master | The master is ready to accept the read data and response information |
 
-### 1.3 Read/Write Channel Timing Diagrams {#sec-ix-1-3-timing}
+### 9.1.3 Read/Write Channel Timing Diagrams {#ch9-s1-3}
 
-#### 1.3.1 Clock {#sec-ix-1-3-1-clock}
+#### 9.1.3.1 Clock {#ch9-s1-3-1}
 
-**Single clock domain**
+##### Single clock domain {.unnumbered .unlisted}
 
 The AXI4 bus normally works in a single clock domain (ACLK). This means that all transactions on the bus, including address transfers, data transfers and handshake signals, are triggered on the rising or falling edge of this clock signal (depending on the design).
 
 For example, in a synchronous circuit design both the master and the slave use ACLK as the reference clock, and their operation timing is coordinated by this common clock. This guarantees the accuracy and stability of the data transfers.
 
-**Clock frequency**
+##### Clock frequency {.unnumbered .unlisted}
 
 The AXI4 protocol itself places no strict limit on the clock frequency; the clock frequency is determined by the specific chip or system design. A higher clock frequency does, however, allow a faster data transfer rate. In the 7 series, 100MHZ-200MHZ is usually chosen.
 
 In practical applications, however, raising the clock frequency is limited by many factors, such as the chip manufacturing process, routing delay and signal integrity. If the clock frequency is too high, it can cause signal transmission errors or system instability.
 
-**Clock synchronisation requirements**
+##### Clock synchronisation requirements {.unnumbered .unlisted}
 
 []{#p87}
 
@@ -2059,31 +2065,31 @@ The clock signals of the master and the slave must be strictly synchronous. Idea
 
 For example, in a system on chip (SoC) the clock signal is generated by a common clock generator and then distributed to every master and slave through a clock tree, so that they can carry out data transfers, handshakes and other operations exactly as the AXI4 protocol requires.
 
-**Relationship with the reset signal**
+##### Relationship with the reset signal {.unnumbered .unlisted}
 
 The reset signal of the AXI4 bus (ARESETN) is generally active low. The reset signal is normally used together with the clock signal to initialise the system and return the bus to its initial state.
 
 While the reset signal is active, all AXI4 interface signals should be set to their initial values, and only after the reset signal is released can the system start normal bus operation, triggered by the clock signal. For example, at system power-up the reset signal first initialises all devices; then, after the reset signal becomes inactive, normal read/write operations begin, triggered by the clock signal.
 
-#### 1.3.2 Reset {#sec-ix-1-3-2-reset}
+#### 9.1.3.2 Reset {#ch9-s1-3-2}
 
-**Reset signal type**
+##### Reset signal type {.unnumbered .unlisted}
 
 The AXI4 bus uses an active-low reset signal (ARESETN). This means that when the reset signal is low, the whole AXI4 interface and its associated components (such as the master and the slave) enter the reset state. When the reset signal goes high, the system starts normal operation. This active-low design matches the reset convention of many digital circuit designs and makes system integration and control easier.
 
-**Reset scope**
+##### Reset scope {.unnumbered .unlisted}
 
 The reset signal acts on the whole AXI4 interface. It affects all channels, including the read address channel, read data channel, write address channel, write data channel and write response channel. For example, during reset all transactions in progress are aborted and all internal status registers are initialised.
 
-**Initial state after reset**
+##### Initial state after reset {.unnumbered .unlisted}
 
 When the reset signal is released (goes from low to high), all AXI4 interface signals should be initialised to their default state. For example, all output signals should be set to the inactive state (for the valid - ready handshake mechanism, the valid signal should be inactive), to prevent erroneous data transfers just after the system starts. At the same time, all internal counters, state machines, etc. should be reset to their initial values, so that the system starts running from a stable initial state.
 
-**Synchronous reset considerations**
+##### Synchronous reset considerations {.unnumbered .unlisted}
 
 To keep the system stable, the reset operation is best performed synchronously with the clock signal. In a real design the reset signal may be processed by a synchronising circuit (such as a synchronous reset flip-flop) before it acts on the AXI4 interface. This avoids metastability caused by an asynchronous release of the reset signal. For example, when the reset signal is released without synchronisation, some registers may enter an undefined state because of the asynchronous relationship between the reset signal and the clock signal; a synchronous reset effectively avoids this.
 
-**Cooperation with other reset mechanisms**
+##### Cooperation with other reset mechanisms {.unnumbered .unlisted}
 
 A complex system may have reset mechanisms at several levels. The reset signal of the AXI4 bus (ARESETN) may need to cooperate with system-level reset signals and with the reset signals inside the individual IP modules. For example, in a system on chip (SoC), a system-level reset may first reset the whole SoC, and the AXI4 bus reset signal then further refines the reset of the bus interface and its associated devices, to make sure that every module starts up and works together correctly.
 
@@ -2091,7 +2097,7 @@ A complex system may have reset mechanisms at several levels. The reset signal o
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p88_img1.png>){width=86%}
 
-#### 1.3.3 Channel Signal Requirements {#sec-ix-1-3-3-channel-signals}
+#### 9.1.3.3 Channel Signal Requirements {#ch9-s1-3-3}
 
 Each channel has its own pair of handshake signals:
 
@@ -2101,7 +2107,7 @@ Each channel has its own pair of handshake signals:
 - Read address channel: its handshake signals are ARVALID/ARREADY.
 - Read data channel: the handshake signals are RVALID/RREADY.
 
-**Write address channel**:
+##### Write address channel {.unnumbered .unlisted}
 
 The master may assert the AWVALID signal only when it outputs a valid address and control information. In addition, the master's AWVALID signal must remain asserted until the first rising clock edge after the slave's AWREADY signal becomes valid.
 
@@ -2109,7 +2115,7 @@ The initial level of the AWREADY signal may be high or low, but the specificatio
 
 **Note that the specification does not really encourage AWREADY to default to low, because this lengthens a transfer to at least two clock cycles: one cycle to activate the AWVALID signal and another cycle to activate the AWREADY signal.**
 
-**Write data channel**:
+##### Write data channel {.unnumbered .unlisted}
 
 During a write burst, the master may activate the WVALID signal only when it outputs valid data. In addition, WVALID must remain asserted until the first rising clock edge after the slave's WREADY signal becomes valid.
 
@@ -2117,13 +2123,13 @@ The default level of the WREADY signal may be high, which means that the slave c
 
 The master must assert the WLAST signal on the last write transfer of a burst transaction.
 
-**Write response channel**:
+##### Write response channel {.unnumbered .unlisted}
 
 The slave may drive the BVALID signal only after it outputs a valid write response. In addition, BVALID must remain asserted until the first rising clock edge after the BREADY signal becomes valid.
 
 The BREADY signal may default to high; in that case the master must be able to accept the write response within one clock cycle.
 
-**Read address channel**:
+##### Read address channel {.unnumbered .unlisted}
 
 The master may assert the ARVALID signal only when it outputs a valid address and control information. The master's ARVALID signal must remain asserted until the first rising clock edge after the slave's ARREADY signal becomes valid.
 
@@ -2133,7 +2139,7 @@ The default level of the ARREADY signal may be high or low, but the specificatio
 
 []{#p89}
 
-**Read data channel**:
+##### Read data channel {.unnumbered .unlisted}
 
 The slave may assert the RVALID signal only when it outputs valid read data. In addition, RVALID must remain asserted until the first rising clock edge after the master's RREADY signal becomes valid. **Even if the slave has only one source of read data, it may assert RVALID only after it has received a data request.**
 
@@ -2141,7 +2147,7 @@ The master interface uses the RREADY signal to indicate that it can accept data.
 
 The slave must assert the RLAST signal on the last transfer of a burst transaction.
 
-#### 1.3.4 Relationships Between the Channels {#sec-ix-1-3-4-channel-relations}
+#### 9.1.3.4 Relationships Between the Channels {#ch9-s1-3-4}
 
 The AXI protocol explicitly specifies that certain relationships must be maintained between the channels, as follows:
 
@@ -2155,19 +2161,19 @@ Beyond these, the AXI protocol specifies no other relationships. This means that
 
 Note: when the interconnect has to determine the target address space or the slave address space, it must reorder the address and the write data; only then is it ensured that the write data acts only on the slave it is associated with, and problems such as data being written to the wrong address space are avoided.
 
-#### 1.3.5 Address Channel Control Signals and Address Description {#sec-ix-1-3-5-address-control}
+#### 9.1.3.5 Address Channel Control Signals and Address Description {#ch9-s1-3-5}
 
-**Address ID**
+##### Address ID {.unnumbered .unlisted}
 
 **AWID \[3:0\] and ARID \[3:0\]**: with only one master and one slave device, they may be set to any value.
 
-**Address structure**
+##### Address structure {.unnumbered .unlisted}
 
 **AWADDR \[31:0\] and ARADDR \[31:0\]**: the AXI protocol is based on burst transfers; the master only gives the address of the first byte of a burst, and the slave has to calculate the following addresses.
 
 A burst must not cross a 4KB boundary; this prevents a burst from crossing the boundary between two slaves and limits the number of address increments a slave has to support.
 
-**Burst length**
+##### Burst length {.unnumbered .unlisted}
 
 **AWLEN \[7:0\] and ARLEN \[7:0\]**: ARLEN \[7:0\] determines the burst length of a read transfer, and AWLEN \[7:0\] determines the burst length of a write transfer.
 
@@ -2177,11 +2183,11 @@ The burst transfer rules include: a wrapping burst must have a length of 2, 4, 8
 
 []{#p90}
 
-**Burst size**
+##### Burst size {.unnumbered .unlisted}
 
 **ARSIZE \[2:0\] (read burst) and AWSIZE \[2:0\] (write burst)**: the value of AxSIZE is determined by the data width; for example, a 16-bit data width (2 bytes) corresponds to an AxSIZE of `3'b001`, a 32-bit width (4 bytes) to `3'b010`, and a 64-bit width to `3'b011`. AXI interfaces commonly use data widths of 32, 64 and 128 bits.
 
-**Burst type**
+##### Burst type {.unnumbered .unlisted}
 
 **AWBURST \[1:0\] and ARBURST \[1:0\]**:
 
@@ -2198,7 +2204,7 @@ WRAP: wrapping burst; similar to an incrementing burst, but it wraps around to a
 | `2'b10` | WRAP |
 | `2'b11` | Reserved |
 
-**Other signals**
+##### Other signals {.unnumbered .unlisted}
 
 **WDATA and RDATA**: the write and read data line signals.
 
@@ -2206,7 +2212,7 @@ WRAP: wrapping burst; similar to an incrementing burst, but it wraps around to a
 
 **WLAST and RLAST**: the write and read last-byte signals; driven high to indicate the last byte of the transfer, which means the transfer is ending.
 
-#### 1.3.6 Dependencies Between the Channel Handshake Signals {#sec-ix-1-3-6-handshake-dependencies}
+#### 9.1.3.6 Dependencies Between the Channel Handshake Signals {#ch9-s1-3-6}
 
 To prevent deadlock, the following dependency rules must be followed:
 
@@ -2224,7 +2230,7 @@ A signal pointed to by a single-headed arrow may become valid before or after th
 
 A signal pointed to by a double-headed arrow may become valid only after the signal at the start of the arrow has become valid.
 
-**Read transfer dependency rules explained in detail**
+##### Read transfer dependency rules explained in detail {.unnumbered .unlisted}
 
 **Master and ARREADY**:
 
@@ -2250,7 +2256,7 @@ When deciding whether it is ready to receive read data (asserting RREADY), the m
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p91_img1.png>){width=77%}
 
-**Write transfer dependency rules analysed in detail**
+##### Write transfer dependency rules analysed in detail {.unnumbered .unlisted}
 
 **Condition for the master to wait for the slave's READY signal**:
 
@@ -2282,7 +2288,7 @@ When deciding whether to assert BREADY (ready to receive the write response), th
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p92_img1.png>){width=86%}
 
-**Compatibility with AXI3 and related background**
+##### Compatibility with AXI3 and related background {.unnumbered .unlisted}
 
 **Compatibility**:
 
@@ -2294,7 +2300,7 @@ Throughout a write transaction, by issuing the write response the slave takes on
 
 []{#p93}
 
-**Detailed interpretation of the write response dependencies**
+##### Detailed interpretation of the write response dependencies {.unnumbered .unlisted}
 
 **Starting condition for the master to wait for the slave's READY signal**:
 
@@ -2326,15 +2332,15 @@ When deciding whether to assert BREADY (ready to receive the write response), th
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p94_img1.png>){width=86%}
 
-#### 1.3.7 Read/Write Timing Diagrams {#sec-ix-1-3-7-rw-timing}
+#### 9.1.3.7 Read/Write Timing Diagrams {#ch9-s1-3-7}
 
 The following is a more detailed interpretation of each state of the AXI4 burst write timing:
 
-**Purpose of the state division**
+##### Purpose of the state division {.unnumbered .unlisted}
 
 An AXI4 burst write is divided into 7 states: write idle, write channel write-address wait, write channel write address, write data wait, write data loop, accept write response, and write end. This fine-grained division mainly makes it easier to build a state machine when writing the program later, so that the whole burst write proceeds in clear, orderly logic and the developer can precisely control and manage the operation flow and the signal changes of every phase.
 
-Detailed description of each state
+##### Detailed description of each state {.unnumbered .unlisted}
 
 **Write idle state**:
 
@@ -2370,7 +2376,7 @@ Through the orderly switching between these 7 states and the correct handling of
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p95_img1.png>){width=86%}
 
-**AXI4 burst read timing states explained**
+##### AXI4 burst read timing states explained {.unnumbered .unlisted}
 
 **Read idle state**
 
@@ -2398,7 +2404,7 @@ When the master detects the RVALID signal from the slave, it confirms that the d
 
 When the master has received all the data of the burst read, this read operation is nearly finished. The master now has to drive low the signals that are still high, returning all signals to their initial or idle state; the system then re-enters the read idle state and waits for the trigger signal of the next burst read.
 
-**Understanding the two relationships that must be maintained**
+##### Understanding the two relationships that must be maintained {.unnumbered .unlisted}
 
 **Read data must always follow the address its data is associated with**
 
@@ -2412,15 +2418,15 @@ In a write operation, the write response is the slave's feedback on the master's
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p97_img1.jpg>){width=92%}
 
-## 2. DDR3 Introduction {#sec-ix-2-ddr3-intro}
+## 9.2 DDR3 Introduction {#ch9-s2}
 
-### 1.1 Basic Concepts of DDR3 (sic: 2.1) {#sec-ix-2-1-ddr3-basics}
+### 9.2.1 Basic Concepts of DDR3 {#ch9-s2-1}
 
 The full name is "Double-Data-Rate Three Synchronous Dynamic Random Access Memory", i.e. "third-generation double-data-rate synchronous dynamic random-access memory" or "synchronous dynamic random-access memory"; it is a member of the DRAM family.
 
 Its performance characteristics show outwardly as synchronous, dynamic and random; these three concepts are the distinctive labels that set it apart from other memories.
 
-Analysis of the performance characteristics
+#### Analysis of the performance characteristics {.unnumbered .unlisted}
 
 **Double data rate:**
 
@@ -2440,23 +2446,25 @@ DDR3 SDRAM must be refreshed continuously so that the data in the memory array i
 
 Data in DDR3 SDRAM is not stored linearly in sequence; any address can be specified freely for reading and writing.
 
-Development history
+#### Development history {.unnumbered .unlisted}
 
-1. SDRAM has gone through five generations so far: the first generation SDR SDRAM, the second DDR SDRAM, the third DDR2 SDRAM, the fourth DDR3 SDRAM and the fifth DDR4 SDRAM.
-2. The first generation, SDR SDRAM, uses a single-ended clock signal and samples data only on the rising clock edge; because of their higher operating frequencies, the following four generations use a differential clock signal and double-edge sampling, which is faster and consumes less power.
-3. As technology has developed and manufacturing processes have improved, the integration density of the five SDRAM generations has kept increasing and the core voltage has kept decreasing (SDR: 3.3 V, DDR: 2.5 V, DDR2: 1.8 V, DDR3: 1.5 V, DDR4: 1.2 V); this is also an important reason for the higher speed and lower power consumption.
+1.  SDRAM has gone through five generations so far: the first generation SDR SDRAM, the second DDR SDRAM, the third DDR2 SDRAM, the fourth DDR3 SDRAM and the fifth DDR4 SDRAM.
+
+2.  The first generation, SDR SDRAM, uses a single-ended clock signal and samples data only on the rising clock edge; because of their higher operating frequencies, the following four generations use a differential clock signal and double-edge sampling, which is faster and consumes less power.
+
+3.  As technology has developed and manufacturing processes have improved, the integration density of the five SDRAM generations has kept increasing and the core voltage has kept decreasing (SDR: 3.3 V, DDR: 2.5 V, DDR2: 1.8 V, DDR3: 1.5 V, DDR4: 1.2 V); this is also an important reason for the higher speed and lower power consumption.
 
 []{#p98}
 
-Advantages and disadvantages
+#### Advantages and disadvantages {.unnumbered .unlisted}
 
 **Advantages:** large storage capacity, fast read/write speed and a relatively low price; it is widely used in the memory field.
 
 **Disadvantages:** it must be refreshed continuously to keep the data reliable, and the row and column address lines are time-multiplexed, so the operation timing requirements are strict and the control logic is fairly complex, which beginners find difficult.
 
-### 1.2 Operating Principle of DDR3 SDRAM {#sec-ix-2-2-ddr3-principle}
+### 9.2.2 Operating Principle of DDR3 SDRAM {#ch9-s2-2}
 
-**Storage structure and data storage method**
+#### Storage structure and data storage method {.unnumbered .unlisted}
 
 **Memory array:**
 
@@ -2468,7 +2476,7 @@ DDR3 SDRAM consists of memory arrays, and data is stored in memory cells. These 
 
 Data can be read and written at freely specified addresses, which means that a specific memory cell can be accessed by specifying a row address and a column address. The data is not stored linearly in sequence; this random-access property lets DDR3 SDRAM respond quickly to read/write requests at different addresses.
 
-**Clock synchronisation and data transfer**
+#### Clock synchronisation and data transfer {.unnumbered .unlisted}
 
 **Synchronous interface:** DDR3 SDRAM has a synchronous interface: the frequency of its operating clock is the same as the clock frequency of the corresponding controller (such as a CPU or FPGA). This lets the memory work synchronously with the controller and ensures that commands and data are transferred accurately.
 
@@ -2482,13 +2490,13 @@ DDR3 SDRAM inputs and outputs data on both clock edges, i.e. within one clock cy
 
 To reduce interference, DDR3 SDRAM and the later SDRAM generations use a differential clock signal as the synchronous clock. A differential clock signal has better noise immunity and provides a more stable clock reference in high-speed data transfer.
 
-**Refresh mechanism**
+#### Refresh mechanism {.unnumbered .unlisted}
 
 **Dynamic nature:** DDR3 SDRAM is a dynamic memory, which means that the data in the memory cells must be refreshed continuously to remain valid. Because the capacitors in the memory cells gradually discharge over time, data may be lost. DDR3 SDRAM therefore has to be refreshed periodically to recharge the capacitors in the memory cells and ensure that no data is lost.
 
 **Refresh process:** a refresh operation is usually started by a refresh command issued by the controller. DDR3 SDRAM then automatically refreshes the rows of the memory array one after another to keep the data intact. The refresh frequency depends on the characteristics of the memory and the operating environment, generally between a few milliseconds and a few tens of milliseconds.
 
-**Time-multiplexed address lines**
+#### Time-multiplexed address lines {.unnumbered .unlisted}
 
 **Address multiplexing:** DDR3 SDRAM time-multiplexes the row and column address lines. At the start of a read or write operation, the row address is sent first and then the column address. This reduces the number of address lines, increases the packaging density and lowers the cost.
 
@@ -2496,7 +2504,7 @@ To reduce interference, DDR3 SDRAM and the later SDRAM generations use a differe
 
 In summary, DDR3 SDRAM achieves high-speed, high-capacity data storage and access through techniques such as the synchronous interface, double-edge sampling, the refresh mechanism and time-multiplexed address lines. However, these features also make its control logic fairly complex, and strict operation timing is needed to ensure correct data transfer and storage.
 
-### 1.3 DDR3 SDRAM Device Pin Description {#sec-ix-2-3-ddr3-pins}
+### 9.2.3 DDR3 SDRAM Device Pin Description {#ch9-s2-3}
 
 DDR3 SDRAM pin diagram
 
@@ -2532,7 +2540,7 @@ As the figure above shows:
 
 DDR3 SDRAM contains a logic control unit that includes the mode register and the command decoder. Commands are input to this logic control unit from outside via CS_N, RAC_N (sic: RAS_N), CAS_N, WE_N and the address bus. After these commands are decoded by the command decoder, the control parameters are stored in the mode register, and the logic control unit then controls the operation of the logic. The address information input from outside via the address bus assists the logic control unit in its logic control. In addition, the multiplexed address bus works together with internal blocks such as the bank control logic, the row address multiplexer, the column address counter/latch and the column decoder, so that the memory cell in the memory array corresponding to the row and column address can be selected accurately for the data access.
 
-### 1.4 Storage Capacity and Speed Grade of DDR3 SDRAM {#sec-ix-2-4-ddr3-capacity-speed}
+### 9.2.4 Storage Capacity and Speed Grade of DDR3 SDRAM {#ch9-s2-4}
 
 In the text above we mentioned terms such as the capacity and data width of DDR3 SDRAM several times, and many readers may be puzzled by them: how, for example, is the capacity of a DDR3 SDRAM calculated, and how are the parameters related to each other? Next, taking three DDR3 SDRAM chips made by Micron as examples, we explain to readers the meaning of the parameters related to the storage capacity of DDR3 SDRAM chips and how the storage capacity is calculated. A screenshot of the SDRAM storage capacity parameters is also shown.
 
@@ -2640,7 +2648,7 @@ Select Read XDC/UCF, locate the ucf file provided in the cloud drive materials, 
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p111_img1.png>){width=48%}
 
-## 3. Code Analysis {#sec-ix-3-code-analysis}
+## 9.3 Code Analysis {#ch9-s3}
 
 Following the earlier steps, open vivado and create the project, then create our RTL design file. Click Add Source -\> select the option the arrow points to (add or create design sources) and click NEXT -\> in the next window choose create file -\> enter the module name in the second row and select the directory where the design file is stored in the third row -\> select the rtl folder under the corresponding project folder to store the design file, and finally complete the creation of the design file.
 
@@ -2913,9 +2921,9 @@ endmodule
 
 This code mainly uses a state machine to control the AXI timing; its function is to perform a burst write and a burst read starting at address 0. Interested readers can read through it on their own: the code is fairly simple and meets the AXI bus timing.
 
-## 4. Synthesis, Place & Route and Bitstream Generation {#sec-ix-4-synthesis}
+## 9.4 Synthesis, Place & Route and Bitstream Generation {#ch9-s4}
 
-**Setting up mark debug for debugging:**
+### Setting up mark debug for debugging {.unnumbered .unlisted}
 
 Add the debug core in the following order, then save:
 
@@ -2945,7 +2953,7 @@ Add the debug core in the following order, then save:
 
 []{#p121}
 
-## 5. On-board Verification {#sec-ix-5-on-board}
+## 9.5 On-board Verification {#ch9-s5}
 
 After downloading the bitstream, open the VIO window and set the reset to 0, so that the AXI master module is held in reset all the time. Then press key1 to reset the MIG core: LED4 lights up, which shows that MIG initialization has completed.
 
@@ -2977,9 +2985,9 @@ This completes the DDR3 read/write test over the AXI interface. Interested reade
 
 []{#p123}
 
-# X. Eye-Diagram Test over the Optical Fiber Interface {#ch-x-eye-diagram-fiber}
+# Chapter 10. Eye-Diagram Test over the Optical Fiber Interface {#ch10}
 
-## 1. Optical Fiber Introduction {#sec-x-1-fiber-intro}
+## 10.1 Optical Fiber Introduction {#ch10-s1}
 
 An optical fiber interface, or optical port for short, is the physical interface used to connect fiber-optic cables. It works on the principle of total internal reflection, which occurs when light passes from an optically denser medium into an optically thinner one. By the structure of the connector, optical fiber interfaces are divided into many types, including FC, SC, ST, LC, D4, DIN, MU, MT and others.
 
@@ -2993,15 +3001,15 @@ The optical module is a vital component of an optical fiber communication system
 
 SFP (Small Form - factor Pluggable) is a small form-factor pluggable optical module.
 
-**Appearance and Size**
+### Appearance and Size {.unnumbered .unlisted}
 
 The SFP optical module is small and has a compact design, so it is easy to plug in and pull out. Its small size makes it widely used in network equipment with limited space; for example, switches, routers and similar equipment can integrate more interfaces in a limited port space.
 
-**Application Scenarios**
+### Application Scenarios {.unnumbered .unlisted}
 
 SFP optical modules are mainly used in data communication and telecommunications. In a data center, they provide high-speed data transmission and connect different network devices, for example servers to switches. In telecom networks, they are used in access networks, metropolitan area networks and so on, for long-distance signal transmission.
 
-Functional Features
+### Functional Features {.unnumbered .unlisted}
 
 **Optical-Electrical Conversion**
 
@@ -3021,7 +3029,7 @@ SFP optical modules support different transmission distances. Depending on the m
 
 SFP optical modules come in several operating wavelengths. Common ones are 850 nm (for short-distance transmission over multi-mode fiber), 1310 nm and 1550 nm (for long-distance transmission over single-mode fiber), among others. Modules of different wavelengths have different transmission characteristics in the fiber; choosing a module of a suitable wavelength optimizes the transmission performance and distance of the network.
 
-Types
+### Types {.unnumbered .unlisted}
 
 **Electrical SFP Module**
 
@@ -3035,7 +3043,7 @@ A single-mode SFP optical module uses single-mode fiber and is suited to long-di
 
 A multi-mode SFP optical module uses multi-mode fiber and is suited to short-distance, relatively low-rate transmission. Multi-mode fiber has a thicker core in which the optical signal propagates in multiple modes; its cost is relatively low, and it is commonly used for data networks inside buildings.
 
-## 2. GT Transceiver Introduction {#sec-x-2-gt-intro}
+## 10.2 GT Transceiver Introduction {#ch10-s2}
 
 In Xilinx FPGAs, the GT transceiver is a fairly complex component. Different families support GT transceivers of different rates, e.g. the 7 series (A7-GTP, K7-GTX, V7-GTH/GTZ) and the UltraScale/UltraScale+ series (GTH, GTY); among them GTY has the highest line rate and GTP the lowest. The development board contains 4 GT_QUADs, and each GT_QUAD contains 4 GT_CHANNELs, so the development board has 4\*4 GT transceivers in total. The structure is shown below:
 
@@ -3187,11 +3195,11 @@ In this section, since two GTX transceivers are used, the far-end PCS loopback i
 
 []{#p133}
 
-## 3. IP Core Introduction {#sec-x-3-ibert-ip}
+## 10.3 IP Core Introduction {#ch10-s3}
 
 Xilinx IBERT (Integrated Bit Error Ratio Tester) is a very important IP core, used mainly to test and evaluate the high-speed serial transceivers inside Xilinx FPGA chips. The IBERT IP is described in detail below:
 
-**Function overview:**
+### Function overview {.unnumbered .unlisted}
 
 **Bit error rate test:** this is one of the core functions of the IBERT IP. It can generate test patterns, send this test data through the transmitter, then receive it at the receiver and compare it with the data that was sent, and from this calculate the bit error rate. This helps evaluate the accuracy and reliability of the high-speed serial transceivers during data transmission; it can detect very small numbers of bit errors, generally with a bit error detection capability down to the order of ten to the power of minus twelve.
 
@@ -3199,19 +3207,19 @@ Xilinx IBERT (Integrated Bit Error Ratio Tester) is a very important IP core, us
 
 **Parameter configuration and monitoring:** the IBERT IP lets the user configure and adjust parameters of the high-speed serial transceivers, for example the pre-emphasis of the transmitter and the equalization mode of the receiver. At the same time, it can monitor the working state of the transceivers in real time, such as the amount of data sent and received, the clock frequency and the link status.
 
-**Working principle:**
+### Working principle {.unnumbered .unlisted}
 
 **Transmitter operation:** the transmit module in the IBERT IP generates the corresponding test data according to the test mode and parameters set by the user. After being serialized by the transmitter of the high-speed serial transceiver, this data is sent out over optical fiber or another high-speed transmission medium.
 
 **Receiver operation:** after receiving the data, the receiver deserializes it and compares it with the data sent by the transmitter. If the received data differs from the data that was sent, this is recorded as a bit error. At the same time, the receiver also samples and analyses the received data to generate signal-quality information such as the eye diagram.
 
-**Loopback test support:**
+### Loopback test support {.unnumbered .unlisted}
 
 **Near-end loopback:** includes near-end PCS (Physical Coding Sublayer) loopback and near-end PMA (Physical Media Attachment) loopback. In near-end PCS loopback, the data stream passes only through the PCS part of the near-end GTX, which can be used to verify the transmit and receive settings of the PCS in the near-end GTX; in near-end PMA loopback, the data stream passes through the PCS and PMA of the near-end GTX, which can be used to verify the transmit and receive settings of the near-end GTX.
 
 **Far-end loopback:** includes far-end PCS loopback and far-end PMA loopback. In far-end PMA loopback, the data stream passes through the PCS and PMA of the near-end GTX and the PMA part of the far-end GTX; over the physical connection between the two GTXs, this verifies the reliability of the physical connection between the two GTXs and the correctness of the PMA settings of both GTXs. Far-end PCS loopback is used to verify the communication between the near-end transceiver and the far-end transceiver.
 
-**How to use it:**
+### How to use it {.unnumbered .unlisted}
 
 **IP core configuration:** in the Xilinx Vivado development tool, the user can find the IBERT IP in the IP Catalog and configure it. Configuration includes selecting parameters such as the test protocol, the reference clock and the line rate. For example, the reference clock must be chosen according to the actual hardware and the test requirements, to ensure that the test is accurate.
 
@@ -3221,7 +3229,7 @@ Xilinx IBERT (Integrated Bit Error Ratio Tester) is a very important IP core, us
 
 []{#p134}
 
-**Application scenarios:**
+### Application scenarios {.unnumbered .unlisted}
 
 **Hardware debugging:** during FPGA development, it helps developers quickly check whether the hardware connections of the high-speed serial transceivers are correct and whether the performance of the transceivers meets the requirements. For example, on a newly designed circuit board, the IBERT IP can quickly reveal problems in the hardware connections, such as signal interference or an unstable clock.
 
@@ -3229,7 +3237,7 @@ Xilinx IBERT (Integrated Bit Error Ratio Tester) is a very important IP core, us
 
 **Production testing:** in FPGA chip production, the IBERT IP is used for batch testing of the high-speed serial transceivers of the chips, to ensure that the quality and performance of the chips meet the standards. This can raise production efficiency and lower the defect rate.
 
-## 4. Creating the Project and Writing the Design Files {#sec-x-4-create-project}
+## 10.4 Creating the Project and Writing the Design Files {#ch10-s4}
 
 Open Vivado and create a project following the earlier steps.
 
@@ -3281,7 +3289,7 @@ Double-click the top-level file, add the following optical-fiber transmit contro
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p138_img1.png>){width=92%}
 
-## 5. Synthesis, Place & Route and Bitstream Generation {#sec-x-5-synth}
+## 10.5 Synthesis, Place & Route and Bitstream Generation {#ch10-s5}
 
 Run synthesis following the steps of the earlier chapters. After synthesis completes, open the synthesized design and assign pins to the two outputs just added.
 
@@ -3289,7 +3297,7 @@ Run synthesis following the steps of the earlier chapters. After synthesis compl
 
 After saving, run place and route and generate the bitstream; the program can then be downloaded.
 
-## 6. On-board Verification {#sec-x-6-onboard}
+## 10.6 On-board Verification {#ch10-s6}
 
 Hardware connection: insert a pair of optical modules into the shielding cage as shown in the figure below.
 
@@ -3321,11 +3329,11 @@ This shows the eye diagram of one of the links.
 
 []{#p141}
 
-# XI. Test Based on AURORA 8b/10b {#ch-xi-aurora-8b10b}
+# Chapter 11. Test Based on AURORA 8b/10b {#ch11}
 
-## 1. 8b/10b Coding and AXI\_Stream Interface Introduction {#sec-xi-1-8b10b-axis}
+## 11.1 8b/10b Coding and AXI\_Stream Interface Introduction {#ch11-s1}
 
-### 1.1 8b/10b Coding {#sec-xi-1-1-8b10b}
+### 11.1.1 8b/10b Coding {#ch11-s1-1}
 
 8B/10B coding is a commonly used coding scheme in today's high-speed serial communication. Put simply, it encodes what was originally 8-bit data into 10 bits in a specific way and then transmits it. Why introduce such a coding mechanism? The core reason is to achieve "DC balance". When many bits of logic 1 or logic 0 in a high-speed serial data stream remain unchanged for a long time, errors easily occur during signal transitions because of the effect of the voltage level, and the greatest advantage of the DC-balance mechanism is that it effectively overcomes this kind of problem.
 
@@ -3373,11 +3381,11 @@ Besides the three special codes "K.28.1", "K.28.5" and "K.28.7" above, also note
 
 That is a brief introduction to 8b/10b coding; readers who want to study it in depth can refer to other material online or the official IEEE protocol.
 
-### 1.2 AXI\_Stream Interface {#sec-xi-1-2-axis}
+### 11.1.2 AXI\_Stream Interface {#ch11-s1-2}
 
 In the DDR chapter we studied the Axi\_full protocol in detail and saw that axi\_full is mainly aimed at burst read/write operations on storage devices, whereas the Axi\_stream protocol we use today is aimed at data streams. Axi\_stream is the protocol with the fewest ports and the simplest operation on the AXI bus; Aurora uses only its handshake signals: when valid and ready are both active, the transferred data is valid.
 
-## 2. AURORA Protocol Introduction {#sec-xi-2-aurora-protocol}
+## 11.2 AURORA Protocol Introduction {#ch11-s2}
 
 Aurora 8B/10B is a scalable, lightweight link-layer protocol for high-speed serial communication. The protocol is open and can be implemented with Xilinx FPGA technology. It is typically used in applications that need a simple, low-cost, high-rate data channel, and to transfer data between devices using one or more transceivers.
 
@@ -3389,7 +3397,7 @@ When the Aurora 8B/10B core is connected to both Aurora partners, it initializes
 
 A data stream is a single, endless frame. When there is no data, idle frames are transmitted to keep the link alive. The Aurora 8B/10B core uses the 8B/10B coding rules to detect single-bit and most multi-bit errors. Excessive bit errors, disconnection or device failure cause the core to reset and attempt to initialize a new channel.
 
-## 3. IP Core Introduction {#sec-xi-3-ip-core}
+## 11.3 IP Core Introduction {#ch11-s3}
 
 Search for aurora in the IP Catalog and double-click the first IP core:
 
@@ -3399,47 +3407,47 @@ Search for aurora in the IP Catalog and double-click the first IP core:
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p145_img1.png>){width=92%}
 
-\(1\) Lane Width: selects the number of bytes the user transfers in a single lane; set 2 Byte here, i.e. 16 bit.
+1.  Lane Width: selects the number of bytes the user transfers in a single lane; set 2 Byte here, i.e. 16 bit.
 
-\(2\) Lane Rate: selects the link speed; aurora8b10b allows at most 6.6 Gbps; here we select 5 Gbps.
+2.  Lane Rate: selects the link speed; aurora8b10b allows at most 6.6 Gbps; here we select 5 Gbps.
 
-\(3\) GT Refclk: selects the reference clock of the GT; here it comes from our on-board 156.25 MHz oscillator, so select this frequency.
+3.  GT Refclk: selects the reference clock of the GT; here it comes from our on-board 156.25 MHz oscillator, so select this frequency.
 
-\(4\) INIT clk: initialization clock, used to initialize the GT core.
+4.  INIT clk: initialization clock, used to initialize the GT core.
 
-\(5\) DRP clk: DRP clock; when the GT line rate is adjusted dynamically, register values can be changed through the DRP interface.
+5.  DRP clk: DRP clock; when the GT line rate is adjusted dynamically, register values can be changed through the DRP interface.
 
-\(6\) Dataflow Mode: data transfer mode; full duplex, simplex or half duplex can be selected.
+6.  Dataflow Mode: data transfer mode; full duplex, simplex or half duplex can be selected.
 
-\(7\) Interface: interface mode; Streaming or Frame mode can be selected. Here we simply select streaming mode; the difference is that Frame has a last signal while Streaming mode does not.
+7.  Interface: interface mode; Streaming or Frame mode can be selected. Here we simply select streaming mode; the difference is that Frame has a last signal while Streaming mode does not.
 
-\(8\) Scrambler/Descrambler: lets you scramble/descramble the data; with 64b66b scrambling is mandatory, otherwise DC balance cannot be achieved.
+8.  Scrambler/Descrambler: lets you scramble/descramble the data; with 64b66b scrambling is mandatory, otherwise DC balance cannot be achieved.
 
-\(9\) Little Endian Support: little-endian support; when enabled, the data becomes little-endian, with the little end in the high position. Leave it unchecked here.
+9.  Little Endian Support: little-endian support; when enabled, the data becomes little-endian, with the little end in the high position. Leave it unchecked here.
 
 []{#p146}
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p146_img1.png>){width=92%}
 
-\(1\) Lanes: selects the number of lanes used by the IP core; select 1 here.
+1.  Lanes: selects the number of lanes used by the IP core; select 1 here.
 
-\(2\) Lane Assignment: selects the physical location of the GT transceiver; from the schematic we know it is at Q0.
+2.  Lane Assignment: selects the physical location of the GT transceiver; from the schematic we know it is at Q0.
 
-\(3\) GT Refclk1: selects the source of the GT reference clock; select the same QUAD here.
+3.  GT Refclk1: selects the source of the GT reference clock; select the same QUAD here.
 
 []{#p147}
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p147_img1.png>){width=92%}
 
-\(1\) Shared Logic: selects whether the clock logic is shared out; select "include Shared Logic in example design" only when several Aurora IPs are used. In all other cases simply select the first option.
+1.  Shared Logic: selects whether the clock logic is shared out; select "include Shared Logic in example design" only when several Aurora IPs are used. In all other cases simply select the first option.
 
-\(2\) Single Ended INIT clk: selects a single-ended or differential clock input.
+2.  Single Ended INIT clk: selects a single-ended or differential clock input.
 
-\(3\) Single Ended GTREF clk: selects a single-ended or differential clock input.
+3.  Single Ended GTREF clk: selects a single-ended or differential clock input.
 
 The Aurora IP is now fully configured. Below we verify the function of the IP with a simple incrementing-number speed test.
 
-## 4. Creating the Project and Writing the Design Files {#sec-xi-4-create-project}
+## 11.4 Creating the Project and Writing the Design Files {#ch11-s4}
 
 Code analysis:
 
@@ -3535,7 +3543,7 @@ end
 endmodule
 ```
 
-## 5. Synthesis, Place & Route and Bitstream Generation {#sec-xi-5-synth}
+## 11.5 Synthesis, Place & Route and Bitstream Generation {#ch11-s5}
 
 Run synthesis following the steps of the previous chapters. When synthesis is complete, open the synthesized design and assign pins to the two newly added outputs.
 
@@ -3543,7 +3551,7 @@ Run synthesis following the steps of the previous chapters. When synthesis is co
 
 After saving, run place & route and generate the bitstream; the program can then be downloaded.
 
-## 6. On-board Verification {#sec-xi-6-onboard}
+## 11.6 On-board Verification {#ch11-s6}
 
 Connect both ends of the same optical fiber to the same optical module, then insert the optical module into the shielding cage:
 
@@ -3581,11 +3589,11 @@ Summary: from this section you can see that the Aurora IP is a very simple and e
 
 []{#p153}
 
-# XII. Test Based on AURORA 64b/66b {#ch-xii-aurora-64b66b}
+# Chapter 12. Test Based on AURORA 64b/66b {#ch12}
 
-## 1. 64b/66b Coding Introduction {#sec-xii-1-64b66b-coding}
+## 12.1 64b/66b Coding Introduction {#ch12-s1}
 
-**1. 64B/66B introduction**
+### 64B/66B introduction {.unnumbered .unlisted}
 
 Background and purpose:
 
@@ -3593,7 +3601,7 @@ Bandwidth utilisation requirements: in high-speed communication, efficient use o
 
 Support for high-speed communication standards: 64B/66B coding is one of the standard coding schemes proposed by the IEEE 802.3 working group for 10G Ethernet. Its purpose is to meet the ever-growing demand for high-speed communication, reduce hardware complexity, and support new programs and data transfers. Today this coding scheme is widely used in Fibre Channel 10GFC and 16GFC, 10G Ethernet, 100G Ethernet, 10G EPON, InfiniBand, Thunderbolt, Xilinx's Aurora protocol and others.
 
-**2. Coding principle:**
+### Coding principle {.unnumbered .unlisted}
 
 Overall structure: 64B/66B coding encodes 64 bits of data or control information into a 66-bit data block for transmission. The first 2 of these 66 bits are the sync header (SYNC Header), used by the receiver for data alignment and for synchronising the received bit stream; the remaining 64 bits are data or control information.
 
@@ -3603,7 +3611,7 @@ Meaning of the sync header:
 
 "10": the following 64 bits are control data or a mix of data and control data. The 8 bits immediately after the sync header are the type field (Type Field), which indicates the specific type and amount of control information or data in the following 56 bits; the following 56 bits are control information, data, or a mix of both.
 
-**3. Classification of coding formats:**
+### Classification of coding formats {.unnumbered .unlisted}
 
 Pure data frame (Data Frame): the sync header is "01", followed by 64 bits of actual data. This frame type is mainly used to transfer large amounts of user data; for example, in scenarios such as file transfer or video streaming, most data frames are pure data frames.
 
@@ -3615,19 +3623,19 @@ Mixed data frame (Mixed Data Frame): the sync header is "10", and it contains a 
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p154_img1.jpg>){width=84%}
 
-**4. Scrambling:**
+### Scrambling {.unnumbered .unlisted}
 
 Necessity: during data transfer, if no processing is done, pure data frames may contain long runs of "0" or long runs of "1". This affects the quality of signal transmission and causes problems such as difficult clock extraction at the receiver and an increased bit error rate. Scrambling is therefore used to reduce this effect.
 
 Principle and method: scrambling is a method of rearranging or encoding data so that it is optimised. It randomises the digital signal at the bit level, reducing runs of "0" and "1" so that "0" and "1" occur with roughly equal probability, which ensures the DC balance of the signal. In 64B/66B coding the scrambler normally used is X58 + X39 + 1 (i.e. x^58^ + x^39^ + 1), a polynomial-based scrambler. It works by XORing the input data with the internal state of the scrambler, thereby scrambling the data. At the receiver, the same scrambler and the inverse operation (descrambling) are used to recover the original data.
 
-**5. Data transfer process:**
+### Data transfer process {.unnumbered .unlisted}
 
 Transmit process: first, the transmitter applies 64B/66B coding to the data to be transferred, adding the sync header and the necessary control information. Then the coded data is scrambled to ensure the signal quality. Next, the scrambled 66-bit data is sent as required by the high-speed communication interface. The transmit process may involve a gearbox (Gearbox) operation, which performs the rate conversion between parallel and serial data and ensures that the data can be transferred correctly over the high-speed interface.
 
 Receive process: the receiver first performs data alignment and synchronisation on the received data, finding the start position of the data frames. Then the data is descrambled to recover the original coded data. Finally, using the information in the sync header and the type field, the data is parsed and the payload data and control information are extracted for use by the subsequent processing modules.
 
-**6. Advantages and drawbacks:**
+### Advantages and drawbacks {.unnumbered .unlisted}
 
 Advantages:
 
@@ -3643,7 +3651,7 @@ DC imbalance: because electrical transmission has associated time constants, hig
 
 High demands on the scrambler and descrambler: to ensure correct transfer and recovery of the data, the performance and stability requirements on the scrambler at the transmitter and the descrambler at the receiver are high; they need good randomisation and error-correction capability.
 
-**2. Implementation of 64B/66B coding**
+### Implementation of 64B/66B coding {.unnumbered .unlisted}
 
 **Implementation of the coding rules:**
 
@@ -3667,7 +3675,7 @@ Scrambling process: for each 66-bit coded unit, its 64-bit data part (excluding 
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p156_img1.png>){width=92%}
 
-**2. Implementation of the gearbox** (sic: 3.)
+### Implementation of the gearbox {.unnumbered .unlisted}
 
 **Basic principle:**
 
@@ -3675,7 +3683,7 @@ Parallel-serial conversion: the gearbox is mainly used in high-speed communicati
 
 Rate adaptation and data buffering: it is also responsible for resolving data-rate differences between clock domains. In both the receive and transmit process, the gearbox uses data buffers to store data. For example, at the receiver it buffers the high-speed serial data received from the physical layer and then outputs the data in parallel to the subsequent processing modules at the rate of the internal clock domain; at the transmitter it buffers the internal parallel data and then sends it at the serial rate of the physical layer.
 
-## 2. IP Core Introduction {#sec-xii-2-ip-core}
+## 12.2 IP Core Introduction {#ch12-s2}
 
 The IP settings are basically the same as in the previous section; readers can refer to the previous section.
 
@@ -3691,11 +3699,11 @@ The IP settings are basically the same as in the previous section; readers can r
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p158_img1.png>){width=92%}
 
-## 3. Creating the Project and Writing the Design Files {#sec-xii-3-create-project}
+## 12.3 Creating the Project and Writing the Design Files {#ch12-s3}
 
 Here the code is unchanged except that, in the instantiation, the two reset ports of the previous section have become pma\_init and reset\_pb.
 
-## 4. Synthesis, Place & Route and Bitstream Generation {#sec-xii-4-synth}
+## 12.4 Synthesis, Place & Route and Bitstream Generation {#ch12-s4}
 
 Run synthesis following the steps of the previous chapters. When synthesis is complete, open the synthesized design and assign pins to the two newly added outputs.
 
@@ -3703,7 +3711,7 @@ Run synthesis following the steps of the previous chapters. When synthesis is co
 
 After saving, run place & route and generate the bitstream; the program can then be downloaded.
 
-## 5. On-board Verification {#sec-xii-5-onboard}
+## 12.5 On-board Verification {#ch12-s5}
 
 This is also the same as in the previous section, so it is not repeated here.
 
@@ -3725,9 +3733,9 @@ This is also the same as in the previous section, so it is not repeated here.
 
 []{#p161}
 
-# XIII. Ethernet Loopback Test Based on the RGMII Interface {#ch-xiii-rgmii-loopback}
+# Chapter 13. Ethernet Loopback Test Based on the RGMII Interface {#ch13}
 
-## 1. Ethernet Introduction {#sec-xiii-1-ethernet}
+## 13.1 Ethernet Introduction {#ch13-s1}
 
 Ethernet is one of the Internet technologies. Because it holds by far the largest share among networking technologies, many people simply equate Ethernet with the Internet.
 
@@ -3737,13 +3745,13 @@ IEEE has also defined other LAN standards, for example IEEE 802.11, which corres
 
 At the present stage, embedded devices in industrial control, environmental monitoring and smart homes all need to connect to the Internet, and with Ethernet technology these embedded devices can join existing computer networks very conveniently.
 
-### 1.1 PHY Layer Introduction {#sec-xiii-1-1-phy-layer}
+### 13.1.1 PHY Layer Introduction {#ch13-s1-1}
 
 At the physical layer, the IEEE 802.3 standard specifies the transmission media, transmission speeds, data encoding schemes and collision detection mechanism used by Ethernet. The physical layer function is usually implemented by a PHY chip or a GT transceiver.
 
-#### 1.1.1 PHY Chip {#sec-xiii-1-1-1-phy-chip}
+#### 13.1.1.1 PHY Chip {#ch13-s1-1-1}
 
-**Basic concepts and functions**
+##### Basic concepts and functions {.unnumbered .unlisted}
 
 Definition: a PHY (Physical Layer) chip is the key component that implements the physical layer functions in Ethernet communication. It is mainly responsible for transmitting and receiving signals over the physical medium (such as twisted pair or optical fiber) and is the bridge between the data link layer and the physical transmission medium.
 
@@ -3761,7 +3769,7 @@ Physical connection management: responsible for establishing and maintaining the
 
 Rate adaptation: supports several transmission rates. In the course of Ethernet development there have been many rate standards, such as 10 Mbps, 100 Mbps, 1 Gbps and 10 Gbps. The PHY chip can automatically adapt to the appropriate transmission rate according to the actual network environment and the device requirements.
 
-**Internal structure and modules**
+##### Internal structure and modules {.unnumbered .unlisted}
 
 Analog front-end (AFE) module:
 
@@ -3781,7 +3789,7 @@ This module communicates with the MAC sublayer of the data link layer above. It 
 
 The MAC interface module follows a certain interface standard (such as MII or GMII) to ensure compatibility with the MAC sublayer. For example, the MII (Media Independent Interface) defines the number of pins for data transfer, the signal timing, etc.; the PHY chip exchanges data with the MAC sublayer through this interface.
 
-**Operation**
+##### Operation {.unnumbered .unlisted}
 
 Transmit process:
 
@@ -3799,7 +3807,7 @@ Next, the digital signal enters the DSP module for decoding, equalization and ot
 
 Finally, the data frame is passed through the MAC interface module to the MAC sublayer of the data link layer above for further processing.
 
-**Application scenarios and advantages**
+##### Application scenarios and advantages {.unnumbered .unlisted}
 
 Application scenarios:
 
@@ -3817,9 +3825,9 @@ Easy to upgrade and maintain: when the network needs a higher transmission rate 
 
 Performance optimization: PHY chip vendors can continuously optimize the internal circuit design and algorithms of the chip to improve signal processing capability and reduce signal transmission loss and interference, thereby improving the performance of the whole Ethernet system.
 
-#### 1.1.2 GT Transceiver {#sec-xiii-1-1-2-gt-transceiver}
+#### 13.1.1.2 GT Transceiver {#ch13-s1-1-2}
 
-**Basic concepts and functions**
+##### Basic concepts and functions {.unnumbered .unlisted}
 
 Definition: a GT (Gigabit Transceiver) is a high-speed serial transceiver, mainly used to send and receive high-speed data; it plays a key role in high-speed communication fields such as Ethernet.
 
@@ -3833,7 +3841,7 @@ Clock management: involves complex clock handling. A GT transceiver usually cont
 
 Signal conditioning and equalization: during high-speed signal transmission, the signal is distorted by line attenuation, crosstalk and many other factors. The GT transceiver can condition and equalize the received signal. For example, with pre-emphasis and equalization techniques, the signal is pre-emphasized at the transmit end to boost the amplitude of its high-frequency components, and an equalizer at the receive end compensates for the signal attenuation and restores the signal integrity, thereby improving the transmission quality and distance.
 
-**Internal structure and modules**
+##### Internal structure and modules {.unnumbered .unlisted}
 
 Physical medium attachment (PMA) module:
 
@@ -3853,7 +3861,7 @@ Clock management unit (e.g. PLL):
 
 As a key part of the GT transceiver, the PLL generates and manages the clock signals. From the reference clock input it can produce, by phase locking, several clock signals of different frequencies and phases to meet the clock requirements of the different modules inside the transceiver. For example, it provides independent clocks for the transmit and receive modules, and can adjust clock frequency and phase according to the transmission rate and data format requirements, ensuring correct timing of the data transfer.
 
-**Operation**
+##### Operation {.unnumbered .unlisted}
 
 Transmit process:
 
@@ -3867,7 +3875,7 @@ The analog signal received from the physical medium first enters the PMA module,
 
 The digital signal then enters the PCS module for decoding and format recovery: the control signals are removed and the serial data is converted back into the original parallel data format. Finally, the recovered parallel data is sent to the internal logic for further processing. The whole process likewise relies on the accurate clock signal provided by the clock management unit to ensure correct receive timing.
 
-**Application scenarios and advantages**
+##### Application scenarios and advantages {.unnumbered .unlisted}
 
 Application scenarios:
 
@@ -3883,17 +3891,17 @@ Signal quality optimization: advanced signal processing techniques (such as pre-
 
 Flexibility: the internal modules (such as PCS and PMA) and the clock management unit allow the GT transceiver to be configured flexibly for different application scenarios and standards (such as different Ethernet standards), supporting many data formats and transmission rates.
 
-### 1.2 MII, GMII, RGMII Interface Introduction {#sec-xiii-1-2-mii-gmii-rgmii}
+### 13.1.2 MII, GMII, RGMII Interface Introduction {#ch13-s1-2}
 
-#### 1.2.1 MII Interface {#sec-xiii-1-2-1-mii}
+#### 13.1.2.1 MII Interface {#ch13-s1-2-1}
 
 100 Mbit Ethernet interface, single-edge sampling.
 
 []{#p165}
 
-#### 1.2.2 GMII Interface {#sec-xiii-1-2-2-gmii}
+#### 13.1.2.2 GMII Interface {#ch13-s1-2-2}
 
-**Basic concepts and functions**
+##### Basic concepts and functions {.unnumbered .unlisted}
 
 GMII is a standard interface for connecting the Ethernet MAC (Media Access Control) layer and the physical layer (PHY); it is mainly used for Gigabit Ethernet (1000 Mbps) data transfer. It provides an interface that is independent of the physical medium, so that the MAC layer and the PHY layer can be designed and upgraded relatively independently.
 
@@ -3901,13 +3909,13 @@ GMII is a standard interface for connecting the Ethernet MAC (Media Access Contr
 
 **Signal definition and transfer method:** the GMII interface contains a set of signal pins for transferring data, control signals and clock signals. The data signals include transmit data (TXD) and receive data (RXD), both 8-bit wide parallel signals. For example, the MAC layer sends 8-bit wide parallel data through the TXD pins to the PHY layer for processing. There are also control signals such as transmit enable (TX\_EN) and receive enable (RX\_EN) (sic: the standard GMII receive signal is RX\_DV, receive data valid), which indicate the validity of the data. On the clock side there are separate transmit clock (GTX\_CLK) and receive clock (RX\_CLK) signals, usually at 125 MHz, which synchronize the sending and receiving of data.
 
-**Principle of operation**
+##### Principle of operation {.unnumbered .unlisted}
 
 **Transmit process:** when the MAC layer has data to send, it first places the data on the TXD lines as 8 parallel bits and at the same time indicates the valid bytes with the TX\_EN signal. The transmit clock GTX\_CLK synchronizes the sending of data at a frequency of 125 MHz. The data is sampled by the PHY layer on the rising edge of GTX\_CLK, and the PHY layer then converts the parallel data into a signal format suitable for transmission over the physical medium (such as a serial signal) and sends it.
 
 **Receive process:** after receiving the signal from the physical medium, the PHY layer converts it into 8-bit parallel data and sends it to the MAC layer over the RXD lines. At the same time, the RX\_EN signal indicates the validity of the data. The receive clock RX\_CLK synchronizes the reception of data; the MAC layer samples the data on RXD on the rising edge of RX\_CLK.
 
-**Application scenarios and limitations**
+##### Application scenarios and limitations {.unnumbered .unlisted}
 
 **Application scenarios:** the GMII interface is widely used in traditional Gigabit Ethernet equipment, such as early Gigabit Ethernet switches and server network adapters. It provides a stable and reliable connection between the MAC layer and the PHY layer and is suitable for high-speed data transfer in relatively fixed network environments.
 
@@ -3917,9 +3925,9 @@ GMII is a standard interface for connecting the Ethernet MAC (Media Access Contr
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p166_img1.png>){width=92%}
 
-#### 1.2.3 RGMII Interface (sic: numbered "1,2,3" in the original) {#sec-xiii-1-2-3-rgmii}
+#### 13.1.2.3 RGMII Interface {#ch13-s1-2-3}
 
-**Basic concepts and functions**
+##### Basic concepts and functions {.unnumbered .unlisted}
 
 RGMII is a simplified version of the GMII interface. Its main purpose is to reduce the number of interface pins while keeping the Gigabit Ethernet data transfer function, making the interface more versatile and widely applicable. It is likewise used to connect the Ethernet MAC layer and the PHY layer.
 
@@ -3927,7 +3935,7 @@ RGMII is a simplified version of the GMII interface. Its main purpose is to redu
 
 **Signal definition and transfer method:** the RGMII interface redefines and optimizes the signals. It reduces the width of the data signals TXD and RXD from 8 bits to 4 bits and keeps the Gigabit Ethernet data rate by transferring data on both the rising and the falling edge of the clock (double-edge triggering). For example, when sending data, the MAC layer places 4 bits of data on the TXD lines and transfers data on both the rising and the falling edge of GTX\_CLK, which amounts to transferring 8 bits of data per clock cycle. The RGMII interface also has the corresponding control signals such as transmit enable (TX\_EN) and receive enable (RX\_EN), as well as the transmit clock (GTX\_CLK) and receive clock (RX\_CLK), but the exact definition and use of these signals differ slightly from the GMII interface.
 
-**Principle of operation**
+##### Principle of operation {.unnumbered .unlisted}
 
 **Transmit process:** the MAC layer places the data to be sent on the TXD lines as 4 parallel bits and controls the sending of data with the TX\_EN signal. The frequency of the transmit clock GTX\_CLK is still 125 MHz, but because of the double-edge data transfer, 8 bits of data can be transferred per clock cycle.
 
@@ -3937,7 +3945,7 @@ The data is sampled by the PHY layer on the rising and the falling edge of GTX\_
 
 **Receive process:** after receiving the signal from the physical medium, the PHY layer converts it into 4-bit parallel data and sends it to the MAC layer over the RXD lines. At the same time, the RX\_EN signal indicates the validity of the data. The receive clock RX\_CLK synchronizes the reception of data; the MAC layer samples the data on RXD on the rising and the falling edge of RX\_CLK and combines the received 4-bit data into complete 8-bit data blocks for further processing.
 
-**Application scenarios and advantages**
+##### Application scenarios and advantages {.unnumbered .unlisted}
 
 **Application scenarios:** thanks to its small pin count and flexible signal transfer method, the RGMII interface is widely used in modern Ethernet equipment. Especially in miniaturized, high-density network devices (such as small switches and embedded Ethernet devices), it can implement a Gigabit Ethernet connection within limited circuit board space.
 
@@ -3959,15 +3967,15 @@ RX\_CTL: receive data valid signal; it works like TX\_CTL but for receiving data
 
 RXD\[7:0\] or RXD\[3:0\]: receive data lines, driven by the PHY chip. GMII has 8 bits, RGMII only 4 bits. The data lines are valid only while RX\_CTL is at the active level.
 
-### 1.3 MAC Layer {#sec-xiii-1-3-mac-layer}
+### 13.1.3 MAC Layer {#ch13-s1-3}
 
-**Basic concepts and functional role**
+#### Basic concepts and functional role {.unnumbered .unlisted}
 
 Definition: in Gigabit Ethernet, the MAC (Media Access Control) layer is a sublayer of the data link layer. It sits between the physical layer and the network layer and plays the key role of linking the layers above and below.
 
 Functional role: the MAC layer is mainly responsible for controlling and coordinating access to the shared network medium (such as twisted pair or optical fiber), ensuring that several devices can transfer data efficiently and in an orderly way over the same physical medium. It also handles the operations related to data frames, including building, encapsulating, parsing and forwarding data frames.
 
-**Data frame processing functions**
+#### Data frame processing functions {.unnumbered .unlisted}
 
 Building and encapsulating data frames:
 
@@ -3985,25 +3993,23 @@ Data extraction and forwarding: if the data frame is addressed to itself, the MA
 
 A MAC packet consists of several parts.
 
-\(1\) First comes the preamble field, 7 bytes long, also called the packet header. It has the form of a square wave, and its main purpose is to synchronize the clocks of the sending and receiving nodes. This field consists of 7 consecutive bytes of 0x55. Note that when the MAC receives a packet, the preamble field and the start frame delimiter are removed automatically.
+1.  First comes the preamble field, 7 bytes long, also called the packet header. It has the form of a square wave, and its main purpose is to synchronize the clocks of the sending and receiving nodes. This field consists of 7 consecutive bytes of 0x55. Note that when the MAC receives a packet, the preamble field and the start frame delimiter are removed automatically.
 
-[]{#p169}
+2.  []{#p169}The start frame delimiter (SFD) is 1 byte long; it separates the preamble from the data part, and its content is 0xD5.
 
-\(2\) The start frame delimiter (SFD) is 1 byte long; it separates the preamble from the data part, and its content is 0xD5.
+3.  A MAC address is 6 bytes long and consists of 48 bits; it is the physical address of the network adapter. At the most basic level of Ethernet transmission, data is sent and received by MAC address. Some MAC addresses are used for broadcast and multicast. Within the same network, MAC addresses must not be duplicated. For a PC network adapter the MAC address is set at the factory, but it can also be changed with certain software; in an embedded Ethernet controller the MAC address can be configured by the program. In the packet, DA stands for the destination address and SA for the source address.
 
-\(3\) A MAC address is 6 bytes long and consists of 48 bits; it is the physical address of the network adapter. At the most basic level of Ethernet transmission, data is sent and received by MAC address. Some MAC addresses are used for broadcast and multicast. Within the same network, MAC addresses must not be duplicated. For a PC network adapter the MAC address is set at the factory, but it can also be changed with certain software; in an embedded Ethernet controller the MAC address can be configured by the program. In the packet, DA stands for the destination address and SA for the source address.
+4.  The packet type field is 2 bytes long and has several uses. It can indicate whether the MAC packet is an IP packet, an ARP packet or an SNMP packet of the TCP/IP protocol layers, and it can also describe the length of the data part of the MAC packet. If the value of this field is set greater than 0x0600, it is not a length but indicates the kind of MAC client protocol associated with the Ethernet frame.
 
-\(4\) The packet type field is 2 bytes long and has several uses. It can indicate whether the MAC packet is an IP packet, an ARP packet or an SNMP packet of the TCP/IP protocol layers, and it can also describe the length of the data part of the MAC packet. If the value of this field is set greater than 0x0600, it is not a length but indicates the kind of MAC client protocol associated with the Ethernet frame.
+    The data part is the key part of the MAC packet; its length varies between 46 and 1500 bytes, and it contains data from the layer above the MAC.
 
-The data part is the key part of the MAC packet; its length varies between 46 and 1500 bytes, and it contains data from the layer above the MAC.
+5.  The padding field exists because the protocol requires the whole MAC packet to be at least 64 bytes long. A received packet shorter than 64 bytes is judged to be the result of a collision and is discarded automatically. Therefore, when the data part has fewer than 46 bytes, the padding field is automatically filled with some invalid data so that the packet length meets the requirement.
 
-\(5\) The padding field exists because the protocol requires the whole MAC packet to be at least 64 bytes long. A received packet shorter than 64 bytes is judged to be the result of a collision and is discarded automatically. Therefore, when the data part has fewer than 46 bytes, the padding field is automatically filled with some invalid data so that the packet length meets the requirement.
+    The checksum field is at the end of the MAC packet and is 4 bytes long; it holds the CRC check sequence, whose main purpose is error detection.
 
-The checksum field is at the end of the MAC packet and is 4 bytes long; it holds the CRC check sequence, whose main purpose is error detection.
+6.  In addition, IEEE 802.3 also specifies an extended MAC packet, in which a 4-byte QTag prefix field is inserted between the SA and the packet type of the standard MAC packet, used to obtain tagged MAC frames. Of these 4 bytes, the first 2 bytes are fixed at 0x8100 and identify whether a QTag prefix is present; the last 2 bytes contain a 3-bit user priority, a 1-bit canonical format indicator (CFI) and a 12-bit VLAN identifier.
 
-\(6\) In addition, IEEE 802.3 also specifies an extended MAC packet, in which a 4-byte QTag prefix field is inserted between the SA and the packet type of the standard MAC packet, used to obtain tagged MAC frames. Of these 4 bytes, the first 2 bytes are fixed at 0x8100 and identify whether a QTag prefix is present; the last 2 bytes contain a 3-bit user priority, a 1-bit canonical format indicator (CFI) and a 12-bit VLAN identifier.
-
-**Media access control functions**
+#### Media access control functions {.unnumbered .unlisted}
 
 Implementation of the medium access mechanism:
 
@@ -4011,7 +4017,7 @@ CSMA/CD mechanism (carrier sense multiple access with collision detection): in a
 
 Flow control in full-duplex mode: in a full-duplex Gigabit Ethernet environment, the MAC layer mainly uses a flow control mechanism to ensure orderly data transfer. For example, with the IEEE 802.3x flow control mechanism, the sending and receiving ends negotiate the sending rate by exchanging control frames. When the receiving end's buffer is about to overflow, it sends a pause frame (Pause Frame) to the sending end; on receiving the pause frame, the sending end pauses sending data until the receiving end sends a signal to resume, thereby avoiding data loss.
 
-**Address management functions**
+#### Address management functions {.unnumbered .unlisted}
 
 MAC address learning and maintenance:
 
@@ -4021,7 +4027,7 @@ Learning process: in devices such as Ethernet switches, the MAC layer takes part
 
 Address table maintenance: the MAC layer also periodically updates and maintains the MAC address table. For example, if no data frame has been received from a certain MAC address for a long time, the record for that MAC address may be deleted from the table to keep the table current and accurate. Also, if the source MAC address in a received data frame conflicts with an existing record in the MAC address table (e.g. same MAC address but a different port), the table may be updated or the error handled accordingly.
 
-**Interaction with other layers**
+#### Interaction with other layers {.unnumbered .unlisted}
 
 Interaction with the physical layer:
 
@@ -4035,15 +4041,15 @@ Data transfer and protocol conversion: the MAC layer receives packets from the n
 
 Quality of service (QoS) cooperation: the MAC layer can also cooperate with the network layer to provide quality-of-service support. For example, the network layer may classify and mark packets according to the needs of different applications (such as voice, video and data), and the MAC layer can give them different priorities in medium access control and frame transmission according to these marks, so that applications with strict real-time requirements (such as video conferencing) get better transmission performance.
 
-### 1.4 IP Layer {#sec-xiii-1-4-ip-layer}
+### 13.1.4 IP Layer {#ch13-s1-4}
 
-**Basic concepts and functional role**
+#### Basic concepts and functional role {.unnumbered .unlisted}
 
 Definition: the IP (Internet Protocol) layer is the network layer protocol of the TCP/IP protocol suite. It is mainly responsible for addressing and routing packets between different networks, so that data can be transferred across several networks from the source to the destination.
 
 Functional role: the IP layer sits between the transport layer and the data link layer and provides the upper layer with a connectionless, unreliable datagram service. This means that the IP layer does not guarantee the order, completeness or reliability of packets; it only makes a best effort to deliver packets from the source host to the destination host, encapsulating the problems of complex network topology and path selection and offering upper-layer applications a relatively simple network communication interface.
 
-**Packet format and components**
+#### Packet format and components {.unnumbered .unlisted}
 
 IP header (Header):
 
@@ -4075,7 +4081,7 @@ Data part (Data):
 
 This is the actual content of the IP packet and contains the data from the upper-layer protocol (such as TCP or UDP). The IP layer neither checks nor modifies the data part; it only encapsulates it in the IP packet for transmission. The length of the data part can be calculated from the total length and the header length.
 
-**Main functional mechanisms**
+#### Main functional mechanisms {.unnumbered .unlisted}
 
 Addressing and routing:
 
@@ -4093,7 +4099,7 @@ Fragmentation process: the sending end calculates the number of fragments and th
 
 Reassembly process: the destination reassembles the received fragments into the original IP packet using the identification, flags and fragment offset fields of the IP header. Reassembly is considered complete only when all fragments have been received correctly and the MF flag is 0; the reassembled packet is then passed to the upper-layer protocol for processing.
 
-**Interaction with upper- and lower-layer protocols:**
+#### Interaction with upper- and lower-layer protocols {.unnumbered .unlisted}
 
 Interaction with the transport layer: the IP layer receives data from the transport layer and encapsulates it as required by the transport layer protocol (such as TCP or UDP). For example, for a TCP connection the IP layer encapsulates the TCP segment in an IP packet and sets the protocol field to 6. At the receiving end, the IP layer passes the data part of the received packet to the corresponding transport layer protocol for processing.
 
@@ -4101,11 +4107,11 @@ Interaction with the data link layer: the IP layer relies on the data link layer
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p172_img1.png>){width=92%}
 
-**Calculating the IP checksum**
+#### Calculating the IP checksum {.unnumbered .unlisted}
 
 The IP checksum is mainly used to check the integrity of the IP header during transmission. Because an IP packet may be corrupted by various kinds of interference during network transmission, the checksum provides a simple and effective way to detect whether the header contains an error. If the checksum calculated by the receiving end does not match the checksum sent by the sending end, the header is usually considered faulty and the packet is discarded.
 
-Calculation steps
+#### Calculation steps {.unnumbered .unlisted}
 
 Initialize the checksum field: before calculating the IP header checksum, first set the checksum field of the IP header (16 bits) to 0. This is because the calculation includes this field as well, so it must be cleared first to avoid affecting the result.
 
@@ -4123,11 +4129,11 @@ When a carry occurs during the summation, the carry has to be added to the lowes
 
 Invert to obtain the checksum: take the one's complement of the above sum; the result is the checksum of the IP header. The one's complement changes every 0 bit into 1 and every 1 bit into 0. For example, if the sum is 0x1234, inverting it gives 0xEDCB; this 0xEDCB is the final IP checksum, which is written into the checksum field of the IP header before the packet is sent.
 
-**Verification at the receiving end**
+#### Verification at the receiving end {.unnumbered .unlisted}
 
 After receiving an IP packet, the receiving end recalculates the checksum in the same way as the sending end (first clear the checksum field, divide the header into 16-bit words, add them up). If the result is 0xFFFF (all ones), the header was not corrupted during transmission; if the result is not 0xFFFF, the header is considered faulty and the packet is usually discarded. This is because the checksum sent by the sending end has been inverted, so under normal conditions the receiving end's recalculated sum plus the sender's checksum (the one's complement) should give an all-ones result.
 
-**Example**
+#### Example {.unnumbered .unlisted}
 
 Assume a simplified IP header (only some of the fields, 8 bytes long, i.e. four 16-bit words) as follows:
 
@@ -4149,9 +4155,9 @@ As there is no carry, invert directly to obtain the checksum: 0xB4EF (sic: the o
 
 After receiving the packet, the receiving end recalculates the checksum. If the header was not corrupted during transmission, the recalculated sum, once inverted, should again be 0xB4EF. If it differs, the header contains an error.
 
-### 1.5 UDP Layer {#sec-xiii-1-5-udp-layer}
+### 13.1.5 UDP Layer {#ch13-s1-5}
 
-**Basic concept and functional role**
+#### Basic concept and functional role {.unnumbered .unlisted}
 
 Definition: UDP (User Datagram Protocol) is a simple transport layer protocol that provides a connectionless, unreliable end-to-end data transfer service. Compared with TCP (Transmission Control Protocol), UDP has a simpler design and suits applications that do not need highly reliable data transfer but have high demands on real-time behaviour and transfer efficiency.
 
@@ -4159,7 +4165,7 @@ Functional role: the UDP layer sits above the IP layer and below the application
 
 []{#p174}
 
-**UDP datagram format and components**
+#### UDP datagram format and components {.unnumbered .unlisted}
 
 UDP header:
 
@@ -4175,7 +4181,7 @@ Data part (Data):
 
 This is the actual content of the UDP datagram and contains the data from the application layer. UDP places few restrictions on the length and content of the data part, as long as the total length of the UDP datagram does not exceed the maximum length (65535 bytes). For example, in a simple network chat application the chat messages are carried in the data part of UDP datagrams.
 
-**Main functional mechanisms**
+#### Main functional mechanisms {.unnumbered .unlisted}
 
 Data encapsulation and decapsulation:
 
@@ -4195,7 +4201,7 @@ UDP does not provide the reliability mechanisms of TCP, such as acknowledgement,
 
 However, precisely because of this simple design, UDP performs well in applications that can tolerate data loss or have their own error handling, for example simple monitoring systems, where the occasional loss of one or two datagrams has little effect on the overall function.
 
-**Application scenarios and advantages**
+#### Application scenarios and advantages {.unnumbered .unlisted}
 
 Application scenarios:
 
@@ -4213,17 +4219,17 @@ Simple to use: the connectionless and simple design of UDP makes it easier to im
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p175_img1.png>){width=92%}
 
-**Calculating the UDP checksum**
+#### Calculating the UDP checksum {.unnumbered .unlisted}
 
 The UDP checksum is mainly used to detect whether a UDP datagram was corrupted during transmission. It is a simple error detection mechanism: a value is calculated and compared at the sending end and the receiving end to determine whether the datagram is complete and correct.
 
-**Parts included in the calculation**
+#### Parts included in the calculation {.unnumbered .unlisted}
 
 The UDP checksum is calculated over the UDP header and the data part, plus a pseudo-header. The pseudo-header is not really part of the UDP datagram; it is included in the checksum calculation to cover some IP layer information, so that erroneous changes to key information such as the IP addresses can be detected. The pseudo-header contains the source IP address, the destination IP address, the protocol number (17 for UDP) and the UDP length (the total length of the UDP header and data part).
 
 []{#p176}
 
-**Calculation steps**
+#### Calculation steps {.unnumbered .unlisted}
 
 Build the calculation units:
 
@@ -4237,17 +4243,17 @@ Add all 16-bit units of the pseudo-header, the UDP header and the data part in o
 
 Take the one's complement of the sum of all units. The one's complement changes every 0 bit into 1 and every 1 bit into 0. For example, if the sum is 0x1234, inverting it gives 0xEDCB; this one's complement is the UDP checksum.
 
-**Sending end**
+#### Sending end {.unnumbered .unlisted}
 
 After calculating the UDP checksum, the sending end writes it into the checksum field of the UDP header and then sends the UDP datagram.
 
-**Verification at the receiving end**
+#### Verification at the receiving end {.unnumbered .unlisted}
 
 After receiving a UDP datagram, the receiving end builds the pseudo-header in the same way as above (using the source IP address, destination IP address and other information from the received IP packet), divides the UDP header and data part into units, then adds them up and inverts the sum.
 
 If the result is all ones (0xFFFF), the UDP datagram was not corrupted during transmission; if the result is not 0xFFFF, the datagram may contain an error and the receiving end usually discards it. The exact handling can, however, be decided by the application; some applications may choose to ignore checksum errors.
 
-**Example**
+#### Example {.unnumbered .unlisted}
 
 Assume a UDP datagram with source IP address 192.168.1.1 (0xC0A80101 in hexadecimal) and destination IP address 192.168.1.2 (0xC0A80102); the source port in the UDP header is 1024 (0x0400), the destination port is 53 (0x0035), the UDP length (header + data) is 28 bytes (0x001C), and the UDP data part is "Hello" (in ASCII, 5 bytes in total; in hexadecimal and padded: 0x48656C6C6F).
 
@@ -4269,13 +4275,13 @@ The sending end writes 0xC66A8787 into the checksum field of the UDP header and 
 
 []{#p177}
 
-### 1.6 ARP Layer {#sec-xiii-1-6-arp-layer}
+### 13.1.6 ARP Layer {#ch13-s1-6}
 
 Definition: ARP (Address Resolution Protocol) is a protocol that resolves the IP address of the network layer (IP layer) into the physical address (MAC address) of the data link layer (such as Ethernet). In local area networks such as Ethernet, communication between network devices is ultimately carried out using MAC addresses, while applications usually only know the IP address of the target device; the purpose of ARP is to establish the mapping between IP addresses and MAC addresses.
 
 Functional role: ARP sits between the network layer and the data link layer of the TCP/IP protocol stack, a protocol between the IP protocol and the Ethernet protocol. It supplies the MAC address information needed to transmit IP packets in a local area network, so that IP packets can be encapsulated correctly in Ethernet frames and sent to the target device.
 
-**ARP packet format and components**
+#### ARP packet format and components {.unnumbered .unlisted}
 
 Hardware Type field: 16 bits long; specifies the type of network hardware. For Ethernet, for example, this value is usually 1, meaning an Ethernet network interface. This field helps the receiving end identify the network hardware type used by the sending end so that it can interpret the MAC address correctly.
 
@@ -4295,7 +4301,7 @@ Target Hardware Address field: its length is the number of bytes given by the ha
 
 Target Protocol Address field: its length is the number of bytes given by the protocol address length, 4 bytes for IPv4. This field contains the IP address of the target device; it is known information and is used to request or announce the MAC address of the target device.
 
-**Main functional mechanisms**
+#### Main functional mechanisms {.unnumbered .unlisted}
 
 ARP request and reply:
 
@@ -4311,7 +4317,7 @@ To reduce the frequency of ARP requests and improve network communication effici
 
 Entries in the ARP cache have a certain lifetime (TTL); when an entry has been in the cache for longer than the TTL, it is deleted. This is because a MAC address may change, for example when a device's network interface card is replaced or the network topology changes; periodically clearing expired cache entries keeps the information in the cache accurate.
 
-Interaction with other layers
+#### Interaction with other layers {.unnumbered .unlisted}
 
 Interaction with the IP layer:
 
@@ -4323,7 +4329,7 @@ Interaction with the data link layer:
 
 ARP relies on the data link layer to transmit ARP request and reply packets. When an ARP request or reply is sent, the ARP layer encapsulates the ARP packet in a data link layer frame (such as an Ethernet frame) and sends it as a broadcast or unicast via the data link layer. On reception, the data link layer decapsulates the received frame and passes the ARP packet to the ARP layer for processing.
 
-**Application scenarios and importance**
+#### Application scenarios and importance {.unnumbered .unlisted}
 
 Application scenarios:
 
@@ -4335,13 +4341,13 @@ ARP is a key element for IP network communication in local area networks. Withou
 
 []{#p179}
 
-## 2. Introduction to the Low-level FPGA IOB Primitives {#sec-xiii-2-iob-primitives}
+## 13.2 Introduction to the Low-level FPGA IOB Primitives {#ch13-s2}
 
-### 2.1 BUFX {#sec-xiii-2-1-bufx}
+### 13.2.1 BUFX {#ch13-s2-1}
 
-#### 2.1.1 BUFG {#sec-xiii-2-1-1-bufg}
+#### 13.2.1.1 BUFG {#ch13-s2-1-1}
 
-**1. BUFG (Global Clock Buffer)**
+##### BUFG (Global Clock Buffer) {.unnumbered .unlisted}
 
 **Function**
 
@@ -4359,9 +4365,9 @@ Each clock region supports up to 12 global clock lines (via the 12 horizontal cl
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p179_img1.png>){width=92%}
 
-#### 2.1.2 BUFR {#sec-xiii-2-1-2-bufr}
+#### 13.2.1.2 BUFR {#ch13-s2-1-2}
 
-**3. BUFR (Regional Clock Buffer)** (sic: numbered 3 before item 2, BUFIO)
+##### BUFR (Regional Clock Buffer) {.unnumbered .unlisted}
 
 **Function**
 
@@ -4385,9 +4391,9 @@ When it is used for divided clocks in non-source-synchronous I/O use cases, pay 
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p180_img1.png>){width=31%}
 
-#### 2.1.3 BUFIO {#sec-xiii-2-1-3-bufio}
+#### 13.2.1.3 BUFIO {#ch13-s2-1-3}
 
-**2. BUFIO (I/O Clock Buffer)**
+##### BUFIO (I/O Clock Buffer) {.unnumbered .unlisted}
 
 **Function**
 
@@ -4409,15 +4415,15 @@ For interfaces that need more logic / I/O than a single clock region / bank prov
 
 []{#p181}
 
-### 2.2 DELAY {#sec-xiii-2-2-delay}
+### 13.2.2 DELAY {#ch13-s2-2}
 
-#### 2.2.1 IDELAYCTRL {#sec-xiii-2-2-1-idelayctrl}
+#### 13.2.2.1 IDELAYCTRL {#ch13-s2-2-1}
 
-**Principle**
+##### Principle {.unnumbered .unlisted}
 
 Whenever an IDELAYE2 or ODELAYE2 primitive is instantiated, an IDELAYCTRL module must be instantiated as well. It continuously calibrates the individual delay taps (IDELAY/ODELAY) in its region to reduce the effects of process, voltage and temperature variations. Calibration uses the REFCLK supplied by the user.
 
-**Usage**
+##### Usage {.unnumbered .unlisted}
 
 **Port connections**
 
@@ -4427,7 +4433,7 @@ Whenever an IDELAYE2 or ODELAYE2 primitive is instantiated, an IDELAYCTRL module
 
 **Ready output (RDY)**: indicates whether the IDELAY and ODELAY modules in the given region are calibrated. If REFCLK stays high or low for more than one clock period, the RDY signal is deasserted (low); the IDELAYCTRL module must then be reset.
 
-**Notes**
+##### Notes {.unnumbered .unlisted}
 
 Ensure a correct reset sequence and a stable, accurate REFCLK signal.
 
@@ -4446,15 +4452,15 @@ IDELAYCTRL IDELAYCTRL_inst (
 
 IODELAY_GROUP is the delay I/O group; grouping is only needed when a data interface spans several BANKs. IDELAYCTRL uses the reference clock REFCLK to calibrate the delay value of each IDELAY2 tap; usable REFCLK frequencies are 190Mhz~210Mhz or 290Mhz~310Mhz. The higher the clock frequency, the smaller the average tap delay, i.e. the finer the delay adjustment. With a 200Mhz reference clock, one tap is 78ps.
 
-#### 2.2.2 IDELAY2 {#sec-xiii-2-2-2-idelay2}
+#### 13.2.2.2 IDELAY2 {#ch13-s2-2-2}
 
-(sic: the Xilinx primitives are named IDELAYE2 and ODELAYE2; the headings here and in 2.2.3 write IDELAY2/ODELAY2.)
+(sic: the Xilinx primitives are named IDELAYE2 and ODELAYE2; the headings here and in 13.2.2.3 write IDELAY2/ODELAY2.)
 
-**Principle**
+##### Principle {.unnumbered .unlisted}
 
 Every I/O block contains a programmable delay primitive, IDELAYE2: a 31-tap, wraparound delay primitive with calibrated tap resolution. It can be connected to an ILOGICE2/ISERDESE2 or ILOGICE3/ISERDESE2 block, or accessed directly from the FPGA logic. The tap delay resolution is calibrated continuously using the IDELAYCTRL reference clock from the specified range.
 
-**Usage**
+##### Usage {.unnumbered .unlisted}
 
 **Port connections**
 
@@ -4474,7 +4480,7 @@ Every I/O block contains a programmable delay primitive, IDELAYE2: a 31-tap, wra
 
 **Loadable variable delay mode (IDELAY_TYPE = VAR_LOAD)**: in addition to the functions of the variable delay mode, the tap value can be loaded from the FPGA logic via CNTVALUEIN; the IDELAY_VALUE attribute is then ignored.
 
-**Notes**
+##### Notes {.unnumbered .unlisted}
 
 The control pins are used differently in the different modes and must be set correctly for the mode in use.
 
@@ -4531,23 +4537,23 @@ IDELAYE2_inst (
 );
 ```
 
-#### 2.2.3 ODELAY2 {#sec-xiii-2-2-3-odelay2}
+#### 13.2.2.3 ODELAY2 {#ch13-s2-2-3}
 
 ODELAY2 works in the same way as IDELAY2; only the object of the delay changes from an input port to an output port. For more detail, refer to \<\<UG-472_Select io\>\> (sic: the SelectIO user guide is UG471) provided by XILINX.
 
 []{#p184}
 
-### 2.3 DDR {#sec-xiii-2-3-ddr}
+### 13.2.3 DDR {#ch13-s2-3}
 
-#### 2.3.1 IDDR {#sec-xiii-2-3-1-iddr}
+#### 13.2.3.1 IDDR {#ch13-s2-3-1}
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p184_img1.png>){width=32%}
 
-**Principle**
+##### Principle {.unnumbered .unlisted}
 
 The devices of the series have dedicated registers in the ILOGIC blocks for implementing input double-data-rate (DDR) registers. Several operating modes are supported for sampling and processing data on different clock edges.
 
-**Usage**
+##### Usage {.unnumbered .unlisted}
 
 **Port connections**
 
@@ -4569,7 +4575,7 @@ The devices of the series have dedicated registers in the ILOGIC blocks for impl
 
 **SAME_EDGE_PIPELINED mode**: similar to SAME_EDGE mode, but the data pair is not separated by one clock period; an additional clock latency is needed to remove the separation effect of SAME_EDGE mode.
 
-**Notes**
+##### Notes {.unnumbered .unlisted}
 
 Note how data is sampled and output in the different modes, and the restrictions on the use of the set / reset pins.
 
@@ -4628,7 +4634,7 @@ In SAME_EDGE_PIPELINED mode, Q1 and Q2 are output on the rising clock edge; alth
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p186_img1.png>){width=92%}
 
-#### 2.3.2 ODDR {#sec-xiii-2-3-2-oddr}
+#### 13.2.3.2 ODDR {#ch13-s2-3-2}
 
 ![](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p186_img2.png>){width=28%}
 
@@ -4674,9 +4680,9 @@ In this mode, two inverted clocks are needed inside the FPGA to synchronise D1 a
 
 In this mode, the data can be output to Q on the same clock edge; this mode is the one generally used.
 
-## 3. Code Analysis (sic: its subsections are numbered 4.1-4.4) {#sec-xiii-3-code-analysis}
+## 13.3 Code Analysis {#ch13-s3}
 
-### 4.1 MAC Layer Module {#sec-xiii-3-4-1-mac-layer-module}
+### 13.3.1 MAC Layer Module {#ch13-s3-1}
 
 From the earlier introduction to the Ethernet protocol frame we know that the MAC layer is the lowest layer of the whole communication protocol stack, so the code is written starting with the MAC layer. The MAC code mainly covers the GMII-to-RGMII conversion and the assembly of the data into packets. The differences between GMII and RGMII are not described further here; this interface is the communication interface between the FPGA and the PHY chip, and interested readers can study it on their own.
 
@@ -4684,11 +4690,11 @@ First, design the GMII_TO_RGMII module. This module converts between double-edge
 
 []{#p188}
 
-![Figure 15-8 GMII_TO_RGMII module (sic: Figures 15-1 to 15-7 do not exist in the original)](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p188_img1.png>){#fig-15-8 width=86%}
+![Figure 13-1 GMII_TO_RGMII module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p188_img1.png>){#fig-13-1 width=86%}
 
 The rgmii_rx module mainly calls the BUFG, BUFIO, IDDR, IDELAYCTRL and IDELAY2 primitives to convert the DDR data input on the RGMII interface into SDR data; the input rgmii_rx_ctl control signal is converted in a similar way. The signal conversion of the rgmii_rx module is shown in the figure below:
 
-![Figure 15-9 Signal conversion in the rgmii_rx module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p188_img2.png>){#fig-15-9 width=92%}
+![Figure 13-2 Signal conversion in the rgmii_rx module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p188_img2.png>){#fig-13-2 width=92%}
 
 The rgmii_rxc clock, input on a dedicated clock pin, passes through a BUFG to give rgmii_rxc_bufg (gmii_rx_clk). This is a global buffered clock whose delay and jitter to the IOBs, CLBs and block RAMs inside the FPGA are very small, and it provides the operating clock for the other modules. In addition, the rgmii_rxc clock also passes through a BUFIO, which is used only to capture the data on the I/O ports.
 
@@ -4760,7 +4766,7 @@ The data delay is adjusted here because, when the data lines on the PCB are not 
 
 Next, look at the rgmii_tx module. The rgmii_tx module calls the ODDR primitive to convert the input single-edge 8-bit data (gmii_txd) into 4-bit data sampled on both edges (rgmii_txd); gmii_tx_en and the rgmii_tx_ctl signal are handled in a similar way. The signal conversion of the rgmii_tx module is shown in the figure below:
 
-![Figure 15-10 Signal conversion in the rgmii_tx module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p190_img1.png>){#fig-15-10 width=92%}
+![Figure 13-3 Signal conversion in the rgmii_tx module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p190_img1.png>){#fig-13-3 width=92%}
 
 []{#p191}
 
@@ -4873,7 +4879,7 @@ The code above holds the initial values of the MAC side when the FPGA sends data
 
 The data of the receive module is consistent with that of the transmit module; it is not analysed here to save space in the document, and interested readers can work through the code themselves.
 
-### 4.2 ARP Module {#sec-xiii-3-4-2-arp-module}
+### 13.3.2 ARP Module {#ch13-s3-2}
 
 Before designing the ARP module, first look at what the ARP protocol is and what it is for. The ARP protocol is briefly introduced below:
 
@@ -4893,7 +4899,7 @@ To avoid these problems the ARP table must be maintained and updated regularly, 
 
 Dynamic mapping means using a protocol to obtain the corresponding physical address. The word "dynamic" is used because the process is completed automatically, and the users of ordinary applications or the system administrators need not be concerned with it. Two protocols have been designed to implement dynamic mapping, ARP and RARP (Reverse Address Resolution Protocol), as shown in the figure below:
 
-![Figure 15-11 Address resolution protocols: ARP and RARP](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p193_img1.png>){#fig-15-11 width=40%}
+![Figure 13-4 Address resolution protocols: ARP and RARP](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p193_img1.png>){#fig-13-4 width=40%}
 
 []{#p194}
 
@@ -4903,13 +4909,13 @@ The ARP protocol is divided into ARP requests and ARP replies. The message with 
 
 When a host needs to find the physical address of another host in the network, it can send an ARP request message. This message contains the MAC address and IP address of the sender and the IP address of the receiver. Because the sender does not know the physical address of the receiver, this query packet is broadcast at the network layer (sic: the ARP broadcast is a data-link-layer (Ethernet) broadcast), i.e. in an ARP request the receiver physical address sent is the broadcast address, written as 48'hff_ff_ff_ff_ff_ff. An ARP request is illustrated in the figure below:
 
-![Figure 15-12 ARP request](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p194_img1.jpg>){#fig-15-12 width=80%}
+![Figure 13-5 ARP request](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p194_img1.jpg>){#fig-13-5 width=80%}
 
 In the figure above, host A starts an ARP request. Because the destination MAC address sent is the broadcast address, all hosts in the local network receive and process this ARP request message and then verify it, checking whether the receiver IP address is their own address. If it is, they return an ARP reply message; if not, they do not respond.
 
 Only the host whose verification succeeds returns an ARP reply message; this reply message contains the IP address and the physical address of the receiver. An ARP reply is illustrated in the figure below:
 
-![Figure 15-13 ARP reply](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p194_img2.jpg>){#fig-15-13 width=60%}
+![Figure 13-6 ARP reply](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p194_img2.jpg>){#fig-13-6 width=60%}
 
 Host B uses the requester's physical address from the received ARP request message to send the reply directly to host A as a unicast. Host A extracts the destination MAC address from the received ARP reply message and enters the destination MAC address and destination IP address into its ARP cache table. When it communicates with host A again (sic: host B), it can take the address directly from the ARP cache table without starting a new ARP request. Note that the entries in the ARP cache table have an expiry time (usually 20 minutes); after it expires, a new ARP request has to be started to obtain the destination MAC address.
 
@@ -4917,7 +4923,7 @@ The ARP protocol is on the same layer as the IP protocol; that is, both the ARP 
 
 []{#p195}
 
-![Figure 15-14 ARP data frame format](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p195_img1.png>){#fig-15-14 width=92%}
+![Figure 13-7 ARP data frame format](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p195_img1.png>){#fig-13-7 width=92%}
 
 The ARP top-level module implements the whole Ethernet frame format and the ARP protocol functions. It consists roughly of the ARP receive module (arp_rx), the ARP transmit module (arp_tx) and the CRC check module (crc32_d8).
 
@@ -5043,7 +5049,7 @@ The st_arp_data state parses the data according to the ARP protocol. The code ch
 
 []{#p198}
 
-### 4.3 UDP Module {#sec-xiii-3-4-3-udp-module}
+### 13.3.3 UDP Module {#ch13-s3-3}
 
 UDP receive module (udp_rx): the UDP receive module is fairly simple, because it neither checks the IP header of the data nor performs a CRC (cyclic redundancy check); it only needs to check whether the destination MAC address matches the development board MAC address and whether the destination IP address matches the development board IP address. The receive module parses in this order: preamble + start frame delimiter → Ethernet frame header → IP header → UDP header → UDP data (payload) → end of reception.
 
@@ -5120,7 +5126,7 @@ always @(posedge clk or negedge rst_n) begin
 
 []{#p200}
 
-\(1) The code below is the initial state: according to the input transmit type, destination MAC address and IP address, it updates the values in the arrays.
+The code below is the initial state: according to the input transmit type, destination MAC address and IP address, it updates the values in the arrays.
 
 ```verilog
 st_idle     : begin
@@ -5157,7 +5163,7 @@ st_idle     : begin
         end
 ```
 
-\(2) The code below is the data-sending part:
+The code below is the data-sending part:
 
 ```verilog
 st_tx_data  : begin                           //send data
@@ -5193,25 +5199,25 @@ st_tx_data  : begin                           //send data
 end
 ```
 
-### 4.4 TOP Module {#sec-xiii-3-4-4-top-module}
+### 13.3.4 TOP Module {#ch13-s3-4}
 
 The TOP level mainly instantiates the individual modules. The most important part is the generation of two IP cores: one is a PLL that generates a 200 MHz clock, which serves as the reference clock of the IDELAY module, and the other is an asynchronous FIFO, which handles the clock-domain crossing between the receive module and the transmit module.
 
 The PLL module settings are shown in the figure below:
 
-![Figure 15-15 PLL IP core settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p201_img1.png>){#fig-15-15 width=92%}
+![Figure 13-8 PLL IP core settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p201_img1.png>){#fig-13-8 width=92%}
 
 []{#p202}
 
-![Figure 15-16 Asynchronous FIFO IP core settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p202_img1.png>){#fig-15-16 width=92%}
+![Figure 13-9 Asynchronous FIFO IP core settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p202_img1.png>){#fig-13-9 width=92%}
 
 Here the depth of the FIFO is set to 2048. The maximum length of one Ethernet frame sent or received by the UDP protocol stack is 1472 bytes, so 2048 is fully sufficient.
 
-## 4. Protocol Stack Module Simulation {#sec-xiii-4-protocol-stack-simulation}
+## 13.4 Protocol Stack Module Simulation {#ch13-s4}
 
 Because the protocol stack consists of many modules, each module of the stack has to be simulated separately.
 
-### 4.1 ARP Simulation and Verification {#sec-xiii-4-4-1-arp-simulation}
+### 13.4.1 ARP Simulation and Verification {#ch13-s4-1}
 
 Based on the introduction of the ARP module, the ARP simulation code is written by instantiating the top-level ARP module and driving its input signals with stimuli. Note that, to show the ARP receive and transmit code going from a request to a reply, the simulation code sets the IP address of the development board equal to the destination IP address.
 
@@ -5370,29 +5376,29 @@ The simulation waveforms of the ARP module are as follows:
 
 []{#p206}
 
-![Figure 15-17 Data waveform of the ARP simulation module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p206_img1.png>){#fig-15-17 width=92%}
+![Figure 13-10 Data waveform of the ARP simulation module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p206_img1.png>){#fig-13-10 width=92%}
 
 The overall simulation waveform shows that flow_cnt counts from 0 to 8, i.e. one complete ARP data transmission takes place.
 
-![Figure 15-18 Simulation waveform of sending an ARP request](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p206_img2.png>){#fig-15-18 width=92%}
+![Figure 13-11 Simulation waveform of sending an ARP request](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p206_img2.png>){#fig-13-11 width=92%}
 
 When flow_cnt equals 1, arp_tx_en (ARP transmit enable signal) is pulled high for one cycle while arp_tx_type (ARP transmit type) stays low, so ARP enters the send-request state.
 
-![Figure 15-19 Simulation waveform of sending an ARP reply](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p206_img3.png>){#fig-15-19 width=92%}
+![Figure 13-12 Simulation waveform of sending an ARP reply](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p206_img3.png>){#fig-13-12 width=92%}
 
 When flow_cnt equals 5, arp_tx_en (ARP transmit enable signal) is pulled high for one cycle and arp_tx_type (ARP transmit type) is pulled high, so ARP enters the send-reply state.
 
 []{#p207}
 
-![Figure 15-20 Simulation waveform of the transmit-done signal](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p207_img1.png>){#fig-15-20 width=92%}
+![Figure 13-13 Simulation waveform of the transmit-done signal](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p207_img1.png>){#fig-13-13 width=92%}
 
 When the transmission has finished, the tx_done signal is pulled high for one clock cycle, indicating that one complete ARP transmission sequence has been completed.
 
-### 4.2 UDP Simulation and Verification {#sec-xiii-4-4-2-udp-simulation}
+### 13.4.2 UDP Simulation and Verification {#ch13-s4-2}
 
 Based on the introduction of the UDP module, we can write the UDP simulation code by instantiating the top-level UDP module and driving its input signals with stimuli. Note that, as in the ICMP simulation code (sic: this tutorial has no ICMP simulation; the ARP simulation above does the same), to simulate the receive path of the UDP protocol we need to set the IP address of the development board equal to the destination IP address.
 
-\(1) The UDP module simulation code is as follows:
+The UDP module simulation code is as follows:
 
 ```verilog
 module TB_SIM_UDP();
@@ -5551,203 +5557,203 @@ udp
 endmodule
 ```
 
-\(2) The simulation waveforms of the UDP module are as follows:
+The simulation waveforms of the UDP module are as follows:
 
-![Figure 15-21 Data waveform of the UDP simulation module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p210_img1.png>){#fig-15-21 width=92%}
+![Figure 13-14 Data waveform of the UDP simulation module](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p210_img1.png>){#fig-13-14 width=92%}
 
 The overall simulation waveform shows that flow_cnt counts from 0 to 8, i.e. two complete UDP data transmissions take place: the first sends 10 bytes and the second sends 30 bytes. When a transmission has finished, the tx_done signal is pulled high for one clock cycle to indicate that the transmission is complete.
 
 []{#p211}
 
-## 6. Adding the Integrated Logic Analyzer (sic: there is no section 5) {#sec-xiii-6-ila}
+## 13.5 Adding the Integrated Logic Analyzer {#ch13-s5}
 
-In the UDP protocol stack, the main way to check whether the data is correct is to capture the transmitted and received frames. One could add the logic-analyzer signals directly at the output ports, but the FPGA cannot capture double-edge (DDR) data, so the data can only be captured on the GMII signals. The Debug signals added are as follows:
+1.  In the UDP protocol stack, the main way to check whether the data is correct is to capture the transmitted and received frames. One could add the logic-analyzer signals directly at the output ports, but the FPGA cannot capture double-edge (DDR) data, so the data can only be captured on the GMII signals. The Debug signals added are as follows:
 
-![Figure 15-22 Debug of the UDP transmit and receive data](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p211_img1.png>){#fig-15-22 width=92%}
+    ![Figure 13-15 Debug of the UDP transmit and receive data](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p211_img1.png>){#fig-13-15 width=92%}
 
-After the Debug signals have been added, the current project is synthesized and the depth of the signals to be captured is set.
+2.  After the Debug signals have been added, the current project is synthesized and the depth of the signals to be captured is set.
 
-![Figure 15-23 Setting the depth of the Debug signals](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p211_img2.png>){#fig-15-23 width=92%}
+    ![Figure 13-16 Setting the depth of the Debug signals](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p211_img2.png>){#fig-13-16 width=92%}
 
-Check whether it has been written into the constraints file:
+3.  Check whether it has been written into the constraints file:
 
-![Figure 15-24 Debug information written into the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p211_img3.png>){#fig-15-24 width=92%}
+    ![Figure 13-17 Debug information written into the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p211_img3.png>){#fig-13-17 width=92%}
 
 []{#p212}
 
 The Debug signals are now added; the timing constraints can be added next.
 
-## 7. Adding Timing Constraints {#sec-xiii-7-timing-constraints}
+## 13.6 Adding Timing Constraints {#ch13-s6}
 
-After synthesis completes, open the timing constraints: click the "Edit Timing Constraints" button and Vivado opens the "Timing Constraints" view. Click the "+" button in this view to add a clock constraint, as shown in the figure below:
+1.  After synthesis completes, open the timing constraints: click the "Edit Timing Constraints" button and Vivado opens the "Timing Constraints" view. Click the "+" button in this view to add a clock constraint, as shown in the figure below:
 
-![Figure 15-25 Adding the primary clock timing constraint](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p212_img1.png>){#fig-15-25 width=92%}
+    ![Figure 13-18 Adding the primary clock timing constraint](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p212_img1.png>){#fig-13-18 width=92%}
 
-After clicking "+", fill in the information of the clock to be constrained in the "Create Clock" dialog that pops up, as shown in the figure below:
+2.  After clicking "+", fill in the information of the clock to be constrained in the "Create Clock" dialog that pops up, as shown in the figure below:
 
-![Figure 15-26 Constraining the primary clock](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p212_img2.png>){#fig-15-26 width=59%}
+    ![Figure 13-19 Constraining the primary clock](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p212_img2.png>){#fig-13-19 width=59%}
 
-After the primary clock has been constrained, the input RXC clock must be constrained in the same way as the primary clock. After clicking 2 in [Figure 15-26](#fig-15-26), the flow shown in Figure 15-27 appears:
+3.  After the primary clock has been constrained, the input RXC clock must be constrained in the same way as the primary clock. After clicking 2 in [Figure 13-19](#fig-13-19), the flow shown in [Figure 13-20](#fig-13-20) appears:
 
-[]{#p213}
+    []{#p213}
 
-![Figure 15-27 Constraining the Ethernet input RXC clock](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p213_img1.png>){#fig-15-27 width=59%}
+    ![Figure 13-20 Constraining the Ethernet input RXC clock](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p213_img1.png>){#fig-13-20 width=59%}
 
-\(1) After saving, check whether the clock constraints have been written into the constraints file, as shown in the figure below:
+4.  After saving, check whether the clock constraints have been written into the constraints file, as shown in the figure below:
 
-![Figure 15-28 Clock constraints written](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p213_img2.png>){#fig-15-28 width=92%}
+    ![Figure 13-21 Clock constraints written](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p213_img2.png>){#fig-13-21 width=92%}
 
 The constraints file shows that the current clock constraints have been written into it. The next step is to constrain the pins.
 
-## 8. Adding Pin Constraints {#sec-xiii-8-pin-constraints}
+## 13.7 Adding Pin Constraints {#ch13-s7}
 
 The steps above added the timing constraints, but the pins to be used have not been constrained yet, so the pin constraints are added next.
 
-\(1) After synthesis, open "Open Elaborated Design", as shown in the figure below:
+1.  After synthesis, open "Open Elaborated Design", as shown in the figure below:
 
-![Figure 15-29 Opening the pin constraints](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p213_img3.png>){#fig-15-29 width=34%}
+    ![Figure 13-22 Opening the pin constraints](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p213_img3.png>){#fig-13-22 width=34%}
 
-\(2) Pin constraints, as shown in the figure below:
+2.  Pin constraints, as shown in the figure below:
 
-[]{#p214}
+    []{#p214}
 
-![Figure 15-30 Constraining the Ethernet pins](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p214_img1.png>){#fig-15-30 width=92%}
+    ![Figure 13-23 Constraining the Ethernet pins](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p214_img1.png>){#fig-13-23 width=92%}
 
-\(3) After the pins have been assigned, save; after saving you can check whether the current pin constraints have been written into the constraints file, as shown in the figure below:
+3.  After the pins have been assigned, save; after saving you can check whether the current pin constraints have been written into the constraints file, as shown in the figure below:
 
-![Figure 15-31 Pin constraints written into the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p214_img2.png>){#fig-15-31 width=83%}
+    ![Figure 13-24 Pin constraints written into the constraints file](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p214_img2.png>){#fig-13-24 width=83%}
 
-## 9. On-board Verification {#sec-xiii-9-onboard}
+## 13.8 On-board Verification {#ch13-s8}
 
 After the whole FPGA project has been constrained, the Bit file can be generated for on-board verification. After the Bit file has been generated, check whether there are any timing errors; this design has no timing errors, as shown in the figure below:
 
 []{#p215}
 
-![Figure 15-32 Timing results](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p215_img1.png>){#fig-15-32 width=92%}
+![Figure 13-25 Timing results](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p215_img1.png>){#fig-13-25 width=92%}
 
-### 9.1 Hardware Connection and Changing the IP Address {#sec-xiii-9-1-hardware-ip}
+### 13.8.1 Hardware Connection and Changing the IP Address {#ch13-s8-1}
 
-**\(1) Hardware connection**
+#### Hardware connection {.unnumbered .unlisted}
 
 Connect one end of the network cable to the PL Ethernet port of the FPGA development board and the other end to the host PC. After connecting, power on the development board. The connection is shown in the figure below:
 
-![Figure 15-33 Development board connection](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p215_img2.jpg>){#fig-15-33 width=92%}
+![Figure 13-26 Development board connection](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p215_img2.jpg>){#fig-13-26 width=92%}
 
 After the FPGA has been powered on, you can check the speed negotiated between the RTL8211 PHY chip and the PC. Taking Windows 11 as an example, the check is done as follows:
 
-\(2) Type "Control Panel" in the Start menu and click it to open the Control Panel.
+1.  Type "Control Panel" in the Start menu and click it to open the Control Panel.
 
-[]{#p216}
+    []{#p216}
 
-![Figure 15-34 Finding the Control Panel](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p216_img1.jpg>){#fig-15-34 width=57%}
+    ![Figure 13-27 Finding the Control Panel](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p216_img1.jpg>){#fig-13-27 width=57%}
 
-\(3) Click "Network and Internet".
+2.  Click "Network and Internet".
 
-![Figure 15-35 Clicking Network](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p216_img2.png>){#fig-15-35 width=60%}
+    ![Figure 13-28 Clicking Network](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p216_img2.png>){#fig-13-28 width=60%}
 
-\(4) Click "Network and Sharing Center".
+3.  Click "Network and Sharing Center".
 
-![Figure 15-35 Clicking Network and Sharing Center](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p216_img3.png>){#fig-15-35-b width=78%}
+    ![Figure 13-29 Clicking Network and Sharing Center](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p216_img3.png>){#fig-13-29 width=78%}
 
-\(5) Click "Change adapter settings".
+4.  Click "Change adapter settings".
 
-[]{#p217}
+    []{#p217}
 
-![Figure 15-36 Clicking Change adapter settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p217_img1.png>){#fig-15-36 width=86%}
+    ![Figure 13-30 Clicking Change adapter settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p217_img1.png>){#fig-13-30 width=86%}
 
-\(6) Double-click the detected network adapter to open its options, as shown in the figure below:
+5.  Double-click the detected network adapter to open its options, as shown in the figure below:
 
-![Figure 15-37 Clicking Ethernet](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p217_img2.png>){#fig-15-37 width=79%}
+    ![Figure 13-31 Clicking Ethernet](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p217_img2.png>){#fig-13-31 width=79%}
 
-\(7) As shown in the red box in the figure below, the negotiated speed is 1 Gbps.
+6.  As shown in the red box in the figure below, the negotiated speed is 1 Gbps.
 
-![Figure 15-38 Ethernet negotiated speed](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p217_img3.png>){#fig-15-38 width=48%}
+    ![Figure 13-32 Ethernet negotiated speed](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p217_img3.png>){#fig-13-32 width=48%}
 
-\(8) Change the PC's IP address according to the IP address used in the design: the destination IP written in the code is 192.168.1.102, so the host PC's IP must be changed to 192.168.1.102. Click "Properties" in the figure below to change it.
+7.  Change the PC's IP address according to the IP address used in the design: the destination IP written in the code is 192.168.1.102, so the host PC's IP must be changed to 192.168.1.102. Click "Properties" in the figure below to change it.
 
-[]{#p218}
+    []{#p218}
 
-![Figure 15-39 Clicking Properties](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p218_img1.png>){#fig-15-39 width=44%}
+    ![Figure 13-33 Clicking Properties](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p218_img1.png>){#fig-13-33 width=44%}
 
-\(9) Double-click "Internet Protocol Version 4".
+8.  Double-click "Internet Protocol Version 4".
 
-![Figure 15-40 Double-clicking Internet Protocol Version 4](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p218_img2.png>){#fig-15-40 width=48%}
+    ![Figure 13-34 Double-clicking Internet Protocol Version 4](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p218_img2.png>){#fig-13-34 width=48%}
 
-\(10) Change the IP address; the subnet mask can stay at its default.
+9.  Change the IP address; the subnet mask can stay at its default.
 
-[]{#p219}
+    []{#p219}
 
-![Figure 15-41 Changing the IP](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p219_img1.png>){#fig-15-41 width=45%}
+    ![Figure 13-35 Changing the IP](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p219_img1.png>){#fig-13-35 width=45%}
 
-### 9.2 ICMP Verification {#sec-xiii-9-2-icmp}
+### 13.8.2 ICMP Verification {#ch13-s8-2}
 
-\(1) After the bit file has been downloaded, open "Start" and search for CMD to open the Control Panel (sic: this opens the Command Prompt), as shown in the figure below:
+1.  After the bit file has been downloaded, open "Start" and search for CMD to open the Control Panel (sic: this opens the Command Prompt), as shown in the figure below:
 
-![Figure 15-42 Searching for CMD](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p219_img2.png>){#fig-15-42 width=59%}
+    ![Figure 13-36 Searching for CMD](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p219_img2.png>){#fig-13-36 width=59%}
 
-\(2) Open CMD and run the ping command: enter the command "ping 192.168.1.10". If the information shown in the figure below is printed, the PC has pinged the development board successfully.
+2.  Open CMD and run the ping command: enter the command "ping 192.168.1.10". If the information shown in the figure below is printed, the PC has pinged the development board successfully.
 
-[]{#p220}
+    []{#p220}
 
-![Figure 15-43 Output of the ping command](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p220_img1.png>){#fig-15-43 width=88%}
+    ![Figure 13-37 Output of the ping command](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p220_img1.png>){#fig-13-37 width=88%}
 
-The figure above shows that the development board replies normally: the PC pinged the development board successfully.
+    The figure above shows that the development board replies normally: the PC pinged the development board successfully.
 
-\(3) In addition, before sending the pin (sic: ping) command you can open the ILA and observe whether the data received by the FPGA matches the ICMP protocol format. The data in the ILA is as follows:
+3.  In addition, before sending the pin (sic: ping) command you can open the ILA and observe whether the data received by the FPGA matches the ICMP protocol format. The data in the ILA is as follows:
 
-![Figure 15-44 ILA GMII receive data](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p220_img2.png>){#fig-15-44 width=92%}
+    ![Figure 13-38 ILA GMII receive data](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p220_img2.png>){#fig-13-38 width=92%}
 
-The figure above shows that when the PC runs the ping command, the FPGA development board receives a message that matches the MAC-layer receive data format; the part marked with a red box in [Figure 15-44](#fig-15-44) shows that this is an ICMP request message.
+    The figure above shows that when the PC runs the ping command, the FPGA development board receives a message that matches the MAC-layer receive data format; the part marked with a red box in [Figure 13-38](#fig-13-38) shows that this is an ICMP request message.
 
-![Figure 15-45 ILA GMII receive data (sic: the capture shows the GMII transmit data, gmii_txd)](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p220_img3.png>){#fig-15-45 width=92%}
+    ![Figure 13-39 ILA GMII receive data (sic: the capture shows the GMII transmit data, gmii_txd)](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p220_img3.png>){#fig-13-39 width=92%}
 
-The figure above shows that when the PC runs the ping command, after receiving the message the FPGA development board replies with a message that matches the MAC-layer transmit data format; the part marked with a red box in [Figure 15-45](#fig-15-45) shows that this is an ICMP reply message.
+    The figure above shows that when the PC runs the ping command, after receiving the message the FPGA development board replies with a message that matches the MAC-layer transmit data format; the part marked with a red box in [Figure 13-39](#fig-13-39) shows that this is an ICMP reply message.
 
 []{#p221}
 
-![Figure 15-46 Wireshark Ethernet capture window](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p221_img1.png>){#fig-15-46 width=92%}
+![Figure 13-40 Wireshark Ethernet capture window](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p221_img1.png>){#fig-13-40 width=92%}
 
 The figure above shows that packets sent over Ethernet by other applications have already been captured, but they are not packets sent by the development board. Now send the "ping 192.168.1.10" command again in the PC's Command Prompt window, and the data captured by Wireshark can be seen, as shown in the figure below.
 
-![Figure 15-46 Data captured in Wireshark](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p221_img2.png>){#fig-15-46-b width=92%}
+![Figure 13-41 Data captured in Wireshark](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p221_img2.png>){#fig-13-41 width=92%}
 
 In the figure above, row 23 is the ICMP request packet sent by the host PC, and row 24 is the ICMP reply packet returned by the development board. Click the packet returned by the development board to see the detailed data sent by the board, as shown in the figure below:
 
-![Figure 15-47 Detailed data captured by Wireshark](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p221_img3.png>){#fig-15-47 width=87%}
+![Figure 13-42 Detailed data captured by Wireshark](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p221_img3.png>){#fig-13-42 width=87%}
 
-The figure above shows that the protocol is ICMP, the source IP address (the development board's IP address) is 192.168.1.10 and the destination IP address (the PC's IP address) is 192.168.1.102 (sic: Figure 15-47 shows frame 23, the PC's request, with source 192.168.1.102 and destination 192.168.1.10). The lower red box in the figure above is the hexadecimal data sent by the development board (without the preamble, SFD and CRC value); the ICMP user data corresponds to the ASIC (sic: ASCII) characters "abcdefghijklmn opqrstuvwabcdefg hi".
+The figure above shows that the protocol is ICMP, the source IP address (the development board's IP address) is 192.168.1.10 and the destination IP address (the PC's IP address) is 192.168.1.102 (sic: [Figure 13-42](#fig-13-42) shows frame 23, the PC's request, with source 192.168.1.102 and destination 192.168.1.10). The lower red box in the figure above is the hexadecimal data sent by the development board (without the preamble, SFD and CRC value); the ICMP user data corresponds to the ASIC (sic: ASCII) characters "abcdefghijklmn opqrstuvwabcdefg hi".
 
 []{#p222}
 
-### 9.3 UDP Loopback Verification {#sec-xiii-9-3-udp-loopback}
+### 13.8.3 UDP Loopback Verification {#ch13-s8-3}
 
 Next, let us look at the UDP loopback test. Open the network debug assistant, select UDP as the protocol type, select the IP address of the local connection as the local host address (here 192.168.1.102), and enter 1234 as the local host port. When the settings are done, click the "Open" button. The settings window is shown in the figure below:
 
-![Figure 15-48 Network debug assistant settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p222_img1.png>){#fig-15-48 width=92%}
+![Figure 13-43 Network debug assistant settings](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p222_img1.png>){#fig-13-43 width=92%}
 
 After these settings, enter "HELLO RK-ZYNQ7100-F!" in the network debug assistant and send it as ASCII; the FPGA returns the same characters. The result is shown in the figure below:
 
-![Figure 15-49 Loopback result in the network assistant](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p222_img2.png>){#fig-15-49 width=92%}
+![Figure 13-44 Loopback result in the network assistant](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p222_img2.png>){#fig-13-44 width=92%}
 
 []{#p223}
 
 Next, capture the packets of the Ethernet port with Wireshark; the window is shown in the figure below:
 
-![Figure 15-50 Wireshark capture result](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p223_img1.png>){#fig-15-50 width=86%}
+![Figure 13-45 Wireshark capture result](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p223_img1.png>){#fig-13-45 width=86%}
 
 In the figure above, row 11 is the ARP request packet sent by the host PC, row 12 is the ARP reply packet returned by the development board, row 17 is the UDP packet sent by the host PC, and row 18 is the UDP packet returned by the development board. Double-click the packet returned by the development board to see the detailed data sent by the board, as shown in the figure below:
 
-![Figure 15-50 Detailed data captured by Wireshark](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p223_img2.png>){#fig-15-50-b width=92%}
+![Figure 13-46 Detailed data captured by Wireshark](<FPGA Development Guide based on RK-ZYNQ7100-F.assets/p223_img2.png>){#fig-13-46 width=92%}
 
 The figure above shows that the source IP address (the PC's IP address) is 192.168.1.102 and the destination IP address (the development board's IP address) is 192.168.1.10 (sic: these addresses belong to the PC's UDP packet, not to the packet returned by the board), and that both the source and destination port numbers are 1234. The UDP user data corresponds to the ASIC (sic: ASCII) characters "HELLO RK-ZYNQ7100-F!".
 
 []{#p224}
 
-# XIV. 10G Ethernet Loopback Test {#ch-xiv-10g-loopback}
+# Chapter 14. 10G Ethernet Loopback Test {#ch14}
 
 Here we ported the Ethernet protocol stack written by the GitHub expert alexforencich. Interested readers can refer to [GitHub - alexforencich/verilog-ethernet: Verilog Ethernet components for FPGA implementation](https://github.com/alexforencich/verilog-ethernet). For a detailed explanation of the code, see this blogger's follow-up videos on Bilibili: [Open-source FPGA implementation of a Gigabit/10-Gigabit UDP protocol stack (study notes) \_ Bilibili](https://www.bilibili.com/video/BV1jvDYYdE8n/?vd_source=530746d6e492485ddb387a55a90c98ba) (Bilibili, Chinese).
 
-## On-board Verification {#sec-xiv-onboard}
+## 14.1 On-board Verification {#ch14-s1}
 
 The author's setup uses a Thunderbolt dock connected to the computer through the Thunderbolt port. To use this setup, the reader's laptop must have a built-in Thunderbolt port and a Thunderbolt dock is needed; without a Thunderbolt port, the PCIe slot of a desktop host has to be used instead. The 10G network card used here is the Intel X520-DA.
 

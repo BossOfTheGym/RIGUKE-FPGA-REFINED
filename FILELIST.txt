@@ -1,5 +1,5 @@
-# FPGA-REFINED file list (path, bytes, sha256); section blocks; generated 2026-12-21
-# 1.RK-XCZU15EG block added 2026-12-21
+# FPGA-REFINED file list (path, bytes, sha256); section blocks; generated 2026-12-22
+# 1.RK-XCZU15EG block updated 2026-12-22
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p10_img1.png	92538	9be385353aadab5ba02c16e5098fd6921b22910d2a416f0e6f2f6cc701ae2ebf
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img1.png	86966	b13f396a30c6ede53ee7b1617976c46801a22f71dc6072f2db3fab3729b2f1bf
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p11_img2.png	48769	f0d70dc8f8d57b1a1c1ef56e9fb17f17dc73b26ab2eed97216851ddfc6cc7e2c
@@ -94,9 +94,10 @@
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img1.png	114827	09018427700b811829375402b8acefb300a1ddb186beece043dad03334259ab8
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img2.png	140439	dfc5f0b2b23bcf86e67eda5d60fd970c5efbe9343ad989fbe0c1a3ee46aaefaa
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.assets/p9_img3.png	104868	0ae46c44a508433a7d4ce1e5831abfdcc01e96dfa4ad1bfefb6d6e47e2165f42
-1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.md	40995	344676279b513c2291d8f6d34d2d1f50d47976373e880603592d28a53b13e0b5
+1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.md	41500	aa30ce8d430dce4e16fbbc854b2eb0140b23600365a931d9d507789e45fac464
 1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.orig.pdf	7170500	22f33be1db0156902f5da8117ab7c9cc1011999e088f81dad4dd9e2b592f7606
-1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.pdf	7478449	c4bd23aa37853da4e3faf1f4cb2ecbf4ccbca38ed2444c0443daa33a9b226c12
+1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.pageless.pdf	7415052	8eb112470e4ee3ce8cc2461b7bc987ba7b73b9843af27cbed1ca2356c8e707f9
+1.RK-XCZU15EG V1.0 Dev Board Materials/1_User Manual/RK-XCZU15EG-F V1.0 Development Board User Manual.pdf	7480394	33fa09063fbc034c9d572be9ce6cd872095c821aeee5de41978de0b054dbff16
 1.RK-XCZU15EG V1.0 Dev Board Materials/2_Hardware/1_Core Board/XCZU15EG_CORE V1.0 Core Board Length Matching Notes.orig.xls	47616	17b6d45d81d1d15445d1d7647632e5fb8321b6a4f94695eebb3d78e93fc150c5
 1.RK-XCZU15EG V1.0 Dev Board Materials/2_Hardware/1_Core Board/XCZU15EG_CORE V1.0 Core Board Length Matching Notes.xlsx	12879	dd8c23e38d67483e909200b53f856cfd3274fb45aa3b589dd0f742d7f0171968
 1.RK-XCZU15EG V1.0 Dev Board Materials/2_Hardware/1_Core Board/XCZU15EG_CORE V1.0 Dimension Drawing.DWG	929923	617fe241f46189e501af8c4c4ea0b1187cc0e14154d416a29d99cc3f7088616e
@@ -356,9 +357,10 @@
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.assets/p99_img2.png	43292	e001e3d6e82c1baba99b7b21dc3913fe4603b26d32eda3753decc7b40fcabe29
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.assets/p9_img1.png	28567	3936e3e6f37b5f6cd57049dd171b198c32b4d1c6a0495fd22c77a4de5c294446
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.assets/p9_img2.png	36167	f59872577b6544cd1bb4c7c9c898cec8d70e65de98e03fdcba599ac40b12be96
-1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.md	101744	1cbcaaa2fe1ef3ebeb603df75436713766bdb04777c38337cd10d8b0ed4fc7ae
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.md	102780	fa5cc5fcd3d7c828b65d02d3ea0811ac49fcebc3b0802bbab2fd742bde10b040
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.orig.pdf	7503580	d38ac3eab46969484f1dff70da85d534632208acee05e4412c040aa6e28ebbaa
-1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.pdf	6961301	dc37a64ef29f84bf49050bd51a0d2b0b12fc34f6a085f3dc2ebee8b37b1d45d7
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.pageless.pdf	6852267	f31318a62c2e43c5131f143f0064addb707070fd59a861fc7c846536efc1c2b8
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_FPGA.pdf	6951807	6e19a001b96992dd35f10e3502ddcbaa23d9c6a6477ef3971597eadb7cf42bcd
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.assets/p100_img1.png	58930	753313680adc21e822acada08ac69d32ab010a34f678152538ddad6fbc8cf544
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.assets/p100_img2.png	42628	6bd5062d91c8bfcfb06ac65ac0b9418a3548a3d52071a6329d894bfbfc718667
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.assets/p101_img1.png	65870	34db31a1282621425f8cc4cbe92cf8346559bc1c6b8543f091726ac378270980
@@ -729,9 +731,10 @@
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.assets/p9_img1.png	48446	9467a3b86a535b6e2c9bacb3e4c6a853e420995bd1e6b3ae0bc1c967d6a930ec
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.assets/p9_img2.png	24518	5e22d652c3c91af2434eddcf95c4f437302106f730ef85b178614c2834bd81ae
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.assets/p9_img3.png	30511	9641eeb7ae55fe851a51b0f543d6f37170d802aa29035ef9ede3b4e84d16025f
-1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.md	106633	82f189b561c24ac09a36bc5d0981b2ed9e40e73ca030c77f6b19626bd5d43b34
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.md	111527	bcd00785fde84118d1075e3228cc8764297fdad6f1412198b20b2dca1c71e198
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.orig.pdf	16874293	3efb0c1e63bf9f3bcd28991a92755ed2b2badfcb6df4da838c4e2c8c2fa62a4f
-1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.pdf	16012365	46cfa8c4da769269ee8ff96540534c723bf217ed158488be8a6ee26655f24e49
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.pageless.pdf	15855454	c9aa5f64061de0802f4e1ea7863e373651ec1402dd0b78aacd7ee2e78c02be8d
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Linux.pdf	16014745	8739706cd502cdc958b168d7723806299e98bd0b31ddf822e8c89a168268b55b
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.assets/p100_img1.png	27158	9753277ca571fd2125c503e548b5ccd0b2ffe332ba0c38a1752b793e3735ee65
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.assets/p100_img2.png	8664	3ce678b3a4bbf2611b067a57bef66c3aaf4e11f01b7ce1da5f30a49021091bfb
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.assets/p100_img3.png	4156	3205d1bcdbf413d880fceb0b2061b06b7b65548331c1d6b008f619b6ffd50018
@@ -1231,9 +1234,10 @@
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.assets/p99_img1.png	120293	ff8b6fa62b433e49588d5b1414005605deebb823e9eb5288f5ca127dae9cf4b6
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.assets/p99_img2.png	61785	51e957c7852cbbc45d284ef8f9117d6aeca5bdc1f5e99558596a0d858d7e7c98
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.assets/p9_img1.png	9045	471db3608b99a36d9157928132da67acc2d433da3f2c3df739dd56ce334a741b
-1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.md	152696	5e83c963b9ba6c135ef71b086d1a56a0246248f0a4935d7f21d88307d5476c34
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.md	155903	97d7d1cf39da99ef60b9665880bb1de4ba350f585ecf4668d089dee7d6fa962d
 1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.orig.pdf	17521046	42feb6faa21fd6d5e69265b240b040861c783615e34c79759031a893f14294ce
-1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.pdf	17401731	1fb9941f56a801dbee87168b2db9a9c105fff4f12ef7e8f879b6f21d30608115
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.pageless.pdf	17158320	29529199efb2e3b8f3837b7e38fd6cc09279d043a3668656756bed2d0f2420ae
+1.RK-XCZU15EG V1.0 Dev Board Materials/4_Documentation & Tutorials/RK_15EG_Vitis.pdf	17377230	49f95edf7050bb600f76b288fffc6eabab5f25e4b4c468f0b68c6372f17914b7
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/AD9523-1 Configuration 1.zip	17475847	fe529cd351da8ba020839f22cc0a9d9f520b178533f94fc9b60a55fe2ef47578
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/AD9523-1 Configuration 1.zip.NOTES.md	508	3f5b7747d8224d79828d3f059415c5029546fcb763cfdb9ddd7b22fb81a938fe
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/PLL Factory Default Configuration/BOOT.BIN	30095836	046c026f0a7c2fc234d62d4d6b0209c8cb7c5704085975bfc2f22a7bdfb32d70
@@ -1290,9 +1294,10 @@
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.assets/p9_img1.png	32830	e0a115f0aa4dbef0ddde9ce41ec3e4dd57c10972266f9fd70624ba6736a0a0b3
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.assets/p9_img2.png	15393	097df7704d3a60b77b607e68b966f67b1db4db540407e2610ed4c0ca4ba32e16
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.assets/p9_img3.png	17448	7ea061a0e7a9be61ad8abb80bf364a2d1f39f9e6e636c22e9faf5d24a7a1e537
-1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.md	15305	bcb48156d8744cb7075822f49f9d41e4a9264c85a160f247dff842ff4c87671c
+1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.md	15651	7f27450e809748c58e60aa5f7cec4e32af2727755b64328eae085315571cf8a0
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.orig.pdf	3211408	4c059e796cdaaeb7916f98a2ac862e2993a661434d45320d1eff13603902fb6c
-1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.pdf	3147423	2643896769baa3f0e95ab9f3044f044ffee50203d721fa75796f786cbe8a4ba0
+1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.pageless.pdf	3135101	aae9db35a2c7e5dfb1a883152bce9585a4ccc2ef4617be19a462dac154d81b32
+1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/RK-XCZU15EG Development Board PLL Configuration.pdf	3151791	065191c24a4c34abf42645695bc036850a84411ae251469d5fa8c3de243890f2
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/linux/linux-ad9523-1-v2020.2.delta.zip	63552	78d783bf67e80fad3134994f7a359defe566a9d23cb54934de66fa89b1463528
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/linux/linux-ad9523-1-v2020.2.delta.zip.NOTES.md	564	4b89c6997698a6011024fcffcf43c3eb66ab4a718eed26ffef9dc4811d9f2ddf
 1.RK-XCZU15EG V1.0 Dev Board Materials/5_Factory Image/PLL/linux/system-user.dtsi	5904	75c4c9c73101ace065e07c35f31ca8e5aa2c3c847d5f89f9f571089b1ee298d0
@@ -1326,7 +1331,8 @@
 1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/linux/rk-fmc-ad9361.bsp	6050150	4fea16888b223fffe423e282e754652f26feae87da88021f33a727e555cdca87
 1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/linux/system-user.dtsi	4614	e2c5dad8d857e1453d937d67a9a582e7c2ef17b5b43fe07725c2ed68f92d33b1
 1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/rk-fmc-ad9361 User Guide.orig.pdf	565841	da8fd970357a52e712ae8b565ad0ad2a44b6486798f7073df47c5e6fc7475b01
-1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/rk-fmc-ad9361 User Guide.pdf	476376	83c28ea78d5658d7167a8cfb56413fc2d64178a750fe310d1801365b71e62a4c
+1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/rk-fmc-ad9361 User Guide.pageless.pdf	468454	d9a94ecffba17bf3b845cdf4c2d44daf2afadaa5c834b2be10a12088bfc53498
+1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/rk-fmc-ad9361 User Guide.pdf	477331	30dbd2b2ab95102dd7d973867b4a3efe47b5432d99bbbaba7832af41ddd3224a
 1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/rk-fmc-ad9361.img.DOWNLOAD.md	766	ebf9ad829b85594ebbad4b59aa5b08195ad57061985b421636375a8122b5e092
 1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/sdrsharp-x86-noskin.zip	2963378	aa95cb10046893f1d611cb2e7d012d2d3a7446b9603d0cc45ccff3a474c97c69
 1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361/vivado/hdl-main.zip	10025077	f959c4e956712f718319f89015c8a0edd35e844eb55ad98f51ee66a86253d73f
@@ -1334,10 +1340,11 @@
 1.RK-XCZU15EG V1.0 Dev Board Materials/7_FMC Daughter Cards & Modules/rk-fmc-ad9361.NOTES.md	1424	824ee7bacbcafb372d28a54ecbf97f3c646bc7e7238877bdcc682cad0d41ea96
 1.RK-XCZU15EG V1.0 Dev Board Materials/About Development Environment Setup.txt	155	c89e9227d499bdfc391035973d4f118cfb1d82d9789dbe8a2ebbe96a278cc54f
 1.RK-XCZU15EG V1.0 Dev Board Materials/REFINED_NOTES.md	6276	1f07572397865650798b5442957647df7197338e3dc6652a0db1e7e6afb619e6
-1.RK-XCZU15EG V1.0 Dev Board Materials/RK-XCZU15EG-F V1.0 Development Board - Read Before Purchase.md	3423	4f5f5a039dec480cff04b6ae37a32027f31faab0ca7a8c1f8b3ca2c05af4b45b
+1.RK-XCZU15EG V1.0 Dev Board Materials/RK-XCZU15EG-F V1.0 Development Board - Read Before Purchase.md	3437	4ab4c3a62226166b7098609e6e0d8de18fd7ed729e5c740c4e8665cd431deeee
 1.RK-XCZU15EG V1.0 Dev Board Materials/RK-XCZU15EG-F V1.0 Development Board - Read Before Purchase.orig.pdf	93409	78b587b53ed852e6962d0599e4df3d670693a127ce427dd88cce0e9552ead186
-1.RK-XCZU15EG V1.0 Dev Board Materials/RK-XCZU15EG-F V1.0 Development Board - Read Before Purchase.pdf	28006	c55b5dbf307e9de77d44cbf24303992bdd894eaa3d7a89410299cd916b7b0030
-# 6.RK-ZYNQ7020-F block added 2026-12-18
+1.RK-XCZU15EG V1.0 Dev Board Materials/RK-XCZU15EG-F V1.0 Development Board - Read Before Purchase.pageless.pdf	29328	7f56e43d40d905bcbb2e7b9da4c8df0fea897dde80c4d4463cd7e7902aa026e8
+1.RK-XCZU15EG V1.0 Dev Board Materials/RK-XCZU15EG-F V1.0 Development Board - Read Before Purchase.pdf	29489	00102327f4dcd10c6806de39ec6e6e355470b60445476d44549e9107386929ea
+# 6.RK-ZYNQ7020-F block updated 2026-12-22
 6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p10_img1.png	226016	29ccc98724bd646d4c7e2db43c9e731c81e605a06fe58ccec507fec7b853fe17
 6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p11_img1.png	402273	8da5ef6d15ce733dd0de88272c5823bcb4ee9832b8b42e5fa1d107b90d288bdb
 6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p12_img1.png	174378	8373b7b09667fd883e3d36c288ee6371388fcfe1c2de2a5c4d2de63facab3276
@@ -1401,16 +1408,18 @@
 6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p8_img1.png	325288	f82326df9a76531d6ddcc2aeda4a001ab3719da6dc3b5be21693d0261e06bae2
 6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p9_img1.png	248129	a383a5540411d5c93cca689dc2479ae08f5852b25b618a34a26339aec2a43697
 6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p9_img2.png	123869	d0ae106cb12b4dbaee055cfbd827b7c9465b04c8af125710e61be364dd21b29d
-6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.md	23844	f7abc379b7a411e532d97075d4938743cdff804d65711f38cdef24dce17e1ced
+6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.md	24401	c50a733561ba62fd89f5e217559f87da7232495a9aa5073d10a5511c0599cf95
 6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.orig.pdf	5953379	9661e73970793b72265beb075b205a281de1c92974c9eab445e6c003376905a8
-6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.pdf	5917498	57bd1c72ebfecc284667f7f7e268b660b20c32fbf7bb34f64c5187c82946803b
+6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.pageless.pdf	5876768	8e027958f64bb572529bbe840887eae41cbb72bad1ee2bade1c11030d57ed446
+6.RK-ZYNQ7020-F Dev Board Materials/1_User Manual/RK-ZYNQ7020-F V1.0 Development Board User Manual.pdf	5919552	c4bf23ef08b16bc91fff7dc47176ed39d21a571a132e2a56642b4a3f126c29a7
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.assets/p1_img1.png	60068	263e475c8ecda147c84854d9bb690d00748d4ddb49d7b15338f25c50db5947e7
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.assets/p1_img2.png	45978	eb36c1aa81c150cea83d1517a0b8b0bdaee1f2a6c8305ab6d8cb34b74a9da98c
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.assets/p2_img1.png	69226	e8671c54ccb5f300a8b371abbeeaabe1cb58367fcd3680a9be739462374c2e3d
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.assets/p2_img2.png	61127	1e9f635276f4dffed75755d89835ebace848d94073c698def0604960ed3dc706
-6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.md	679	1c8bf6cabf56ed02ee7a073537adcae5249e78c1cfc67b802c6c3c7830326cbb
+6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.md	668	2623c7558989a19fc341f7656eb6137821d5ad679672cbad65efe02af973d9b6
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.orig.pdf	308498	567162af8daecd11448440e359d40a5e96a1ff694c302850fa5e447109d909d0
-6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.pdf	293489	f5215171492d9df31b5a07dbde95fb9703fb05e22e122feb99bd163c9bd5fe96
+6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.pageless.pdf	285215	5df3c5066f7e9aa89ea4304841a9ec4061ce88ce6861a0779c8521c487fa1d8e
+6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.0-V1.1 Change Log.pdf	286388	1f2adfef08b94215291bfe363eb64f5f57c67f403b84d19a015bf41b80265425
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.1 Reference Designators & Dimensions.pdf	1961370	ed6638ac0f669d84ffc475e15d4a913df8984465dead7cb3fb5e03cf838636a3
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.1 Schematic.orig.pdf	2371025	6dd864e08b86b06cd1f01c7ea74f71641fb6b82c691318e02629b6c5f05ee280
 6.RK-ZYNQ7020-F Dev Board Materials/2_Hardware/1_hardware/V1.1/ZYNQ7020-F V1.1 Schematic.pdf	2217156	68a16117423130fbee73bb0ff07865aaf820a9e04cd79aef30baccba1cce6535
@@ -1860,9 +1869,10 @@
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.assets/p99_img4.png	31585	bace29a3852e29b5272ce30ec31d4089f94c4678cc024faffbd49d85620e1238
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.assets/p99_img5.png	11914	3502e5ef1d1ebb0ad392b4013dae3562a4a9992be3dd5f8dca611d4d38e9e195
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.assets/p9_img1.png	55109	190230e6f5d07c43896656722b0ad8b54ced4781d80522009792b35fa52e72a7
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.md	314146	dc40d768b58678aedd708e2982ca5763cd6f369853688a7ca854b880685fc60a
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.md	324871	3a9233c153169c69e8da689224996fabe49e4e4fdb12da69fafe786ae4a42a27
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.orig.pdf	15065045	25cbeb04b388f7f6a43a11cb5e7a32163fb8e8129d920849a4c806ba90585f81
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.pdf	13274513	b4e3e89d5e6767175b73569a40be552467fccf600ed1c36319ecbd14de5f4d8d
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.pageless.pdf	13031947	aadea079b2b4e1cb09822281de8d4bce719046a01ad7292d7d0609f4e17137a3
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_FPGA.pdf	13306696	7491e54f1fd4c36a5bcf351077c302f15cf8e3e51f306d31868a0fb4d5dc045d
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.assets/p100_img1.jpg	28694	e38767ca7015331e1d6c5cf22acf71adf80f0be2b0e7971af97a83f8f73b28f8
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.assets/p100_img2.png	172202	6a7e554650fd7837d64fc3df2aa0c0cf9458120d9c650d77666a50d54c88f904
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.assets/p101_img1.png	187354	10cc02687eec16eb604daf54ae3476f80caf78e662681b2c7195beda968875cd
@@ -2161,9 +2171,10 @@
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.assets/p99_img5.png	53646	94bd5f2cfddd9d2ca0a0e21f4286a9ad949c3e803e97f70a9710c0f904e83380
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.assets/p9_img1.png	23188	c603029289ad86988029bbbcc161a3bc43615722856d73bd0b1d1b6266f3644d
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.assets/p9_img2.png	17047	402b9bfdba1fe9ba6192166737bee5794c64d587fc9531dd7319d8c1b3e64873
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.md	150158	59e74e53883e6ac6be0108ade2487b23c2101ff84d94d09bff9cea1471f96506
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.md	152308	088fc621d9a87c483c00425288d2da309718adad58150ba87db47247683f3589
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.orig.pdf	19010022	3d300e0785a6bec0cd31bfc25797ffca8c238cc3fb10708be77f7fafd2b489c2
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.pdf	18788669	ab376031c32ec9c8cff0a3189d373dc18195f29fed55f2ad7ea6ef004935621e
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.pageless.pdf	18696016	1d38b6c93ac28887713f7778ad74490ad68dce1107524fdbddb93fc98dcb00d6
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Linux.pdf	18871960	ee0212395e62547214bbf8d773d49aecae1d3141fbbf0dcbf89bdfd2bec160d0
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.assets/p100_img1.png	20329	856e16d84092fe4e60f7c5cc94f4f871541d639ef18ae1d30267d6e7668fdcc4
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.assets/p100_img2.png	17989	8f71cf3d4f5ff5d29a0b3c5fd152dec644d0dc343c01777b63d58bd7b7b44add
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.assets/p102_img1.png	3514	6df88e29bb706fd20abda4d97aa48b7b49d1a21d8db8392520baf54a506095dc
@@ -2799,9 +2810,10 @@
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.assets/p98_img1.png	13160	836c338731581a040b06bd1aa6db1933fd18a20e90d973597d96ce8f1b048e12
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.assets/p99_img1.png	12793	776e652979c83e2c909f7c4b89289795ce5e367582fe8b9438b40d91d137e2bb
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.assets/p99_img2.png	168202	90fab26b0675053a439848d6ff978e0f0e302c9ed79d81ecf5c324eabb2bb244
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.md	486235	9028b6936e3eab4ffc3f5c5a2be8a3464f41b86a64b3327c367a83f62d4a4ac5
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.md	492702	c9adc1a802a9a71f0e643b877a53be8a5ba74752764b9c2d9e13d788bf29877c
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.orig.pdf	23323188	13735b5b6f5c80055491354fe94f8b15fbb5ed6a216db96b0895714ee03e5c2b
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.pdf	22850308	4a3d09cb8b653e0f12b992ad641019bd3d7bbeab6cd795c91f18a1957374275c
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.pageless.pdf	22524729	f12202913191811fa5a328223b545e2da9bebdae04a9d75de049cdda56579347
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/RK_7020_Vitis.pdf	22974551	e2aa6e9db1601e12a31f8090ed8d3dcd0e7c885d046813a1f00d85c9bd07934e
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img1.png	37835	da6fa1172fb80548084bb61727521e9af4ad389baeeefb5f2e9e97e14e645019
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img2.png	26532	60a09a8fc6558fae266060aeb9c6ab8ffbbab3b7a82a13656c2ece8062f88e38
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p11_img1.png	18493	6aea9c0f0df4bdd3e9c769f1204b1bb74b463c7ed422403d642dba84e58834f5
@@ -2863,9 +2875,10 @@
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img1.png	157778	119f3036e285322aef0bb19c926336c56ac6e19cb92c0cae8cfe761a0d81ab88
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img2.png	70390	bf4b935f5fb7bf2d9bcf233640c1ed21f973fc641d9089e2b9a0693d26acc565
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p9_img1.png	15023	49fcf373eebe272f7bccdd63dc099e493694c8671e2fb9c826b1f4d6790cd1c1
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.md	17128	8a0872e61523540f113e4093562b80d6181dfbe88ccbf5678f8df94a013399d3
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.md	17825	8a1ca84bef7511f70c66decb4ec671869250b2947bb843dd14df2449589671b0
 6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.orig.pdf	2797039	4396a88acd99c9c7e0fdfdedb25527c492e573a18f52b857e32f9f3ab7bd1f06
-6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.pdf	2856571	c56bf298a720b4db13dae0b963abeb5aec31ac5ea6f2d336971e3b87e48557ed
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.pageless.pdf	2853260	39eded2509cd31adb1be88d66680ff78243dc9b90775839d9e5022ffbcd03ff5
+6.RK-ZYNQ7020-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.pdf	2881420	6036d0b9eda36764048f613cd7571cd5a59ad2e3b1d450bec5425bc7a4e3addf
 6.RK-ZYNQ7020-F Dev Board Materials/5_Factory Image/factory/image_7020.img.DOWNLOAD.md	1582	09d6130a6e96f89024770b23579e18f1d1be68ed619bcf4a9381a13a2ac88676
 6.RK-ZYNQ7020-F Dev Board Materials/5_Factory Image/factory/linux/image_7020.bsp	3704105	e9674eb27a4c6643d08820be9a3d26d5e709c7756b4379fbb031f6e81df471b9
 6.RK-ZYNQ7020-F Dev Board Materials/5_Factory Image/factory/linux/linux-xlnx-xlnx_rebase_v6.1_LTS_2023.1.zip.DEDUPE.md	266	5c0b58d5b65676b4abddcb12db08a4dcab6c1def132612ae0d2c76dbb3425a74
@@ -2901,7 +2914,7 @@
 6.RK-ZYNQ7020-F Dev Board Materials/8.Community Contributions/zynq Camera Design based on ov5640(mipi) Image Capture/mipi_vdma_hdmi_take_photo1920x1080.zip.NOTES.md	987	c71343399e0f3c211858c1f37d4c297cc9e70bebc00a53bcc5ba29cc183961ad
 6.RK-ZYNQ7020-F Dev Board Materials/About Development Environment Setup.txt	130	f4b9ffdd83adae394ceb861ec79f33770aa972f90b7f1217fde8f730720d37d2
 6.RK-ZYNQ7020-F Dev Board Materials/REFINED_NOTES.md	4338	7f98c6971ac62e5a197ee9e481c95be5ef9a7524ec4ffe6038a9c3829cc748ab
-# 7.RK-XCZU19EG-F block added 2026-12-19
+# 7.RK-XCZU19EG-F block updated 2026-12-22
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p10_img1.png	33521	002ea7d30add2db08d56d30ed4844816e2d6d27cb8558807ec735f30e14c0740
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p10_img2.jpg	98610	54f378450dabf1f9ba97d225dffe33e53c641551f9d0d1c457eedb8e08a2c492
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p10_img3.png	21321	4f273512a0a88b458b7a0dcf1ded026eab7e29bbf43c4ad79bd8767fdc64aa60
@@ -2936,9 +2949,10 @@
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p8_img3.png	22104	b731bf643ff61a370177711512636af163a92ed80cdb5d70c366b6b818f43781
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p9_img1.jpg	105806	f99b66eb7bf00445f5237acc1e1b4a5c7975a29d1eaaacac9799422c26c79106
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.assets/p9_img2.png	10242	63353849837819f55c00495bdb857d338c3283d134778693e14d6b575b4b7edd
-7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.md	10388	02ad2c9f0ff5d229e7eee3d7a58762c1fd1eb4471b5e7736b0e2e1f2a444b9e3
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.md	10736	1c942f90a380fd1c2ad7bfe47d4f5ba63df176ef8716d228e772f854c8265384
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.orig.pdf	2910565	d1cacccf812d350abdaf35af54e575b797cef070e474ca780f7def0c96b4340f
-7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.pdf	2797592	1efc64760702eab7370c3aa22f01e03e0c82402361368e22e5178dbe610eed1b
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.pageless.pdf	2787995	00d17d825d8503a2cfbcc3a171be21821c3024971dfc79bfcb98e022bdbdc215
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board Quick Start.pdf	2801318	1c999ec7f5dde900102b89551e279cfd521420bd71be340cef9059a6c2ed424e
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p10_img1.png	74290	3827ffdd0eec8f7ea8798d0c02b5816e24ca847482b3fde00740921ad7725997
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p11_img1.png	206730	170a31c0f8f3cb6fe37dcca7cbb7c66072affe769747f0a939015bb55e65f61e
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p14_img1.png	19016	7e2c9e54b8f1de5444e64c11f2a0d9dd6acc7fce859732fad68e526ed970566c
@@ -2964,9 +2978,10 @@
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p9_img1.png	92115	a3805290e615ac7c551f885e3fb26b4dfd6eafa8b23f3ddd1de538440c263d3a
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p9_img2.png	58643	f0b9b513949be1515660e661573dea4a71ab6179fe0a6a2f6fcbcb49e10c8f6d
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.assets/p9_img3.png	6051	1550b17211bb4f44459e5f4e19419f47f317496a061b37dbb590e5a02f76c127
-7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.md	16431	e9fec1011c903155cff249d3045da7904017f4fd17440e6605cff73751a13b73
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.md	16533	de8bd30ee0e8d000b739acb12fa6084e56ece4b3686eb2257a13fe7ae7cf40c9
 7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.orig.pdf	3250576	15222d9683958174a4e866d3e0e61ed93b36c68d8eccf27ec4b82e5531a363ea
-7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.pdf	3125424	5a6cbf94db2e99c1a738ba1c99ab1e3b7b519499b42c847ec944630f530f3d00
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.pageless.pdf	3093536	04b7723ae1b7c8313a14957aa4e153646826117761f777f8e41645563106cdfe
+7.RK-XCZU19EG-F Dev Board Materials/1_User Manual/RK-XCZU19EG-F Development Board User Manual.pdf	3121535	7c7476779aa5bef7e1f605612fe7e3b9df5195d221bb92140bc0b8105afada5f
 7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Core Board Length Matching Notes.orig.xls	51200	e84af902ba8830c9196a5d990a387f03e67837831bb905b91cd9fbef289cdb42
 7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Core Board Length Matching Notes.xlsx	16711	726ed0703a7b5921582c4b7ca4684e8930423d77c5e03a00362b1229e05e49ba
 7.RK-XCZU19EG-F Dev Board Materials/2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Dimensions & Reference Designators.pdf	960495	77e768f28219028a35553100b87ce6ff4e021ff86aff1390dd6d77253a7824b0
@@ -3003,7 +3018,7 @@
 7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/vivado/fmc1-ad9361.zip	2603844	841d64e93b33cbf9ad38fd0d22574413e158d058bc60ff8493dc76674d572d66
 7.RK-XCZU19EG-F Dev Board Materials/6_FMC Daughter Cards & Modules/FMCOMMS3 AD9361/vivado/fmc2-ad9361.zip	2599884	ba2f56c7a75b3c50076efca5d546c8bf2fe3cd09bd921f7fee91882e996912dd
 7.RK-XCZU19EG-F Dev Board Materials/REFINED_NOTES.md	3778	15b67f0b0c88b7858d6d804951001300ad5513c72a8e6f39d109e80b1573154f
-# 8.RK-ZYNQ7100-F block added 2026-12-17
+# 8.RK-ZYNQ7100-F block updated 2026-12-22
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p10_img1.jpg	163480	3a4e6fb16439ebc96c2dde507e3bd9e8bacf716d7bbba32a2535905295eaeb7d
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p10_img2.jpg	118264	1d6eb1dbf32e142fc4d710272b79f9f19d4d1bfc43f69680db65214c91de562a
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p11_img1.jpg	63427	58ba8861056942c9bc30f736a4d8a93e7a28d3b438e54bb02a02895939f63965
@@ -3019,9 +3034,10 @@
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p8_img2.png	77726	7b9ad4765a43cb1a19f5869b2f0447752eeb2674c45fa7c4bfc99ae84cde958c
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p9_img1.png	131266	32f3e81d945ced85fd247d41ccf473a34718e8774cb621b1975ba25da07773fa
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.assets/p9_img2.jpg	285706	68d77996a9140be37164b3f4b86b840eb89c142fce1590a2a69b7584d9444b2e
-8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.md	7434	52fd75057e21567b8a9dcc007511daea0b1ee40b41347b5dd911f12d3ee46f77
+8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.md	7578	a9b523e648b4973b203106905bedb08185e285e283eb4c575746b74ca0ffe99d
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.orig.pdf	1893466	85add65f41cfcfa3082b90e40ef3c0351dfd8d0c985c8b512af9fe45e897b09c
-8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.pdf	1923531	c401720031c6f6587a7b065ea61785554a7c164526c49b77800ceb98b2ab55bd
+8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.pageless.pdf	1922907	0bd449b823ede83a116a791836a9be09a6ee21b56c49d4a7c9b03566b10922a0
+8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.pdf	1928113	d4c43c281c8342313b58c644bdfabba94ccb969630d1c034650fb9689724bbc8
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board Quick Start.pdf.NOTE.md	460	a1ec0c05fa36e9b93e8567ffb9e76a0f25cc68347574599df2e889952d862aff
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.assets/p10_img1.png	195855	fb8e321ce9d93a2ea21a91f9d4458d64257a2a690cbfdd36425200bd1243ce01
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.assets/p10_img2.png	391559	8333c50a69e1b4ae9bedcc9d94533598b7709caaa07a8f1a1815620476429617
@@ -3052,9 +3068,10 @@
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.assets/p8_img1.png	101787	37ce68cf74e16b0e508382b38f6bdd8ab514ca537239e83b18f4e0f0a32f2ded
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.assets/p8_img2.png	33775	d1e20437fb4f43de6c0cd3cf57c3d96ab3e62e96af6a8be7e6ceeff72e0c5ae6
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.assets/p9_img1.png	221260	c551ea6cb73c8639f151731d4dd17ed90febe468041131fa5b70894d404b6b9d
-8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.md	14681	37005e18179bd751c082a9f6d66c92818ef990b96cb8aedefa2c8b51612e1b47
+8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.md	14734	7ce0e1ddfeb5493e11241cc52d4f70527f52711a3b6b4e94b16fe7a07d2c977f
 8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.orig.pdf	3600056	c2dffecd3d805dc252577154794194357fb6c4dac52dd891ef1923919faf6e6f
-8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.pdf	3481150	4dc17db69df9cb45717f11f2197d4f34d7234fd90bc9b481412383df025937fc
+8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.pageless.pdf	3453645	736bdd2923aa284d552324751912a6651321e0c3ebc21467be0222206f56ab0a
+8.RK-ZYNQ7100-F Dev Board Materials/1_User Manual/RK-ZYNQ7100-F V1.0 Development Board User Manual.pdf	3479605	955797e3911b2f140c4ed690781e931580f064e22ffae090cc294c4167c164ad
 8.RK-ZYNQ7100-F Dev Board Materials/2_Hardware/1_hardware/ZYNQ7100-F V1.0 Dimension Drawing.DWG	1008568	b0d1c9516864bb8bcec8264eaddb1e7f6a185aa067217f5558a730ac95cb1090
 8.RK-ZYNQ7100-F Dev Board Materials/2_Hardware/1_hardware/ZYNQ7100-F V1.0 Dimension Drawing.DWG.NOTE.md	712	476d07a229f485a347dc64ce16ee8f7688cc4e7db01cadef04a6f39e0f476b1a
 8.RK-ZYNQ7100-F Dev Board Materials/2_Hardware/1_hardware/ZYNQ7100-F V1.0 Dimension Drawing.en.dxf	12132260	b9990a0db09837de8afaa957900d4661a85e21807e9216fe5cd758a519683662
@@ -3416,9 +3433,10 @@
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.assets/p99_img1.png	78649	1c4d14f6e038ec4e36970a94b7c084a1dd4af44f3ce3eae39eba71a399dfa9a4
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.assets/p9_img1.png	295880	89b31bc5cf3552c9d44f8b6935c44e5990b55e0482c0af05123a7fc35e584f54
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.assets/p9_img2.png	30413	d270acc33877a8d5a9fafd10961a42c71c5b1c924c47786b7f1cdc371ddfbde8
-8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.md	383606	ca07ac6a7ecedc3e1f159965688d09dd4dc1f1bfc50dafb35da314b643790c9c
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.md	384659	b8e663e7b7b69f1896c641fc5f7e44141fea145dd45c8af44f194e649e191f28
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.orig.pdf	16490419	5f43f4f7fbf5580b0b8c4a2a2c44c0d201c035ba19f135c4afd3dff232907c35
-8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.pdf	11748004	6906740d08cc8f3c8da7042a3e1fb279418f5eed8c935e99e138937551f6c027
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.pageless.pdf	11568820	a527399d126ddcde6be8bad0cec7a9137baf283d8d84eda5d9ae0bd7536f644d
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/FPGA Development Guide based on RK-ZYNQ7100-F.pdf	11813006	194658dc179194f5d70ab46b41fc2638aa0fe4928110f4db586aa1d4d6c904c5
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.assets/p100_img1.png	18338	2ab0188fe4f58b39a0fef96ad61fee0916b50d712209aa40a83b38dec243f9af
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.assets/p102_img1.png	30470	4c2baaa5c016e2ab1b19eecc5f70ee308735d0e7036f2bc8d08aa2625d1aa625
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.assets/p103_img1.png	29136	70977fef4395810a6b0a4e38c8634d1936e22aa07513a2696e596d8fab46f7d4
@@ -4000,9 +4018,10 @@
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.assets/p98_img2.png	20519	219d9482563f472167edb44138cfd854b34f195bb6ad3668aa7a909e75948df8
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.assets/p9_img1.png	42927	5f6e6df1c7c4d93c05fc9c08cde859e1cc84e94ebe8b3f64c022fd99745b0901
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.assets/p9_img2.png	26719	864ff083d9d706d5417c8ca6873e57015f68bc019381b295003aaad69d5dd7ad
-8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.md	475982	eb75939de3125ff3e3f87ac0a125dc67841ebddc91c7cbb1d304ff2ab690382f
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.md	483534	d9af9dd781741a054ce117c038832962147970da969c138fe0a3aefd4ae396d7
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.orig.pdf	26209982	619b86945c8378852b65495b9b1d125c17b31f4916d9b21bfc072c256b946225
-8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.pdf	25191245	04dca48ab587b8707d2617889f20a1d54e7bd17c3d054ae906088fcbf6310195
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.pageless.pdf	24895277	fcab8d9c3eef430633815669ff6687465949e7a4abe758530107d96f1cca475b
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/RK_7100_Vitis.pdf	25326768	7a8e5ac037d6eb1dd533cdf96c89389b0e18c23bae98b51db693c4fe59a4f07b
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img1.png	37835	da6fa1172fb80548084bb61727521e9af4ad389baeeefb5f2e9e97e14e645019
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img2.png	26532	60a09a8fc6558fae266060aeb9c6ab8ffbbab3b7a82a13656c2ece8062f88e38
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p11_img1.png	18493	6aea9c0f0df4bdd3e9c769f1204b1bb74b463c7ed422403d642dba84e58834f5
@@ -4064,9 +4083,10 @@
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img1.png	157778	119f3036e285322aef0bb19c926336c56ac6e19cb92c0cae8cfe761a0d81ab88
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img2.png	70390	bf4b935f5fb7bf2d9bcf233640c1ed21f973fc641d9089e2b9a0693d26acc565
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.assets/p9_img1.png	15023	49fcf373eebe272f7bccdd63dc099e493694c8671e2fb9c826b1f4d6790cd1c1
-8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.md	17128	8a0872e61523540f113e4093562b80d6181dfbe88ccbf5678f8df94a013399d3
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.md	17825	8a1ca84bef7511f70c66decb4ec671869250b2947bb843dd14df2449589671b0
 8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.orig.pdf	2797039	4396a88acd99c9c7e0fdfdedb25527c492e573a18f52b857e32f9f3ab7bd1f06
-8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.pdf	2856571	c56bf298a720b4db13dae0b963abeb5aec31ac5ea6f2d336971e3b87e48557ed
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.pageless.pdf	2853260	39eded2509cd31adb1be88d66680ff78243dc9b90775839d9e5022ffbcd03ff5
+8.RK-ZYNQ7100-F Dev Board Materials/4_Documentation & Tutorials/Z7 ZU+ Development Environment Setup 2023.1.pdf	2881420	6036d0b9eda36764048f613cd7571cd5a59ad2e3b1d450bec5425bc7a4e3addf
 8.RK-ZYNQ7100-F Dev Board Materials/5_Factory Image/linux/image_7100.img.DOWNLOAD.md	2006	8b79fb73f073b27e1decc54e66a9718ba915be8ae458926109715a2fec9db2e6
 8.RK-ZYNQ7100-F Dev Board Materials/5_Factory Image/linux/petalinux/image_7100.bsp	5387133	14e8f9c329db4286f5e9d0466575dee8492b24a8332aa91815e2521fb1d97360
 8.RK-ZYNQ7100-F Dev Board Materials/5_Factory Image/linux/petalinux/image_7100.bsp.NOTE.md	391	7f5df2816ceaccdc51089007717e5f857cd9c2f6efdc32b54721595f97d7ce53
@@ -4094,7 +4114,7 @@
 8.RK-ZYNQ7100-F Dev Board Materials/7_Community Contributions/ov5640_dual(only for ALINX 40-pin dual camera)/ov5640_dual(only for ALINX 40-pin dual camera).zip.NOTES.md	610	85ff5d6916b4f6539f9ffb1669a23614c5581d03fb6e66f16c127551e9d3388a
 8.RK-ZYNQ7100-F Dev Board Materials/About Development Environment Setup.txt	131	b398be0b48053bd2e6b8f73b5ed1c2eafb2af9b5601d37a19f367b7d623ecbbc
 8.RK-ZYNQ7100-F Dev Board Materials/REFINED_NOTES.md	3580	693e52c206eadbc76ed19926e4652914cd3ae07a9efb779a2a5db900a892460f
-# 9.RK-XCKU5P-F block updated 2026-12-03
+# 9.RK-XCKU5P-F block updated 2026-12-22
 9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p10_img1.png	185082	ada3c6ddd1241a104318c07c20654be5bd5167f15ea4e078730f8c41e440195a
 9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p11_img1.jpg	74177	10a61b66e349bf7ed7f8d1de2f33e67bf816079f0636f3b783244197d803d429
 9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p11_img2.png	76758	d97ef801ab3d31abc45a5a6099b055627be84667c23c49b7d0ff4e23589141f4
@@ -4140,9 +4160,10 @@
 9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p7_img2.jpg	58896	58fbe320e7945fe6efc8e0ac060093830051e526791ad0a1f653b0622fefa2da
 9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p8_img1.png	88897	58876bc7e375a6abfef9a834f5f0ac90272b632e4ef00e932d5a9abe774879b1
 9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.assets/p9_img1.jpg	55302	d93ffb5ecbe44057283905113015f22bee13d254f3a1f81c01a8508e1c2955ed
-9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.md	16503	a88bc56bef990b3d5d77bbe2ef0ded1a3132aefa64cd7df189f385add7aecba0
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.md	16756	2b7b305aee0f6ba1ac89b907599af292ab013c76b7dded35700d3a1b6fd84ad0
 9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.orig.pdf	3397580	16f32fea34a751784a438affb1c109ce5bce2ec0df5b32e34b2e0abfb7c04b65
-9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.pdf	3254599	ddb034cbb2481d8b4542863352791033cdb2c863364608227c63fa8280a1793c
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.pageless.pdf	3228978	b622ffff2a775433168703052eb45ce0ddb4fb77b25b8c4998bd37d6f435262f
+9.RK-XCKU5P-F Dev Board Materials/1_User Manual/RK-XCKU5P-F V1.2 Development Board User Manual.pdf	3254694	1cdb0e1e28f172bc8610eaea466b0e8c3b66bdc0438614be4c388fb12ba91604
 9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Dimension Drawing.DWG	650645	36692530acbd9d38ef237c055df5627bf12dce6d87550eb83ba6e6f45f9b11f8
 9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Dimension Drawing.DWG.NOTE.md	1083	ede2a194d0d23fa18ece1642963079282c53888ad0278569926d4b0d5ba3d3ff
 9.RK-XCKU5P-F Dev Board Materials/2_Hardware/RK-XCKU5P-F V1.2 Dimension Drawing.en.dxf	2565064	a29f18c73a875eb0db8a92762f43db30a66bb8fc52fa73a0a6c7898fb9df03a0
@@ -4529,9 +4550,10 @@
 9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p98_img2.jpg	89264	a8c9a860cfcc0b0eb58dba900f70f591bc48e9c01a907e69785d21c363fd39fc
 9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p9_img1.png	24711	6d66f47db4e111b04ff5fca8d3e6075ae498259e3ae570ff158b13741fa72087
 9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.assets/p9_img2.png	17331	d3088ba435cbf7f23e55f37a2bf6aab6bd1783eaee2c90dc466ddb436d665794
-9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.md	339928	ceff8ad8b1f0e3ebf007559e2ede4cc7fa7300487fed3366b96f91cfeb92c132
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.md	343038	b63e1e58f2b578cdba8faaeb8a53a0bca7c89c38288dec707b313b7fbcbe350a
 9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.orig.pdf	19974172	07c2da83efe777da65cae2a23f77bd9f9e4459e217060eb6a4d2889d773872e0
-9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.pdf	19055819	1e7b190e1f2485d02ca556622a0c6d4c835a5bbe08ef36ef4852a8df787e1423
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.pageless.pdf	18808080	75e79b7479b07da50bd838ec1124f43c18d3589cfd86c45db67efd81df2315c1
+9.RK-XCKU5P-F Dev Board Materials/4_Documentation & Tutorials/RK_KU5P.pdf	19088932	7937d756e9180f159d1d55d61750304e16d97e3fb648f8c3046f7d52febf5f4f
 9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/IP Used by the Image/03_ip.zip	10397400	01a41571d86f391b82bf74fe104da7b125bb6b828939bcfa66aca1b44fec2731
 9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/IP Used by the Image/03_ip.zip.NOTES.md	3671	788d8f4ff114bc64be567b422596a67c938ed79e312f4c9b72143a4cacaa307a
 9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/ibert_ultrascale_gty_0_ex.zip	24263	7e931f023d7ac873acf897ed68a0e0e53b8e1be2ebe4ac9b94465efb20b40c9a
@@ -4542,11 +4564,11 @@
 9.RK-XCKU5P-F Dev Board Materials/5_Factory Image/program ku5p/program_qspi.bat	115	4e86eae8d36655f6b744b415df89ffef10ab73275d59cec8d9dcc609561d877c
 9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/12_UDP_TEST.zip	62269	a2179abcf394c938241981454e38aad723c39fa53f2e665977dc47d3509ab1fa
 9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/ddr4_0_ex.zip	2704680	62246e168a11db077250d09b23677db625adc8794712b0f2b89322f939e1586c
-9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/pcie_speed.exe.REMOVED.md	1459	c49f12945719b36f97cac742c60cb79baa5bb02a5fa8b136ea62679a2fcdcc87
+9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/pcie_speed.exe.REMOVED.md	1450	15fdafa36c35db3a9df8135b503d47a56c37cbc9e428e26983466642cc00cf88
 9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/pcie_test.zip	41117	77a56d31809150e3c3b8d2da6435c432c1f2f6cdc843c69bac873ba1c6f7183b
 9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/top_sd_rw ku5p.zip	172761	c8660804e369a9e9523347cdea88663a6b8da1dccc15c3c58906d9631d4ac21c
 9.RK-XCKU5P-F Dev Board Materials/REFINED_NOTES.md	43917	f3fa69d7d1354cb5f7551bd421dfd62b1e37251c6a32dcd717f588329925df84
-# 10.FL3014 block generated 2026-12-03, updated 2026-12-04
+# 10.FL3014 block generated 2026-12-03, updated 2026-12-22
 10.FL3014/1_hardware/RK-FL3014 V1.0 Dimensions & Reference Designators.pdf	137120	9550770170b0a05119e353df1a97420558f5a4a8fb67c4be639c8d95aca3fa14
 10.FL3014/1_hardware/RK-FL3014 V1.0 FMC Pin Definitions.orig.xls	29184	3ea4652bebde0384512031f3279fbf244a744fd9c4f04da44923ec95841e1bdf
 10.FL3014/1_hardware/RK-FL3014 V1.0 FMC Pin Definitions.xlsx	8806	026e7bc3a987b2f02ac0ef65b9d990d2b32526d0572fc165827d4b75dbb0bfae
@@ -4627,9 +4649,10 @@
 10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p8_img3.png	10834	2a1b3fdd7eed03fc01f559009c5ad1072c5554bd7c1407c0cfa3edb207e25b4c
 10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p9_img1.png	20189	4d186b9612002d88d2d5d86bd1d05358e2689244acc5df648e2be8c468534a1d
 10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.assets/p9_img2.png	6375	bdb6128e83a931442a4d1df92755a0a855d5cb396e119f3a53a0ceb52c2ca9af
-10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.md	49334	72dda9db70e159259c8e1fb7c7ac1124af781e9ca89149552ea12c476b779311
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.md	49577	c45f838b77143c0fd00beb25a968e4953f7c2a08cd0158c61e93c4d788469c62
 10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.orig.pdf	2541167	fac173908dc7d877655b6df05c7cdaea6c1cf6baad22a84564daa37c52ad95e6
-10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.pdf	2138082	48a312b66fc7cb8d66462276e286ea9be7d67f8d033efc42275be8cdaf14afcb
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.pageless.pdf	2103027	1c0e264c4dde1782233761b0af8195f02bb67826e58846248bc59a5d00cdfdb3
+10.FL3014/2_software/RK-FL3014 Development Guide based on RK-ZYNQ7100-F.pdf	2143059	36e9871d8ba0268519f61eb172f3e5bcb992ccb2671495765a818ffe1f64c58d
 10.FL3014/2_software/RK_KU5P_USB.zip	76876	180e53ee0a54cc7b45ff4775ebefc65f3519ac513618fe042e6551c5b84894f5
 10.FL3014/2_software/ZYNQ7020.zip	367733	2eb5c700f738e13f9e84b85d84d9bcb97254c06278a46d4515ede1a44cceb19b
 10.FL3014/2_software/ZYNQ7100.zip	279167	64bf4b2fa61207f5255fa8f662a1d55b71f622dfddeb8836eeec4985b1c40626
@@ -4681,10 +4704,11 @@
 10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p8_img2.png	71243	17cfe0fcc0a4efcedd92a8521a14acfb1b9b98290fb96a0c6fca894c7d2cd533
 10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p9_img1.png	6998	f6a4f2b1915b810f8ec996a5a05b79bbe24842c252b87cc242269410320ca4d7
 10.FL3014/RK-FL3014 V1.0 Product Specification.assets/p9_img2.png	6076	6a544837c3951a0930fcddc09b651ee758f830b2af5326ca7d885a7f073c38c4
-10.FL3014/RK-FL3014 V1.0 Product Specification.md	4522	5c46200b2853f5a6a22cb155f981fa5df5e8dab70a8558cc4cf38be8dbfb1de3
+10.FL3014/RK-FL3014 V1.0 Product Specification.md	4483	4471e2dcb54f0723fc44e75f361b267f26d8ce374507e42f2d9b849d39aa2823
 10.FL3014/RK-FL3014 V1.0 Product Specification.orig.pdf	725727	7499aeb5ad33f89b070b39c2238cf5cd24ed506b654ce070fbdc218df5b259c8
-10.FL3014/RK-FL3014 V1.0 Product Specification.pdf	487749	ad11124146afd5279206953a9e9079da886befb125571dc67d83e301a4da8b91
-# 11.FH1159 block generated 2026-12-04
+10.FL3014/RK-FL3014 V1.0 Product Specification.pageless.pdf	486761	08ca4359e2a9c21b7c497d8223a5c576c2459cb5f6c9e7205cf0a3c8af3c433c
+10.FL3014/RK-FL3014 V1.0 Product Specification.pdf	490469	4e6897d67900288bc894444a146d40630da0d05c09f84865bdf9eb7ba3faef62
+# 11.FH1159 block updated 2026-12-22
 11.FH1159/1_hardware/RK-FH1159 V1.0 Dimensions & Reference Designators.pdf	411960	059f21cb8d12ae115c09a9abff55dd1aaef8730c418a8dc58a99b01cb0208914
 11.FH1159/1_hardware/RK-FH1159 V1.0 FMC Pin Definitions.orig.xls	26624	7d6b04fde52982225e4bba200497e2509f43019357b3b818b0ffe217be1b866d
 11.FH1159/1_hardware/RK-FH1159 V1.0 FMC Pin Definitions.xlsx	7012	7aebcccc4dd8e6113ca7a47b88beebead57efc17faad5f96288881c9e3895727
@@ -4716,9 +4740,10 @@
 11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p8_img2.jpg	133678	7b55eed3170add6ee2a9ef09eb563c30cae0a2335c5e634367b72fc0b4397fc8
 11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p9_img1.jpg	164265	e91282db463854e0879bd8cbda9be1d82dc7f0999bdd8d487fc309161c4c59e1
 11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.assets/p9_img2.jpg	119985	77f01e6aed4d6d4f2fdf6f2c5e83bf14e9180071101c49e7d91ee379cdaf8c4e
-11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.md	7699	6f2c6a0a74e9fa2221ca39b8c3c4404b2f58469ab3578b3da1df1d6541cf061e
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.md	7728	ab23b340de63bce308955befb8181ffc87d29f7c4d9abe17c9c593cf11e210c5
 11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.orig.pdf	1334563	0267d409a1fdfda22cd62221bca5407dccce32c68de6b1162e80f8ca527fd680
-11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.pdf	1158838	031ea23e6ae6c30c88a22c5fbfb668c0e07b78010b74486d3d31727a156ee595
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.pageless.pdf	1149821	f514a03c9936291e80a43799fdc4a655fa5ca2d866610078b5b146a5d6836c37
+11.FH1159/FH1159 Development Guide based on RK-XCZU15EG-F.pdf	1159140	999d071328eb732bb5038bcef16f3b95db96e9d75747c1fdecdca9f78fb29ab6
 11.FH1159/REFINED_NOTES.md	104583	399d28e99c81d859a0141a096171691083d65ed210e5c7dc70e8edc2384128f9
 # 15.JH-FH9009 block added 2026-12-19
 15.JH-FH9009/1_hardware/JH-FH9009 V1.0 Reference Designators & Dimensions.orig.pdf	1080830	cb52f92ef9ee8743f322df65182b26f829fd757807030f091c99ba584d2c661e
@@ -5076,5 +5101,5 @@ Software Installers/vivado/very-illegal.lic	26429	b6524ede15f7896cd4198d2e89c7f7
 Software Installers/y2k22_patch-1.2.zip	3988	d81a9c6df103763247c4182509094d4e3155f101fb7d8475662a9fd6f789d2aa
 # root block added 2026-12-04
 BAIDU.txt	99	e99a93380fe54d553eb48e08ee4da8d786449746e1a1a289b056bda4cc8bb829
-README.md	4533	2988f0b4bcfb0c0573e4f35fbbc77907f842168db92b458649438ecac499ea5e
+README.md	5838	0e6d7636675d1e703876f456f94183071602961bf7311715fd009981552cdcf5
 IMPORTANT - MX25U51245GZ4I00 flash boards - do not use Vivado 2023.2 or later.txt	223	3b3e9f9e41a3b69f24ba75a5c120f592c36b1b578ff7397e5b33dcf53241ba6f

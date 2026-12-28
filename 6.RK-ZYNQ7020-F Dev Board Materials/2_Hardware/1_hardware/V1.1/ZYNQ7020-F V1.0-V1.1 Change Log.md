@@ -11,7 +11,7 @@ lang: en
 
 **Note: the changes do not affect software logic. The tutorials and code apply to both versions.**
 
-# 1. A level-isolation diode has been added to the USB_RST pin. R81 is replaced by D13 {#usb-rst}
+# 1 A level-isolation diode has been added to the USB_RST pin. R81 is replaced by D13 {#s1}
 
 ![V1.0](<ZYNQ7020-F V1.0-V1.1 Change Log.assets/p1_img1.png>){width=80%}
 
@@ -19,7 +19,7 @@ lang: en
 
 []{#p2}
 
-# 2. The PL KEY pull-up voltage has been corrected {#pl-key}
+# 2 The PL KEY pull-up voltage has been corrected {#s2}
 
 ![V1.0](<ZYNQ7020-F V1.0-V1.1 Change Log.assets/p2_img1.png>){width=80%}
 

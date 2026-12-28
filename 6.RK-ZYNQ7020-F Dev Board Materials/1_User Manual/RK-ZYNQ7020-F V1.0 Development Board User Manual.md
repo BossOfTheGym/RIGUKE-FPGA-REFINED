@@ -25,7 +25,7 @@ Table: Document change log {#tbl-changelog}
 
 *(Pages 3–4 of the original hold the table of contents. It is omitted here, because the Contents and PDF bookmarks are generated from the headings.)*
 
-# I. Board overview
+# Chapter 1. Board overview {#ch1}
 
 []{#p5}
 
@@ -37,13 +37,13 @@ The single-board design includes DDR3, eMMC, QSPI flash, a combined JTAG/UART ad
 
 []{#p6}
 
-## 1.1 Zynq
+## 1.1 Zynq {#ch1-s1}
 
 The PS in the XC7Z020-CLG484-2 integrates two ARM Cortex™-A9 processors, an AMBA® interconnect, internal memory, external memory interfaces and peripherals for USB, Ethernet, SD/SDIO, I2C, CAN, UART and GPIO. It can run independently and boots at power-up or reset.
 
 ![Zynq-7000 architecture](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p6_img1.png>){#img-6-1 width=97%}
 
-**Processing system**
+### Processing system {.unnumbered .unlisted}
 
 - Dual-core ARM Cortex-A9 application processor, ARMv7 architecture, up to 1 GHz as specified in the manual
 - 32 KB each of L1 instruction and data cache per CPU, with 512 KB of shared L2 cache
@@ -56,7 +56,7 @@ The PS in the XC7Z020-CLG484-2 integrates two ARM Cortex™-A9 processors, an AM
 - Four 32-bit GPIO banks with 54 PS pins (32 + 22) and 64 connections to the PL
 - High-bandwidth interconnects within the PS and between the PS and PL
 
-**Programmable logic**
+### Programmable logic {.unnumbered .unlisted}
 
 - 85K logic cells, 53,200 lookup tables and 106,400 flip-flops
 - 220 multiply-accumulate units (18 × 25 bits)
@@ -65,7 +65,7 @@ The PS in the XC7Z020-CLG484-2 integrates two ARM Cortex™-A9 processors, an AM
 
 []{#p7}
 
-## 1.2 DDR3
+## 1.2 DDR3 {#ch1-s2}
 
 Two Micron MT41K256M16TW-107:P DDR3 SDRAM devices provide 1 GB of memory on a 32-bit bus. The memory runs at up to 533 MHz (1,066 Mb/s per data line) and connects directly to the PS memory interface in bank 502.
 
@@ -73,7 +73,7 @@ Two Micron MT41K256M16TW-107:P DDR3 SDRAM devices provide 1 GB of memory on a 32
 
 ![DDR3 connections](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p7_img1.png>){#img-7-1 width=97%}
 
-## 1.3 QSPI
+## 1.3 QSPI {#ch1-s3}
 
 The W25Q256FVEI is a 256 Mbit Quad SPI flash device with 3.3 V CMOS signaling. Its nonvolatile storage can hold a boot image containing the FPGA bitstream, ARM application code and other user data.
 
@@ -81,13 +81,13 @@ The W25Q256FVEI is a 256 Mbit Quad SPI flash device with 3.3 V CMOS signaling. I
 
 []{#p8}
 
-## 1.4 eMMC
+## 1.4 eMMC {#ch1-s4}
 
 The 8 GB KLM8G1GETF-B041 eMMC flash device supports the JEDEC e-MMC v5.0 HS-MMC interface at 1.8 V or 3.3 V. It connects to the Zynq over a 4-bit data bus and provides nonvolatile mass storage for ARM applications, system files and user data.
 
 ![eMMC connections](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p8_img1.png>){#img-8-1 width=97%}
 
-## 1.5 Debug interface
+## 1.5 Debug interface {#ch1-s5}
 
 The FT2232HQ dual-channel adapter provides one UART and one JTAG interface. The computer detects multiple devices over a single USB cable, including the serial port and JTAG adapter. The adapter supports in-system debugging of Xilinx FPGA and ARM designs, including breakpoints in ARM code. The manual gives a maximum speed of “30M” without specifying the unit.
 
@@ -95,7 +95,7 @@ The FT2232HQ dual-channel adapter provides one UART and one JTAG interface. The 
 
 ![JTAG and UART circuitry](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p9_img1.png>){#img-9-1 width=97%}
 
-## 1.6 SD card
+## 1.6 SD card {#ch1-s6}
 
 The microSD slot provides access to card storage for boot software, the Linux kernel, the file system and user data.
 
@@ -103,7 +103,7 @@ The microSD slot provides access to card storage for boot software, the Linux ke
 
 []{#p10}
 
-## 1.7 USB 2.0 host/device interface
+## 1.7 USB 2.0 host/device interface {#ch1-s7}
 
 A 1.8 V USB3320C-EZK high-speed ULPI transceiver connects to the Zynq USB bus for high-speed USB 2.0 host communication. Its data and control lines connect to PS bank 501. A 24 MHz crystal supplies the reference clock.
 
@@ -111,7 +111,7 @@ The board has Type-A and Type-C connectors for USB peripherals such as a mouse a
 
 ![USB interface](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p10_img1.png>){#img-10-1 width=97%}
 
-## 1.8 Gigabit Ethernet
+## 1.8 Gigabit Ethernet {#ch1-s8}
 
 One Ethernet port connects to the PS and the other to the PL. The Realtek RTL8211F-CG PHYs support 10, 100 and 1,000 Mb/s and communicate with the Zynq MACs over RGMII.
 
@@ -119,19 +119,19 @@ One Ethernet port connects to the PS and the other to the PL. The Realtek RTL821
 
 ![PS and PL Ethernet circuits](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p11_img1.png>){#img-11-1 width=97%}
 
-## 1.9 RS-485
+## 1.9 RS-485 {#ch1-s9}
 
 The two RS-485 ports use SP3485EN-L/TR transceivers and connect to bank 33.
 
-## 1.10 CAN
+## 1.10 CAN {#ch1-s10}
 
 The two CAN ports use SN65HVD230DR transceivers and connect to bank 33.
 
-## 1.11 FMC LPC
+## 1.11 FMC LPC {#ch1-s11}
 
 The standard low-pin-count FMC connector accepts a range of mezzanine cards. Its 36 length-matched differential pairs connect to banks 34 and 35 and support LVDS. The default I/O voltage is 2.5 V and can be changed. The manual specifies full compatibility with the ZedBoard FMC interface.
 
-## 1.12 HDMI output
+## 1.12 HDMI output {#ch1-s12}
 
 The HDMI data and clock pairs connect directly to differential Zynq I/O pins. The Zynq handles conversion to parallel data and video encoding and decoding for DVI digital video output. The manual mentions input and output up to 1080p at 60 Hz. The board connector is labeled **HDMI OUT**.
 
@@ -139,27 +139,27 @@ The HDMI data and clock pairs connect directly to differential Zynq I/O pins. Th
 
 ![HDMI output circuit](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p12_img1.png>){#img-12-1 width=97%}
 
-## 1.13 MIPI
+## 1.13 MIPI {#ch1-s13}
 
 The two-lane MIPI camera interface accepts an ALINX MIPI OV5641 camera module.
 
 ![MIPI CSI interface](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p12_img2.png>){#img-12-2 width=97%}
 
-## 1.14 EEPROM
+## 1.14 EEPROM {#ch1-s14}
 
-The AT24C256C-SSHL-T EEPROM has a capacity of 256 Kbit and uses I2C address `0x50`. It connects to the Zynq via PS I2C0, as detailed in the [EEPROM test](#eeprom-test).
+The AT24C256C-SSHL-T EEPROM has a capacity of 256 Kbit and uses I2C address `0x50`. It connects to the Zynq via PS I2C0, as detailed in the [EEPROM test](#ch2-s3-6).
 
 []{#p13}
 
 ![EEPROM circuit](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p13_img1.png>){#img-13-1 width=97%}
 
-## 1.15 Real-time clock
+## 1.15 Real-time clock {#ch1-s15}
 
 The PCF8563T_5,518 real-time clock (RTC) uses an external 32.768 kHz crystal as its time reference. Install a 3 V CR1220 coin cell to keep the RTC running when board power is off.
 
 ![RTC and backup supply](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p13_img2.png>){#img-13-2 width=97%}
 
-## 1.16 Reset button
+## 1.16 Reset button {#ch1-s16}
 
 Press the reset button to reset the device.
 
@@ -167,13 +167,13 @@ Press the reset button to reset the device.
 
 []{#p14}
 
-## 1.17 LCD
+## 1.17 LCD {#ch1-s17}
 
 The 1.47-inch SPI LCD has a resolution of 320 × 172 pixels. It connects to the PL and can also be used by the PS.
 
 ![LCD interface](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p14_img1.png>){#img-14-1 width=97%}
 
-## 1.18 Clocks
+## 1.18 Clocks {#ch1-s18}
 
 Independent reference clocks allow the PS and PL to operate separately. A 33.333 MHz oscillator drives the PS clock input.
 
@@ -185,13 +185,13 @@ A 50 MHz oscillator drives the PL clock input.
 
 ![PL reference clock](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p15_img1.png>){#img-15-1 width=97%}
 
-## 1.19 40-pin I/O header
+## 1.19 40-pin I/O header {#ch1-s19}
 
 The 2.54 mm pitch header accepts ALINX modules and custom peripheral circuits. It provides one 5 V pin, two 3.3 V pins, three ground pins and 34 I/O lines routed as 17 length-matched differential pairs. The I/O lines connect to PL bank 13. The default I/O voltage is 3.3 V and can be changed.
 
 ![Expansion header](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p15_img2.png>){#img-15-2 width=97%}
 
-## 1.20 Boot mode switch {#boot-mode}
+## 1.20 Boot mode switch {#ch1-s20}
 
 The two-bit DIP switch selects the boot mode. Only the modes outlined in red in the table are available. **ON corresponds to logic 0.**
 
@@ -199,15 +199,15 @@ The two-bit DIP switch selects the boot mode. Only the modes outlined in red in 
 
 ![Boot mode strap settings](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p16_img1.png>){#img-16-1 width=97%}
 
-## 1.21 Pushbuttons
+## 1.21 Pushbuttons {#ch1-s21}
 
 The PS and PL each have two user buttons.
 
-## 1.22 LEDs
+## 1.22 LEDs {#ch1-s22}
 
 The board has two PS LEDs, two PL LEDs and a power indicator.
 
-## 1.23 Power supply
+## 1.23 Power supply {#ch1-s23}
 
 The nominal input is 12 V (10–14 V range). A pushbutton switches power on and off. The input circuit provides overcurrent protection, reverse-polarity protection and transient voltage suppression (TVS).
 
@@ -219,7 +219,7 @@ The resistors marked RA select the FMC and 40-pin header I/O voltages. Available
 
 []{#p18}
 
-## 1.24 Mechanical drawing
+## 1.24 Mechanical drawing {#ch1-s24}
 
 **Board dimensions** — 129.54 × 102.36 × 35.3 mm.
 
@@ -227,13 +227,13 @@ The resistors marked RA select the FMC and 40-pin header I/O voltages. Available
 
 []{#p19}
 
-# II. Quick start
+# Chapter 2. Quick start {#ch2}
 
-## 1. Before you begin
+## 2.1 Before you begin {#ch2-s1}
 
 **The board ships with Linux system files already programmed into QSPI flash and eMMC.**
 
-### 1.1 Serial terminal and equipment
+### 2.1.1 Serial terminal and equipment {#ch2-s1-1}
 
 [Download MobaXterm for Windows](https://mobaxterm.mobatek.net/download.html) and follow the installer prompts. Vivado installation also installs the FT2232HQ driver.
 
@@ -257,65 +257,73 @@ Table: Optional equipment
 | 3 | AN5641 camera | 1 |
 | 4 | SD 2.0 card, 8–32 GB | 1 |
 
-### 1.2 Connecting the board {#connections}
+### 2.1.2 Connecting the board {#ch2-s1-2}
 
-**1. Select QSPI boot.** Set BOOT bits 1:0 to `10` (up, down in the orientation shown). The ON side is 0. See the [boot mode table](#boot-mode).
+1.  **Select QSPI boot.** Set BOOT bits 1:0 to `10` (up, down in the orientation shown). The ON side is 0. See the [boot mode table](#ch1-s20).
 
-[]{#p20}
+    []{#p20}
 
-![QSPI boot setting](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p20_img1.jpg>){#img-20-1 width=88%}
+    ![QSPI boot setting](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p20_img1.jpg>){#img-20-1 width=88%}
 
-**2. Connect the two CAN ports** with jumper wires or the supplied male plug as shown. Link the two RS-485 ports in the same way.
+2.  **Connect the two CAN ports** with jumper wires or the supplied male plug as shown. Link the two RS-485 ports in the same way.
 
-![Loopback wiring](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p20_img2.jpg>){#img-20-2 width=88%}
+    ![Loopback wiring](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p20_img2.jpg>){#img-20-2 width=88%}
 
-[]{#p21}
+3.  []{#p21}**Connect the other accessories** as shown. The MIPI ribbon cable connector has contacts on the top.
 
-**3. Connect the other accessories** as shown. The MIPI ribbon cable connector has contacts on the top.
-
-![Board with peripherals attached](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p21_img1.jpg>){#img-21-1 width=97%}
+    ![Board with peripherals attached](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p21_img1.jpg>){#img-21-1 width=97%}
 
 []{#p22}
 
-## 2. Booting the factory image
+## 2.2 Booting the factory image {#ch2-s2}
 
-1. Open a serial session in MobaXterm on the computer.
-2. Press the board power button to boot the factory image.
-3. Wait for the command prompt in the serial terminal and the test application on the HDMI monitor.
+1.  Open a serial session in MobaXterm on the computer.
 
-![Factory test application ready](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p22_img1.jpg>){#img-22-1 width=97%}
+2.  Press the board power button to boot the factory image.
 
-**4. Start the tests.** Press Enter on the keyboard connected to the board or click **Start** with the mouse.
+3.  Wait for the command prompt in the serial terminal and the test application on the HDMI monitor.
 
-**Interpreting the results**
+    ![Factory test application ready](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p22_img1.jpg>){#img-22-1 width=97%}
 
-1. **PS-ETH and PL-ETH.** Each Ethernet port must negotiate a link. If a DHCP server is available, the application also displays the assigned IP address.
-2. **CAN × 2 and RS-485 × 2.** Each pair runs a loopback test. Use the [loopback wiring](#connections).
-3. **USB 2.0.** The application displays information about the attached USB device.
-4. **eMMC, QSPI and SD card.** The application shows the capacity of each device.
-5. **EEPROM.** The application reads the previous test time, writes the current test time and reads it back.
-6. **HDMI.** The monitor ID appears.
-7. **Four LEDs and four buttons.** Press each button once. Each press toggles the corresponding LED. The test passes when all four buttons have been pressed.
-8. **RTC.** The application reads the clock in UTC, eight hours behind China Standard Time.
-9. **40PIN and FMC-HPC.** Ignore these fixture-only tests. The original text says FMC-HPC. The board and the test screen use FMC LPC.
+4.  **Start the tests.** Press Enter on the keyboard connected to the board or click **Start** with the mouse.
 
-[]{#p23}
+### Interpreting the results {.unnumbered .unlisted}
 
-![Example test results](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p23_img1.jpg>){#img-23-1 width=97%}
+1.  **PS-ETH and PL-ETH.** Each Ethernet port must negotiate a link. If a DHCP server is available, the application also displays the assigned IP address.
 
-**10. MIPI.** The factory image does not include this test. Copy the firmware shown below from the `vdma_mipi` folder to a FAT32-formatted SD card for the camera test.
+2.  **CAN × 2 and RS-485 × 2.** Each pair runs a loopback test. Use the [loopback wiring](#ch2-s1-2).
 
-![MIPI test firmware (BOOT.BIN)](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p23_img2.png>){#img-23-2 width=97%}
+3.  **USB 2.0.** The application displays information about the attached USB device.
 
-![Camera test log](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p23_img3.png>){#img-23-3 width=97%}
+4.  **eMMC, QSPI and SD card.** The application shows the capacity of each device.
 
-[]{#p24}
+5.  **EEPROM.** The application reads the previous test time, writes the current test time and reads it back.
 
-![Camera output on the monitor](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p24_img1.jpg>){#img-24-1 width=97%}
+6.  **HDMI.** The monitor ID appears.
+
+7.  **Four LEDs and four buttons.** Press each button once. Each press toggles the corresponding LED. The test passes when all four buttons have been pressed.
+
+8.  **RTC.** The application reads the clock in UTC, eight hours behind China Standard Time.
+
+9.  **40PIN and FMC-HPC.** Ignore these fixture-only tests. The original text says FMC-HPC. The board and the test screen use FMC LPC.
+
+    []{#p23}
+
+    ![Example test results](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p23_img1.jpg>){#img-23-1 width=97%}
+
+10. **MIPI.** The factory image does not include this test. Copy the firmware shown below from the `vdma_mipi` folder to a FAT32-formatted SD card for the camera test.
+
+    ![MIPI test firmware (BOOT.BIN)](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p23_img2.png>){#img-23-2 width=97%}
+
+    ![Camera test log](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p23_img3.png>){#img-23-3 width=97%}
+
+    []{#p24}
+
+    ![Camera output on the monitor](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p24_img1.jpg>){#img-24-1 width=97%}
 
 []{#p25}
 
-## 3. Testing from the serial terminal
+## 2.3 Testing from the serial terminal {#ch2-s3}
 
 Close the factory test application first to release the ports. Find its process ID and substitute that value for `569` in the example.
 
@@ -326,9 +334,7 @@ kill 569
 
 ![Finding and stopping the test process](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p25_img1.png>){#img-25-1 width=97%}
 
-*Numbering note.* The following sections retain the original numbering. Section 3.4 is absent and 3.10 precedes 3.7.
-
-### 3.1 Ethernet
+### 2.3.1 Ethernet {#ch2-s3-1}
 
 Connect each Ethernet port to a host or router that provides DHCP service. List all network interfaces with `ifconfig -a`. The PS port is `eth0` and the PL port is `eth1`.
 
@@ -340,44 +346,44 @@ Both interfaces are enabled by default. With a DHCP server connected, you can al
 
 ![DHCP request on eth1](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img1.png>){#img-26-1 width=97%}
 
-**Throughput test with iperf3**
+#### Throughput test with iperf3 {.unnumbered .unlisted}
 
-1. The original procedure turns off Windows Firewall. On an isolated test network, prefer allowing only the required iperf3 traffic. Restore the original settings after testing.
+1.  The original procedure turns off Windows Firewall. On an isolated test network, prefer allowing only the required iperf3 traffic. Restore the original settings after testing.
 
-![Windows Firewall settings in the example](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img2.png>){#img-26-2 width=97%}
+    ![Windows Firewall settings in the example](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img2.png>){#img-26-2 width=97%}
 
-2. Download the iperf3 archive from the supplied file share and extract it to a local drive.
+2.  Download the iperf3 archive from the supplied file share and extract it to a local drive.
 
-![iperf3 archive](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img3.png>){#img-26-3 width=97%}
+    ![iperf3 archive](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img3.png>){#img-26-3 width=97%}
 
-![Extracted files](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img4.png>){#img-26-4 width=97%}
+    ![Extracted files](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img4.png>){#img-26-4 width=97%}
 
-3. **Computer to board.** Use the board as the server and the computer as the client. Start the server in the board's serial terminal with `iperf3 -s`.
+3.  **Computer to board.** Use the board as the server and the computer as the client. Start the server in the board's serial terminal with `iperf3 -s`.
 
-![Server listening on the board](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img5.png>){#img-26-5 width=97%}
+    ![Server listening on the board](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p26_img5.png>){#img-26-5 width=97%}
 
-[]{#p27}
+    []{#p27}
 
-In Windows Command Prompt, run the following commands. Substitute your installation directory and the board's IP address. The original text says `iperf`, but its screenshot uses `iperf3`.
+    In Windows Command Prompt, run the following commands. Substitute your installation directory and the board's IP address. The original text says `iperf`, but its screenshot uses `iperf3`.
 
-```text
-cd /d D:\iperf-3.1.3-win64
-iperf3 -c 192.168.1.100
-```
+    ```text
+    cd /d D:\iperf-3.1.3-win64
+    iperf3 -c 192.168.1.100
+    ```
 
-![Computer-to-board throughput](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p27_img1.png>){#img-27-1 width=97%}
+    ![Computer-to-board throughput](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p27_img1.png>){#img-27-1 width=97%}
 
-The ten-second test reports bandwidth once per second. The sender and receiver lines summarize the average transmit and receive rates. Results vary with the computer. The manual considers over 500 Mb/s satisfactory and identifies the PS link as Gigabit Ethernet because throughput exceeds 100 Mb/s and is below 1,000 Mb/s.
+    The ten-second test reports bandwidth once per second. The sender and receiver lines summarize the average transmit and receive rates. Results vary with the computer. The manual considers over 500 Mb/s satisfactory and identifies the PS link as Gigabit Ethernet because throughput exceeds 100 Mb/s and is below 1,000 Mb/s.
 
-Press **Ctrl+C** in the serial terminal to stop the server.
+    Press **Ctrl+C** in the serial terminal to stop the server.
 
-**4. Board to computer.** Reverse the roles. Run `iperf3 -s` in Windows Command Prompt.
+4.  **Board to computer.** Reverse the roles. Run `iperf3 -s` in Windows Command Prompt.
 
-![Server listening on the computer](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p27_img2.png>){#img-27-2 width=97%}
+    ![Server listening on the computer](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p27_img2.png>){#img-27-2 width=97%}
 
-Run `iperf3 -c 192.168.1.111` in the serial terminal, replacing the example address with the computer's IP address.
+    Run `iperf3 -c 192.168.1.111` in the serial terminal, replacing the example address with the computer's IP address.
 
-![Board-to-computer throughput](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p27_img3.png>){#img-27-3 width=97%}
+    ![Board-to-computer throughput](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p27_img3.png>){#img-27-3 width=97%}
 
 Repeat both tests for PL Ethernet.
 
@@ -387,9 +393,9 @@ Repeat both tests for PL Ethernet.
 
 ![PL Ethernet throughput, reverse direction](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p28_img2.png>){#img-28-2 width=97%}
 
-### 3.2 RS-485
+### 2.3.2 RS-485 {#ch2-s3-2}
 
-Connect the two RS-485 ports in parallel as shown in [Section 1.2](#connections). Run `dmesg | grep tty` to identify the two ports as `ttyS1` and `ttyS2`.
+Connect the two RS-485 ports in parallel as shown in [Section 2.1.2](#ch2-s1-2). Run `dmesg | grep tty` to identify the two ports as `ttyS1` and `ttyS2`.
 
 []{#p29}
 
@@ -397,7 +403,7 @@ Connect the two RS-485 ports in parallel as shown in [Section 1.2](#connections)
 
 **Use the factory application for the RS-485 test.** It takes control of these ports when running.
 
-### 3.3 CAN
+### 2.3.3 CAN {#ch2-s3-3}
 
 Run `ifconfig -a` to display the two CAN interfaces, `can0` and `can1`.
 
@@ -409,7 +415,7 @@ Connect CAN1 to CAN2 for loopback and run the supplied script with `./can_test.s
 
 []{#p30}
 
-### 3.5 Flash storage
+### 2.3.4 Flash storage {#ch2-s3-4}
 
 Check the mounted file systems with `df -hT`.
 
@@ -449,7 +455,7 @@ time dd if=/media/sd-mmcblk1p1/test of=/dev/zero bs=1M count=1024
 
 ![SD card read test](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p30_img5.png>){#img-30-5 width=97%}
 
-### 3.6 QSPI
+### 2.3.5 QSPI {#ch2-s3-5}
 
 Display the QSPI partitions with `cat /proc/mtd`.
 
@@ -459,7 +465,7 @@ Display the QSPI partitions with `cat /proc/mtd`.
 
 Skip read and write tests because this flash contains the boot files.
 
-### 3.10 EEPROM {#eeprom-test}
+### 2.3.6 EEPROM {#ch2-s3-6}
 
 The board's 256 Kbit AT24C256C-SSHL-T EEPROM uses address `0x50` on PS I2C0.
 
@@ -487,7 +493,7 @@ echo "AABBCCDDEEFF" >/sys/bus/i2c/devices/0-0050/eeprom
 
 []{#p32}
 
-### 3.7 LEDs
+### 2.3.7 LEDs {#ch2-s3-7}
 
 The board has two PS LEDs and two PL LEDs.
 
@@ -516,7 +522,7 @@ echo timer > /sys/class/leds/pl_led1/trigger
 
 []{#p33}
 
-### 3.8 Pushbuttons
+### 2.3.8 Pushbuttons {#ch2-s3-8}
 
 The board has four user buttons, two on the PS and two on the PL.
 
@@ -532,7 +538,7 @@ Run `hexdump /dev/input/event0` to capture button events. Each press produces a 
 
 []{#p34}
 
-### 3.9 RTC
+### 2.3.9 RTC {#ch2-s3-9}
 
 Read the system clock with `date` and the hardware clock with `hwclock`. The original text prints `data` for the first command.
 
@@ -557,15 +563,17 @@ To synchronize over NTP, run `ntpdate -u 192.168.1.1`. The host at the specified
 
 []{#p35}
 
-# III. Writing the SD card image {#sd-image}
+# Chapter 3. Writing the SD card image {#ch3}
 
 **Formatting or writing an image erases the selected drive. Verify the target device and back up any data you need.**
 
-1. Connect the SD card to the computer through a card reader and format it as FAT32.
-2. Download and open `imageUSB.exe` from the software installation package on the supplied file share.
-3. Follow the numbered steps below to select the card, choose the write operation, browse to the image and start writing.
+1.  Connect the SD card to the computer through a card reader and format it as FAT32.
 
-![Writing the image with imageUSB](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p35_img1.jpg>){#img-35-1 width=80%}
+2.  Download and open `imageUSB.exe` from the software installation package on the supplied file share.
+
+3.  Follow the numbered steps below to select the card, choose the write operation, browse to the image and start writing.
+
+    ![Writing the image with imageUSB](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p35_img1.jpg>){#img-35-1 width=80%}
 
 On Linux, you can use `dd` instead. The example uses `/dev/sdb`. Check the device name on your computer and substitute the whole SD card device.
 
@@ -579,13 +587,14 @@ dd if=image_7020.img of=/dev/sdb
 
 []{#p36}
 
-# IV. Programming QSPI flash
+# Chapter 4. Programming QSPI flash {#ch4}
 
-1. Boot Linux from the [SD card prepared in Chapter III](#sd-image). Select SD boot (`11`) on the [boot mode switch](#boot-mode).
-2. Once Linux starts, run `./burn_qspi.sh` to program the flash.
+1.  Boot Linux from the [SD card prepared in Chapter 3](#ch3). Select SD boot (`11`) on the [boot mode switch](#ch1-s20).
 
-![QSPI programming log](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p36_img1.png>){#img-36-1 width=91%}
+2.  Once Linux starts, run `./burn_qspi.sh` to program the flash.
 
-**3. Wait for all four user LEDs to light**, which takes about five minutes. Turn off the power and set the switch to [QSPI boot](#connections) (`10`). On the next power-up, the board boots the factory image from QSPI.
+    ![QSPI programming log](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p36_img1.png>){#img-36-1 width=91%}
 
-![All four LEDs lit after programming](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p36_img2.jpg>){#img-36-2 width=91%}
+3.  **Wait for all four user LEDs to light**, which takes about five minutes. Turn off the power and set the switch to [QSPI boot](#ch2-s1-2) (`10`). On the next power-up, the board boots the factory image from QSPI.
+
+    ![All four LEDs lit after programming](<RK-ZYNQ7020-F V1.0 Development Board User Manual.assets/p36_img2.jpg>){#img-36-2 width=91%}

@@ -21,583 +21,553 @@ Table: Document change log {#tbl-changelog}
 
 []{#p4}
 
-# I. Vivado 2023.1 Installation {#sec-vivado-install}
+# Chapter 1. Vivado 2023.1 Installation {#ch1}
 
-## 1. Download {#sec-vivado-download}
+## 1.1 Download {#ch1-s1}
 
 [Download link](https://china.xilinx.com/support/download/index.html/content/xilinx/zh/downloadNav/vitis/2023-1.html) (Ctrl+left-click). The installer is also included in the provided Baidu Netdisk link. Select the unified installer version; you can download it after logging in.
 
 ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p4_img1.png>){width=92%}
 
-## 2. Installation {#sec-vivado-installation}
+## 1.2 Installation {#ch1-s2}
 
-\(1) Extract the target archive
+1.  Extract the target archive
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p4_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p4_img2.png>){width=92%}
 
-\(2) Double-click the xsetup.exe file
+2.  Double-click the xsetup.exe file
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p4_img3.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p4_img3.png>){width=92%}
 
-[]{#p5}
+3.  []{#p5}Click Next
 
-\(3) Click Next
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p5_img1.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p5_img1.png>){width=92%}
+4.  Vitis is selected by default; click Next
 
-\(4) Vitis is selected by default; click Next
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p5_img2.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p5_img2.png>){width=92%}
+5.  []{#p6}Click Next (users with limited disk space can customise "Devices for Custom Platforms")
 
-[]{#p6}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p6_img1.png>){width=92%}
 
-\(5) Click Next (users with limited disk space can customise "Devices for Custom Platforms")
+6.  Tick all the "I Agree" boxes, then click Next
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p6_img1.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p6_img2.png>){width=92%}
 
-\(6) Tick all the "I Agree" boxes, then click Next
+7.  []{#p7}Click Next (the default installation directory can be changed; the path must not contain Chinese characters)
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p6_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p7_img1.png>){width=92%}
 
-[]{#p7}
+8.  Installation summary: check it, then click Install
 
-\(7) Click Next (the default installation directory can be changed; the path must not contain Chinese characters)
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p7_img2.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p7_img1.png>){width=92%}
+9.  []{#p8}During installation, driver installation dialogs pop up; click OK on each in turn
 
-\(8) Installation summary: check it, then click Install
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img1.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p7_img2.png>){width=92%}
+10. The installation is now complete
 
-[]{#p8}
-
-\(9) During installation, driver installation dialogs pop up; click OK on each in turn
-
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img1.png>){width=92%}
-
-\(10) The installation is now complete
-
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p8_img2.png>){width=92%}
 
 []{#p9}
 
-# II. VMware Installation {#sec-vmware-install}
+# Chapter 2. VMware Installation {#ch2}
 
 Reference: [VMware17 free download, virtual machine VMware Workstation 17 Pro V17.5.2 latest full Chinese version (with permanent key + tutorial) - Script House (jb51.net)](https://www.jb51.net/softs/855354.html#downintro2) (Chinese-language site)
 
-# III. Creating & Configuring the Virtual Machine {#sec-vm-config}
+# Chapter 3. Creating & Configuring the Virtual Machine {#ch3}
 
-## 1. Creating a New Virtual Machine {#sec-new-vm}
+## 3.1 Creating a New Virtual Machine {#ch3-s1}
 
-\(1) Click File > New Virtual Machine
+1.  Click File > New Virtual Machine
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p9_img1.png>){width=48%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p9_img1.png>){width=48%}
 
-\(2) Click Next
+2.  Click Next
 
-[]{#p10}
+    []{#p10}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img1.png>){width=82%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img1.png>){width=82%}
 
-\(3) Select "I will install the operating system later", then Next
+3.  Select "I will install the operating system later", then Next
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img2.png>){width=82%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p10_img2.png>){width=82%}
 
-[]{#p11}
+4.  []{#p11}Guest operating system: Linux, Version: Ubuntu, then Next
 
-\(4) Guest operating system: Linux, Version: Ubuntu, then Next
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p11_img1.png>){width=82%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p11_img1.png>){width=82%}
+5.  Choose the virtual machine name and location yourself, then Next
 
-\(5) Choose the virtual machine name and location yourself, then Next
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p11_img2.png>){width=82%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p11_img2.png>){width=82%}
+6.  []{#p12}Maximum disk size: 300 GB, then Next
 
-[]{#p12}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p12_img1.png>){width=82%}
 
-\(6) Maximum disk size: 300 GB, then Next
+7.  Click Customize Hardware (number of processors: 1; number of cores: select as many as the CPU has; memory size: half of the host's memory size)
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p12_img1.png>){width=82%}
+    []{#p13}
 
-\(7) Click Customize Hardware (number of processors: 1; number of cores: select as many as the CPU has; memory size: half of the host's memory size)
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p13_img1.png>){width=82%}
 
-[]{#p13}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p13_img2.png>){width=71%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p13_img1.png>){width=82%}
+    Click Close
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p13_img2.png>){width=71%}
+8.  []{#p14}Click Finish
 
-Click Close
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p14_img1.png>){width=82%}
 
-[]{#p14}
+9.  Click VM → Settings
 
-\(8) Click Finish
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p14_img2.png>){width=84%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p14_img1.png>){width=82%}
+    []{#p15}
 
-\(9) Click VM → Settings
+    Click CD/DVD (SATA) → Use ISO image file → Browse, and select the downloaded Ubuntu image file
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p14_img2.png>){width=84%}
+    Click OK
 
-[]{#p15}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p15_img1.png>){width=92%}
 
-Click CD/DVD (SATA) → Use ISO image file → Browse, and select the downloaded Ubuntu image file
+10. Power on the virtual machine
 
-Click OK
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p15_img2.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p15_img1.png>){width=92%}
+11. Select Chinese (Simplified) → Install Ubuntu
 
-\(10) Power on the virtual machine
+    []{#p16}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p15_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p16_img1.jpg>){width=92%}
 
-\(11) Select Chinese (Simplified) → Install Ubuntu
+12. Click Continue
 
-[]{#p16}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p16_img2.png>){width=81%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p16_img1.jpg>){width=92%}
+13. []{#p17}Click Continue
 
-\(12) Click Continue
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p17_img1.png>){width=81%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p16_img2.png>){width=81%}
+14. Install Now
 
-[]{#p17}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p17_img2.png>){width=77%}
 
-\(13) Click Continue
+15. []{#p18}Fill in the following information as you like (keeping it the same as shown is recommended), then Continue
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p17_img1.png>){width=81%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p18_img1.jpg>){width=77%}
 
-\(14) Install Now
+16. After the installation has finished, shut down the guest
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p17_img2.png>){width=77%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p18_img2.png>){width=49%}
 
-[]{#p18}
+17. Click Edit virtual machine settings
 
-\(15) Fill in the following information as you like (keeping it the same as shown is recommended), then Continue
+    []{#p19}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p18_img1.jpg>){width=77%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p19_img1.png>){width=92%}
 
-\(16) After the installation has finished, shut down the guest
+18. Click CD/DVD (SATA) and select Use physical drive; the Ubuntu image can now be deleted
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p18_img2.png>){width=49%}
-
-\(17) Click Edit virtual machine settings
-
-[]{#p19}
-
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p19_img1.png>){width=92%}
-
-\(18) Click CD/DVD (SATA) and select Use physical drive; the Ubuntu image can now be deleted
-
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p19_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p19_img2.png>){width=92%}
 
 []{#p20}
 
-## 2. Adding a Network Adapter {#sec-add-nic}
+## 3.2 Adding a Network Adapter {#ch3-s2}
 
 A development board usually has two Gigabit Ethernet ports, one on the PS side and one on the PL side, and they generally cannot be on the same subnet. The PC therefore needs two network adapters: the virtual machine can use one of them for Internet access, and the other acts as the DHCP host that assigns an address to the development board. The development board can then connect one of its Ethernet ports to the router and the other directly to the PC.
 
-\(1) Click Edit virtual machine settings
+1.  Click Edit virtual machine settings
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p20_img1.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p20_img1.png>){width=92%}
 
-\(2) Click Add, select Network Adapter, then click Finish
+2.  Click Add, select Network Adapter, then click Finish
 
-[]{#p21}
+    []{#p21}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p21_img1.png>){width=86%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p21_img1.png>){width=86%}
 
-\(3) For Network Adapter 2, select Bridged mode
+3.  For Network Adapter 2, select Bridged mode
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p21_img2.png>){width=70%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p21_img2.png>){width=70%}
 
-[]{#p22}
+4.  []{#p22}Click Edit and select Virtual Network Editor
 
-\(4) Click Edit and select Virtual Network Editor
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p22_img1.png>){width=53%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p22_img1.png>){width=53%}
+5.  Click Change Settings
 
-\(5) Click Change Settings
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p22_img2.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p22_img2.png>){width=92%}
+6.  []{#p23}Check that the bridged-mode virtual network adapter is bridged to the host network adapter used for the direct connection to the development board
 
-[]{#p23}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p23_img1.png>){width=77%}
 
-\(6) Check that the bridged-mode virtual network adapter is bridged to the host network adapter used for the direct connection to the development board
+7.  After powering on the virtual machine, install net-tools so that the `ifconfig` command can be used to view network adapter information
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p23_img1.png>){width=77%}
+    ```
+    sudo apt install net-tools
+    ```
 
-\(7) After powering on the virtual machine, install net-tools so that the `ifconfig` command can be used to view network adapter information
+    Then use the `ifconfig` command to view the information of all network adapters
 
-```
-sudo apt install net-tools
-```
-
-Then use the `ifconfig` command to view the information of all network adapters
-
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p23_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p23_img2.png>){width=92%}
 
 []{#p24}
 
-## 3. Changing the Virtual Machine's Package Sources {#sec-apt-mirror}
+## 3.3 Changing the Virtual Machine's Package Sources {#ch3-s3}
 
 The default system package sources of the Ubuntu system downloaded from the official website point to servers abroad, and the network path from China to abroad is often not very smooth. The source server address therefore needs to be redirected to a domestic (China) mirror server, so that installing libraries or software gives a better download experience.
 
-\(1) Press the Ctrl+Alt+T shortcut to open a terminal
+1.  Press the Ctrl+Alt+T shortcut to open a terminal
 
-\(2) Back up the sources file
+2.  Back up the sources file
 
-```
-sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak
-```
+    ```
+    sudo cp /etc/apt/sources.list /etc/apt/sources.list.bak
+    ```
 
-\(3) Edit the sources file (vim is not installed yet, so use the gedit command for now)
+3.  Edit the sources file (vim is not installed yet, so use the gedit command for now)
 
-```
-sudo gedit /etc/apt/sources.list
-```
+    ```
+    sudo gedit /etc/apt/sources.list
+    ```
 
-\(4) Delete all of its content, copy the Aliyun mirror sources into the file, save with Ctrl+S, then close it
+4.  Delete all of its content, copy the Aliyun mirror sources into the file, save with Ctrl+S, then close it
 
-```
-deb http://mirrors.aliyun.com/ubuntu/ jammy main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ jammy main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ jammy-security main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ jammy-security main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ jammy-updates main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ jammy-updates main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ jammy-proposed main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ jammy-proposed main restricted universe multiverse
-deb http://mirrors.aliyun.com/ubuntu/ jammy-backports main restricted universe multiverse
-deb-src http://mirrors.aliyun.com/ubuntu/ jammy-backports main restricted universe multiverse
-```
+    ```
+    deb http://mirrors.aliyun.com/ubuntu/ jammy main restricted universe multiverse
+    deb-src http://mirrors.aliyun.com/ubuntu/ jammy main restricted universe multiverse
+    deb http://mirrors.aliyun.com/ubuntu/ jammy-security main restricted universe multiverse
+    deb-src http://mirrors.aliyun.com/ubuntu/ jammy-security main restricted universe multiverse
+    deb http://mirrors.aliyun.com/ubuntu/ jammy-updates main restricted universe multiverse
+    deb-src http://mirrors.aliyun.com/ubuntu/ jammy-updates main restricted universe multiverse
+    deb http://mirrors.aliyun.com/ubuntu/ jammy-proposed main restricted universe multiverse
+    deb-src http://mirrors.aliyun.com/ubuntu/ jammy-proposed main restricted universe multiverse
+    deb http://mirrors.aliyun.com/ubuntu/ jammy-backports main restricted universe multiverse
+    deb-src http://mirrors.aliyun.com/ubuntu/ jammy-backports main restricted universe multiverse
+    ```
 
-\(5) Update the sources and the software
+5.  Update the sources and the software
 
-```
-#Update the list of packages provided by the software sources
-sudo apt-get update
-#Upgrade the software
-sudo apt-get -y upgrade
-```
+    ```
+    #Update the list of packages provided by the software sources
+    sudo apt-get update
+    #Upgrade the software
+    sudo apt-get -y upgrade
+    ```
 
 []{#p25}
 
-## 4. Vim Installation {#sec-vim}
+## 3.4 Vim Installation {#ch3-s4}
 
 Vim is the most basic text editor on Linux and Unix systems. As one of the most popular text editors today (sic: the source says "text compilers"), it not only has powerful text-editing features but also offers a high degree of customizability.
 
-\(1)
+1.  ```
+    sudo apt-get install vim-nox
+    ```
 
-```
-sudo apt-get install vim-nox
-```
+2.  Enter y
 
-\(2) Enter y
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p25_img1.jpg>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p25_img1.jpg>){width=92%}
-
-## 5. TFTP Installation {#sec-tftp}
+## 3.5 TFTP Installation {#ch3-s5}
 
 TFTP (Trivial File Transfer Protocol) is a lightweight file transfer protocol based on UDP. It supports cross-platform transfer of small files, and transfers are fast. When we modify the Linux kernel frequently, after BOOT we can use the TFTP command to download the Linux kernel from the virtual machine over the network and run it in memory.
 
-\(1) Install
+1.  Install
 
-```
-sudo apt-get install xinetd
-sudo apt-get install tftp tftpd
-```
+    ```
+    sudo apt-get install xinetd
+    sudo apt-get install tftp tftpd
+    ```
 
-\(2) Create the tftpboot folder
+2.  Create the tftpboot folder
 
-It is recommended to create the tftpboot folder in the root directory, because the default directory of petalinux-config→Image Packaging Configuration→tftpboot directory is /tftpboot
+    It is recommended to create the tftpboot folder in the root directory, because the default directory of petalinux-config→Image Packaging Configuration→tftpboot directory is /tftpboot
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p25_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p25_img2.png>){width=92%}
 
-```
-sudo -s
-mkdir -p /tftpboot
-chgrp rk /tftpboot
-chown rk /tftpboot
-exit
-```
+    ```
+    sudo -s
+    mkdir -p /tftpboot
+    chgrp rk /tftpboot
+    chown rk /tftpboot
+    exit
+    ```
 
-[]{#p26}
+    []{#p26}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p26_img1.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p26_img1.png>){width=92%}
 
-\(3) Configure
+3.  Configure
 
-```
-sudo vim /etc/xinetd.d/tftp
-service tftp
-{
-    socket_type    = dgram
-    protocol       = udp
-    wait           = yes
-    user           = root
-    server         = /usr/sbin/in.tftpd
-    server_args    = -s /tftpboot/
-    disable        = no
-    per_source     = 11
-    cps            = 100 2
-    flags          = IPv4
-}
-```
+    ```
+    sudo vim /etc/xinetd.d/tftp
+    service tftp
+    {
+        socket_type    = dgram
+        protocol       = udp
+        wait           = yes
+        user           = root
+        server         = /usr/sbin/in.tftpd
+        server_args    = -s /tftpboot/
+        disable        = no
+        per_source     = 11
+        cps            = 100 2
+        flags          = IPv4
+    }
+    ```
 
-\(4) Restart the service
+4.  Restart the service
 
-```
-sudo /etc/init.d/xinetd restart
-```
+    ```
+    sudo /etc/init.d/xinetd restart
+    ```
 
 []{#p27}
 
-## 6. DHCP Installation {#sec-dhcp}
+## 3.6 DHCP Installation {#ch3-s6}
 
-\(1) Configure the network adapter in the virtual machine that is bridged to the adapter directly connected to the development board as the DHCP host. First use ifconfig to check the network adapter names
+1.  Configure the network adapter in the virtual machine that is bridged to the adapter directly connected to the development board as the DHCP host. First use ifconfig to check the network adapter names
 
-Here ens33 is the NFS network adapter (already assigned an address by the router), and ens37 is the network adapter used for the DHCP host
+    Here ens33 is the NFS network adapter (already assigned an address by the router), and ens37 is the network adapter used for the DHCP host
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p27_img1.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p27_img1.png>){width=92%}
 
-\(2) Install DHCP and add the network adapter port for the DHCP service
+2.  Install DHCP and add the network adapter port for the DHCP service
 
-Install the DHCP service with this command:
+    Install the DHCP service with this command:
 
-```
-sudo apt-get install isc-dhcp-server
-```
+    ```
+    sudo apt-get install isc-dhcp-server
+    ```
 
-After the installation completes, modify the dhcp3-server file (sic: the file opened below is isc-dhcp-server):
+    After the installation completes, modify the dhcp3-server file (sic: the file opened below is isc-dhcp-server):
 
-```
-sudo vim /etc/default/isc-dhcp-server
-```
+    ```
+    sudo vim /etc/default/isc-dhcp-server
+    ```
 
-Add ens37 to `INTERFACESv4=`
+    Add ens37 to `INTERFACESv4=`
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p27_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p27_img2.png>){width=92%}
 
-Save and exit
+    Save and exit
 
-[]{#p28}
+3.  []{#p28}Add the address space definition
 
-\(3) Add the address space definition
+    ```
+    sudo vim /etc/dhcp/dhcpd.conf
+    ```
 
-```
-sudo vim /etc/dhcp/dhcpd.conf
-```
+    Add the following at the end of the file:
 
-Add the following at the end of the file:
+    ```
+    subnet 192.168.1.0 netmask 255.255.255.0 {
+        range dynamic-bootp 192.168.1.100 192.168.1.199;
+    }
+    ```
 
-```
-subnet 192.168.1.0 netmask 255.255.255.0 {
-    range dynamic-bootp 192.168.1.100 192.168.1.199;
-}
-```
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p28_img1.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p28_img1.png>){width=92%}
+4.  Restart the DHCP service
 
-\(4) Restart the DHCP service
+    ```
+    sudo /etc/init.d/isc-dhcp-server restart
+    ```
 
-```
-sudo /etc/init.d/isc-dhcp-server restart
-```
+5.  Click Settings
 
-\(5) Click Settings
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p28_img2.png>){width=63%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p28_img2.png>){width=63%}
+6.  Click the settings button of ens37
 
-\(6) Click the settings button of ens37
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p28_img3.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p28_img3.png>){width=92%}
+7.  []{#p29}For IPv4, select Manual
 
-[]{#p29}
+    Address: 192.168.1.1\
+    Netmask: 255.255.255.0\
+    Gateway: 192.168.1.0
 
-\(7) For IPv4, select Manual
+    Click Apply
 
-Address: 192.168.1.1\
-Netmask: 255.255.255.0\
-Gateway: 192.168.1.0
-
-Click Apply
-
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p29_img1.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p29_img1.png>){width=92%}
 
 []{#p30}
 
-## 7. NFS Installation {#sec-nfs}
+## 3.7 NFS Installation {#ch3-s7}
 
 During the Linux driver development stage we can use NFS to mount the root file system; after development is complete, the root file system is then flashed into the EMMC or NAND.
 
-\(1) Install the NFS service
+1.  Install the NFS service
 
-```
-sudo apt-get install nfs-kernel-server rpcbind
-```
+    ```
+    sudo apt-get install nfs-kernel-server rpcbind
+    ```
 
-\(2) Create the nfs folder
+2.  Create the nfs folder
 
-```
-mkdir /home/rk/nfs
-```
+    ```
+    mkdir /home/rk/nfs
+    ```
 
-\(3) Modify the nfs configuration file
+3.  Modify the nfs configuration file
 
-```
-sudo vi /etc/exports
-```
+    ```
+    sudo vi /etc/exports
+    ```
 
-Add at the end:
+    Add at the end:
 
-```
-/home/rk/nfs *(rw,sync,no_root_squash)
-```
+    ```
+    /home/rk/nfs *(rw,sync,no_root_squash)
+    ```
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p30_img1.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p30_img1.png>){width=92%}
 
-\(4) Restart the NFS service
+4.  Restart the NFS service
 
-```
-sudo /etc/init.d/nfs-kernel-server restart
-```
+    ```
+    sudo /etc/init.d/nfs-kernel-server restart
+    ```
 
-\(5) Check the directories mounted on the nfs server
+5.  Check the directories mounted on the nfs server
 
-```
-showmount -e
-```
+    ```
+    showmount -e
+    ```
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p30_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p30_img2.png>){width=92%}
 
 []{#p31}
 
-# IV. PetaLinux Installation {#sec-petalinux}
+# Chapter 4. PetaLinux Installation {#ch4}
 
-## 1. Download {#sec-petalinux-download}
+## 4.1 Download {#ch4-s1}
 
-\(1) [PetaLinux download link](https://china.xilinx.com/support/download/index.html/content/xilinx/zh/downloadNav/embedded-design-tools/2023-1.html) (Ctrl+left-click; AMD/Xilinx China site, Chinese); it is also included in the Baidu Netdisk link provided
+1.  [PetaLinux download link](https://china.xilinx.com/support/download/index.html/content/xilinx/zh/downloadNav/embedded-design-tools/2023-1.html) (Ctrl+left-click; AMD/Xilinx China site, Chinese); it is also included in the Baidu Netdisk link provided
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p31_img1.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p31_img1.png>){width=92%}
 
-\(2) Install the packages required by the PetaLinux build host: [script download link](https://support.xilinx.com/s/article/73296?language=zh_CN) (Ctrl+left-click; Chinese-language page); click to download it
+2.  Install the packages required by the PetaLinux build host: [script download link](https://support.xilinx.com/s/article/73296?language=zh_CN) (Ctrl+left-click; Chinese-language page); click to download it
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p31_img2.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p31_img2.png>){width=92%}
 
-## 2. Installation {#sec-petalinux-install}
+## 4.2 Installation {#ch4-s2}
 
-\(1) Press Ctrl+Alt+T to open a terminal,
+1.  Press Ctrl+Alt+T to open a terminal,
 
-enter the command:
+    enter the command:
 
-```
-sudo dpkg-reconfigure dash
-```
+    ```
+    sudo dpkg-reconfigure dash
+    ```
 
-Select "No" and press Enter to confirm
+    Select "No" and press Enter to confirm
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p31_img3.png>){width=92%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p31_img3.png>){width=92%}
 
-\(2) Create a folder
+2.  Create a folder
 
-```
-mkdir /home/rk/tools
-```
+    ```
+    mkdir /home/rk/tools
+    ```
 
-[]{#p32}
+3.  []{#p32}Copy petalinux-v2023.1-05012318-installer.run and plnx-env-setup.sh into this folder
 
-\(3) Copy petalinux-v2023.1-05012318-installer.run and plnx-env-setup.sh into this folder
+4.  Run the script file
 
-\(4) Run the script file
+    Make the file executable:
 
-Make the file executable:
+    ```
+    chmod +x ./tools/plnx-env-setup.sh
+    ```
 
-```
-chmod +x ./tools/plnx-env-setup.sh
-```
+    Run the script:
 
-Run the script:
+    ```
+    sudo ./tools/plnx-env-setup.sh
+    ```
 
-```
-sudo ./tools/plnx-env-setup.sh
-```
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p32_img1.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p32_img1.png>){width=92%}
+    An error appears: "Unable to locate package pylint3"; ignore it for now
 
-An error appears: "Unable to locate package pylint3"; ignore it for now
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p32_img2.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p32_img2.png>){width=92%}
+5.  Create the PetaLinux installation directory
 
-\(5) Create the PetaLinux installation directory
+    ```
+    sudo -s
+    mkdir -p /opt/petalinux
+    chown rk /opt/
+    chgrp rk /opt/
+    chgrp rk /opt/petalinux/
+    chown rk /opt/petalinux/
+    exit
+    ```
 
-```
-sudo -s
-mkdir -p /opt/petalinux
-chown rk /opt/
-chgrp rk /opt/
-chgrp rk /opt/petalinux/
-chown rk /opt/petalinux/
-exit
-```
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p32_img3.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p32_img3.png>){width=92%}
+6.  Make the file executable:
 
-\(6) Make the file executable:
+    ```
+    chmod +x tools/petalinux-v2023.1-05012318-installer.run
+    ```
 
-```
-chmod +x tools/petalinux-v2023.1-05012318-installer.run
-```
+7.  Start the installation
 
-\(7) Start the installation
+    ```
+    ./tools/petalinux-v2023.1-05012318-installer.run -d /opt/petalinux/
+    ```
 
-```
-./tools/petalinux-v2023.1-05012318-installer.run -d /opt/petalinux/
-```
+8.  Press Enter to view the license agreement
 
-\(8) Press Enter to view the license agreement
+    []{#p33}
 
-[]{#p33}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p33_img1.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p33_img1.png>){width=92%}
+9.  Press q to exit the license agreement
 
-\(9) Press q to exit the license agreement
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p33_img2.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p33_img2.png>){width=92%}
+10. Press y to accept the license agreement
 
-\(10) Press y to accept the license agreement
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p33_img3.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p33_img3.png>){width=92%}
+11. Then a license pops up; press q to exit it, then press y to accept
 
-\(11) Then a license pops up; press q to exit it, then press y to accept
+    []{#p34}
 
-[]{#p34}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p34_img1.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p34_img1.png>){width=92%}
+12. Installation complete
 
-\(12) Installation complete
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p34_img2.png>){width=92%}
 
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p34_img2.png>){width=92%}
+13. Install libtinfo5
 
-\(13) Install libtinfo5
+    ```
+    sudo apt install libtinfo5
+    ```
 
-```
-sudo apt install libtinfo5
-```
+    Otherwise the following error appears during `petalinux_config` (sic: the tool is petalinux-config)
 
-Otherwise the following error appears during `petalinux_config` (sic: the tool is petalinux-config)
+    ```
+    ERROR: Failed to run gen-machineconf
+    ERROR: Failed to generate plnxconf setup for project
+    ```
 
-```
-ERROR: Failed to run gen-machineconf
-ERROR: Failed to generate plnxconf setup for project
-```
-
-![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p34_img3.png>){width=85%}
+    ![](<Z7 ZU+ Development Environment Setup 2023.1.assets/p34_img3.png>){width=85%}
 
 []{#p35}
 
-# FAQ {#sec-faq}
+# FAQ {#sec-faq .unnumbered}
 
-1. The mouse pointer is not displayed after opening the virtual machine
+## The mouse pointer is not displayed after opening the virtual machine {.unnumbered .unlisted}
 
-    Use Ctrl+Alt+T to open a terminal and move the mouse into the terminal window; the mouse pointer then becomes visible. No permanent solution has been found yet.
+Use Ctrl+Alt+T to open a terminal and move the mouse into the terminal window; the mouse pointer then becomes visible. No permanent solution has been found yet.

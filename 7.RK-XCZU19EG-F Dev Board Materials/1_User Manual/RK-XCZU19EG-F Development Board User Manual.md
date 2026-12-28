@@ -22,23 +22,23 @@ this document (also available as PDF bookmarks).*
 
 []{#p5}
 
-# I. Development Board Overview {#board-overview}
+# Chapter 1. Development Board Overview {#ch1}
 
-The RK-XUZU19EG-F development board uses a Xilinx Zynq UltraScale+ MPSoC device, part number XCZU19EG-2FFVC1760I.
+The RK-XCZU19EG-F development board uses a Xilinx Zynq UltraScale+ MPSoC device, part number XCZU19EG-2FFVC1760I.
 Zynq UltraScale+ MPSoC is Xilinx's second-generation Zynq platform, integrating a powerful processing system (PS)
 and user-programmable logic (PL) in a single device. The processing system features a flagship ARM® Cortex®-A53
 64-bit quad-core or dual-core processor and a Cortex-R5 dual-core real-time processor.
 
-The RK-XUZU19EG-F development board uses a core board + carrier board design; the core board and the carrier
+The RK-XCZU19EG-F development board uses a core board + carrier board design; the core board and the carrier
 board are connected by four 240-pin SAMTEC high-speed board-to-board connectors.
 
-RK-XUZU19EG-F development board block diagram:
+RK-XCZU19EG-F development board block diagram:
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p5_img1.png>){width=92%}
 
 []{#p6}
 
-## 1 Core Board {#core-board}
+## 1.1 Core Board {#ch1-s1}
 
 The core board measures 89.92mm x 74.93mm. Apart from the banks already used by the core board peripherals, all
 other banks are brought out. The traces between the chip and the connectors on the core board are length-matched
@@ -52,13 +52,13 @@ Core board block diagram:
 
 []{#p7}
 
-### 1.1 MPSOC {#mpsoc}
+### 1.1.1 MPSOC {#ch1-s1-1}
 
 XCZU19EG resource overview:
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p7_img1.png>){width=92%}
 
-### 1.2 DDR4 {#core-ddr4}
+### 1.1.2 DDR4 {#ch1-s1-2}
 
 On the PS side, five DDR4 devices, part number **MT40A1G16KD-062E**, are attached via BANK504 at a data rate of
 2400Mbps, forming a 72-bit data bus with a capacity of 8GB+ECC.
@@ -66,20 +66,17 @@ On the PS side, five DDR4 devices, part number **MT40A1G16KD-062E**, are attache
 On the PL side, four DDR4 devices of the same type are attached via BANK69, 70 and 71 at a data rate of 2400Mbps,
 forming a 64-bit data bus with a capacity of 8GB.
 
-### 1.3 QSPI {#qspi}
+### 1.1.3 QSPI {#ch1-s1-3}
 
 The core board carries two QSPI FLASH devices, part number **MX25U51245GZ4I00**, 512Mb each, 1Gb in total. They
 are used in dual-device parallel mode, extended to 8 bits, at the 1.8V CMOS voltage standard.
 
-Because QSPI FLASH is non-volatile, it can be used as the system boot device to store the system boot
-
-[]{#p8}
-
-images. These images mainly include the FPGA bit file, the ARM application code and other user data files.
+Because QSPI FLASH is non-volatile, it can be used as the system boot device to store the system boot []{#p8}images. These images mainly
+include the FPGA bit file, the ARM application code and other user data files.
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p8_img1.png>){width=80%}
 
-### 1.4 EMMC {#emmc}
+### 1.1.4 EMMC {#ch1-s1-4}
 
 The core board carries one EMMC device connected to PS BANK500, part number **KLMCG4JETD-B041**, 64GB in total.
 It supports the HS-MMC interface of the JEDEC e-MMC V5.0 standard, with 1.8V or 3.3V I/O levels. The data width
@@ -88,28 +85,26 @@ between the eMMC FLASH and the XCZU19EG is 8 bits.
 Because eMMC FLASH has a large capacity and is non-volatile, in a ZYNQ system it can serve as the system's
 mass-storage device, for example to store ARM applications, system files and other user data files.
 
-### 1.5 Clocks {#core-clocks}
+### 1.1.5 Clocks {#ch1-s1-5}
 
 The core board provides reference clocks for the PS system and for the PL logic, as well as the RTC real-time
 clock, so that the PS system and the PL logic can work independently.
 
-(1) A 32.768KHZ passive crystal serves as the clock input of the XCZU19EG RTC;
+1.  A 32.768KHZ passive crystal serves as the clock input of the XCZU19EG RTC;
 
-![](<RK-XCZU19EG-F Development Board User Manual.assets/p8_img2.png>){width=92%}
+    ![](<RK-XCZU19EG-F Development Board User Manual.assets/p8_img2.png>){width=92%}
 
-[]{#p9}
+2.  []{#p9}A 33.333MHZ active oscillator serves as the clock input of the XCZU19EG PS system;
 
-(2) A 33.333MHZ active oscillator serves as the clock input of the XCZU19EG PS system;
+    ![](<RK-XCZU19EG-F Development Board User Manual.assets/p9_img1.png>){width=92%}
 
-![](<RK-XCZU19EG-F Development Board User Manual.assets/p9_img1.png>){width=92%}
+3.  The board provides a differential 200MHz PL system clock source, used as the reference clock of the DDR4
+    controller. The oscillator output is connected to a global clock pin (MRCC) of PL BANK70; this global clock can
+    drive the DDR4 controller and user logic inside the FPGA.
 
-(3) The board provides a differential 200MHz PL system clock source, used as the reference clock of the DDR4
-controller. The oscillator output is connected to a global clock pin (MRCC) of PL BANK70; this global clock can
-drive the DDR4 controller and user logic inside the FPGA.
+    ![](<RK-XCZU19EG-F Development Board User Manual.assets/p9_img2.png>){width=92%}
 
-![](<RK-XCZU19EG-F Development Board User Manual.assets/p9_img2.png>){width=92%}
-
-### 1.6 Connectors {#core-connectors}
+### 1.1.6 Connectors {#ch1-s1-6}
 
 The core board provides four high-speed expansion ports, connected to the carrier board through four 240-pin
 board-to-board connectors. The connectors are SAMTEC **ADM6-60-01.5-L-4-2-A-TR**; the mating connector on the
@@ -120,7 +115,7 @@ see **XCZU19EG\_CORE V1.0 Core Board Length Matching Notes.xls**.
 *Translator's note: the file supplied in this package is
 `2_Hardware/1_Core Board/XCZU19EG-CORE V0.1 Core Board Length Matching Notes.xlsx`.*
 
-### 1.7 LED {#core-led}
+### 1.1.7 LED {#ch1-s1-7}
 
 The board has one power indicator LED.
 
@@ -128,7 +123,7 @@ The board has one power indicator LED.
 
 []{#p10}
 
-### 1.8 Power Supply {#core-power}
+### 1.1.8 Power Supply {#ch1-s1-8}
 
 The core board is powered from +12V, supplied through the carrier board. On the core board, two
 **TPS543C20ARVFR** power regulators in parallel deliver up to 80A of output current and provide the 0.85V core
@@ -143,7 +138,7 @@ the TPS6508640 design is shown below:
 
 []{#p11}
 
-### 1.9 Mechanical Drawing {#core-mechanical}
+### 1.1.9 Mechanical Drawing {#ch1-s1-9}
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p11_img1.png>){width=92%}
 
@@ -151,19 +146,19 @@ the TPS6508640 design is shown below:
 
 []{#p12}
 
-## 2 Carrier Board {#carrier-board}
+## 1.2 Carrier Board {#ch1-s2}
 
 The carrier board measures 178.46mm x 168.43mm and extends the core board with a rich set of peripheral
 interfaces, including MIPI, PL ETH, PL UART, EEPROM, reserved HD IO, M.2, USB3.0, DP, PS ETH, on-board JTAG,
 RTC battery, QSFP28, PCIE3.0 x16, FMC HPC, LED and KEY, meeting the needs of most users.
 
-RK-XUZU19EG-F development board block diagram:
+RK-XCZU19EG-F development board block diagram:
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p5_img1.png>){width=92%}
 
 []{#p13}
 
-### 2.1 DP {#dp}
+### 1.2.1 DP {#ch1-s2-1}
 
 The carrier board has one DisplayPort output interface for video display. The interface supports the VESA
 DisplayPort V1.2a output standard, up to 4K x 2K\@30Fps output, and the Y-only, YCbCr444, YCbCr422, YCbCr420 and
@@ -175,14 +170,14 @@ pins, and the clock is a 27MHZ differential clock output by the LMK03328 clock c
 **Users without a DP monitor input should be careful when buying a DP-to-HDMI cable: the vast majority of
 adapter cables on the market do not work with the XILINX DP interface.**
 
-### 2.2 USB3.0 {#usb3}
+### 1.2.2 USB3.0 {#ch1-s2-2}
 
 The carrier board has one USB3.0 port, supporting OTG mode, with data rates of up to 5.0Gb/s. USB3.0 is
 connected via the PIPE3 interface, and USB2.0 via the ULPI interface to an external USB3320 chip; the clock is
 a 26MHZ differential clock output by the LMK03328 clock chip on the carrier board. This provides high-speed
 USB3.0 and USB2.0 data communication.
 
-### 2.3 M.2 {#m2}
+### 1.2.3 M.2 {#ch1-s2-3}
 
 The carrier board has one M.2 interface (PCIE 2.0 x1) for an M.2 SSD, with communication speeds of up to 6Gbps.
 The M.2 interface uses an M-key slot and supports only PCI-E, not SATA, so users must choose a PCIE-type SSD
@@ -192,14 +187,14 @@ The M.2 interface uses an M-key slot and supports only PCI-E, not SATA, so users
 The PCIE signals are connected directly to the BANK505 PS GTR transceivers, on PS GTR LANE1. The PS GTR and PCIE
 clocks are both provided by the LMK03328, both at 100Mhz.
 
-### 2.4 SDCARD {#sdcard}
+### 1.2.4 SDCARD {#ch1-s2-4}
 
 The carrier board has a Micro SD card slot giving the user access to SD card storage, used to store the
 XCZU19EG BOOT program, the Linux kernel, the file system and other user data files.
 
 The SDIO signals are connected to XCZU19EG PS BANK501 through a TXS02612 level translator.
 
-### 2.5 DEBUG {#debug}
+### 1.2.5 DEBUG {#ch1-s2-5}
 
 The development board uses an **FT2232HQ** chip to provide one UART and one JTAG circuit. The FT2232HQ is a
 dual-channel downloader chip: over a single USB cable the PC recognizes several devices, including our serial
@@ -208,21 +203,21 @@ such as in-system debugging of Xilinx FPGAs.
 
 []{#p14}
 
-### 2.6 RTC {#rtc}
+### 1.2.6 RTC {#ch1-s2-6}
 
 BAT1 on the carrier board is a 1.5V button cell (type LR44, 1.5V). When the system is powered off, the button
 cell keeps powering the RTC, so continuous time information is available.
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p14_img1.png>){width=58%}
 
-### 2.7 DIP Switch {#dip-switch}
+### 1.2.7 DIP Switch {#ch1-s2-7}
 
 The carrier board has a DIP switch used to select the boot mode (only the boot modes in the red boxes below
 can be selected). **The ON side of the DIP switch is 0.**
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p14_img2.jpg>){width=92%}
 
-### 2.8 Gigabit Ethernet {#gigabit-ethernet}
+### 1.2.8 Gigabit Ethernet {#ch1-s2-8}
 
 The carrier board has 2 Gigabit Ethernet ports: one connected to the PS side and the other to the PL side. The
 REALTEK RTL8211F-CG Ethernet PHY chip provides network communication. The RTL8211F-CG supports 10/100/1000 Mbps
@@ -230,7 +225,7 @@ transfer rates and communicates with the MAC layer (GEM3) of the XCZU19EG system
 
 []{#p15}
 
-### 2.9 MIPI {#mipi}
+### 1.2.9 MIPI {#ch1-s2-9}
 
 The development board has one MIPI CSI (4 LANE) camera interface (the same as the MIPI interface of the
 RK-XCKU5P-F), which can be used with the ALIENTEK MIPI imx415 camera module (**for details see the Quick Start
@@ -238,7 +233,7 @@ guide**).
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p15_img1.png>){width=92%}
 
-### 2.10 PCIE {#pcie}
+### 1.2.10 PCIE {#ch1-s2-10}
 
 The development board has one PCIe3.0 x16 interface: 16 transceiver pairs are connected to the PCIE edge
 (gold-finger) connector, allowing PCIex16, PCIex8, PCIex4, PCIex2 and PCIex1 data communication.
@@ -253,7 +248,7 @@ power adapter; connecting both at the same time is also allowed.
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p16_img1.png>){width=92%}
 
-### 2.11 EEPROM {#eeprom}
+### 1.2.11 EEPROM {#ch1-s2-11}
 
 The carrier board carries one EEPROM, part number **AT24C256C-SSHL-T**, with a capacity of 256Kbit at address
 0x50, connected to the PL side over the I2C bus.
@@ -262,7 +257,7 @@ The carrier board carries one EEPROM, part number **AT24C256C-SSHL-T**, with a c
 
 []{#p17}
 
-### 2.12 QSFP28 {#qsfp28}
+### 1.2.12 QSFP28 {#ch1-s2-12}
 
 The development board has 4 QSFP28 optical ports; users can buy 100G optical modules and plug them into these
 ports for optical data communication.
@@ -277,7 +272,7 @@ The LMK03328 clock chip on the carrier board outputs four 156.25MHZ differential
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p17_img2.png>){width=92%}
 
-### 2.13 4-Wire PWM Fan {#fan}
+### 1.2.13 4-Wire PWM Fan {#ch1-s2-13}
 
 The FPGA generates a lot of heat in normal operation, so a heatsink and a fan are fitted on the board to keep
 the chip from overheating. The fan is a 4-wire fan supporting PWM speed control and a tachometer (speed feedback)
@@ -287,7 +282,7 @@ signal.
 
 []{#p18}
 
-### 2.14 PL UART {#pl-uart}
+### 1.2.14 PL UART {#ch1-s2-14}
 
 The carrier board has one UART-to-USB interface connected to the PL side. The converter chip is a **CH340K**,
 and the USB connector is TYPE-C; it can be connected to a PC USB port with a USB cable for serial data
@@ -295,7 +290,7 @@ communication.
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p18_img1.png>){width=92%}
 
-### 2.15 HD IO x20 (Reserved Pin Header) {#hd-io}
+### 1.2.15 HD IO x20 (Reserved Pin Header) {#ch1-s2-15}
 
 The development board has a 26-pin expansion header with 2.54mm pitch for the user's own peripheral circuits.
 It carries 20 signals: one 5V supply, two 3.3V supplies, 3 GND and 20 IO (10 differential pairs, all
@@ -305,7 +300,7 @@ The header IO is connected to BANK93 of the FPGA PL; the I/O standard is 3.3V by
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p18_img2.png>){width=92%}
 
-### 2.16 FMC {#fmc}
+### 1.2.16 FMC {#ch1-s2-16}
 
 The carrier board has two standard FMC HPC expansion ports, forming a dual-card array, compliant with the
 **VITA 57.1 standard**, for external FMC modules. Each FMC port carries 36 differential IO pairs
@@ -316,7 +311,7 @@ communication. GTH runs at up to 16.3Gb/s.
 
 []{#p19}
 
-### 2.17 PLL {#pll}
+### 1.2.17 PLL {#ch1-s2-17}
 
 The carrier board has an **LMK03328RHSR** clock generator that outputs 8 differential clocks, providing the
 clocks needed by the QSFP28 and PS GTR peripherals.
@@ -344,7 +339,7 @@ table(columns: (auto, auto, 1fr, auto), align: left + horizon, stroke: 0.5pt,
 )) <tbl-clocks>
 ```
 
-### 2.18 LED {#carrier-led}
+### 1.2.18 LED {#ch1-s2-18}
 
 2 PL-side LEDs (red/green): can be used for system running and status indication;\
 2 PS-side LEDs (green), 2 PL-side LEDs (green);\
@@ -353,7 +348,7 @@ PS\_ERROR\_STATUS (red): security lockdown status indicator;\
 FPGA\_DONE (white): PL configuration done indicator;\
 POW\_LED (green): carrier board 3.3V power status indicator.
 
-### 2.19 KEY {#key}
+### 1.2.19 KEY {#ch1-s2-19}
 
 1 system reset button;\
 2 PS-side buttons, 2 PL-side buttons.
@@ -364,7 +359,7 @@ POW\_LED (green): carrier board 3.3V power status indicator.
 
 []{#p21}
 
-### 2.20 Power Supply {#carrier-power}
+### 1.2.20 Power Supply {#ch1-s2-20}
 
 The development board's input supply is 12V **(compatible with PCI-E 6Pin, input range 10–14V)**, with a push
 button switch (SW1) to switch the power on and off. The input has overcurrent, reverse-polarity and TVS
@@ -379,7 +374,7 @@ switch. The LA I/O level of the two FMC interfaces can be switched between 1.2V 
 
 []{#p22}
 
-### 2.21 Mechanical Drawing {#carrier-mechanical}
+### 1.2.21 Mechanical Drawing {#ch1-s2-21}
 
 ![](<RK-XCZU19EG-F Development Board User Manual.assets/p22_img1.png>){width=92%}
 

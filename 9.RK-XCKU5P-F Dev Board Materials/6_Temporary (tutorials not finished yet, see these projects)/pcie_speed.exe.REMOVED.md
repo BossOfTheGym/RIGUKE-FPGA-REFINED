@@ -1,7 +1,7 @@
 # pcie_speed.exe - removed from REFINED
 
 - Name: `pcie_speed.exe` - ALIENTEK PCIe speed test program: a Qt 6 Quick application packed with its Qt runtime into one Windows x64 file (Enigma Virtual Box).
-- What it did: measures the PCIe read and write throughput between the PC and the board over the XDMA driver and shows the two rates on dial gauges; it needs the XDMA Windows driver (`3_source_code/KU5P_DEMO.zip!09_Build_Driver/xdma_driver_win_src`) and a board running a PCIe XDMA design such as `pcie_test.zip` in this folder (RK_KU5P.pdf chapter 10, section 4.4 "PCIE Speed Test").
+- What it did: measures the PCIe read and write throughput between the PC and the board over the XDMA driver and shows the two rates on dial gauges; it needs the XDMA Windows driver (`3_source_code/KU5P_DEMO.zip!09_Build_Driver/xdma_driver_win_src`) and a board running a PCIe XDMA design such as `pcie_test.zip` in this folder (RK_KU5P.pdf section 10.4.4 "PCIE Speed Test").
 - Original: PROCESSED `9.RK-XCKU5P-F Dev Board Materials/6_Temporary (tutorials not finished yet, see these projects)/pcie_speed.exe` (byte-identical to the removed file).
 - Source in S09: no.
 - UI strings already found (translated): "ALIENTEK PCIe read/write rate test software", "read rate", "write rate".
